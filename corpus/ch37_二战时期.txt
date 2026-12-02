@@ -1,0 +1,68 @@
+
+===== PAGE 1 =====
+· 参考文献
+文献综述
+本章的信息源自不同主题的书籍，其中二战武器文献占相当大的比重。克里斯·毕晓普（Chris Bishop）编辑的《二战武器百科全书》是重要文献，它提供了盟军和轴力部队使用的所有类型数百种武器的单独条目。关于战争，由诺贝尔·弗兰克兰（Noble Frankland）博士编辑，罗伯特·西诺（Robert Citino）的《装甲部队：历史与资料手册和20世纪战争百科全书》起到了很大的帮助。
+爱德华·齐尔伯特（Edward R. Zilbert）的《阿尔伯特·斯佩尔和纳粹武装部队：德国战争经济中的经济制度和工业生产》是对德国如何组织武器生产的一个深入的说明。在关于美国的战时制造所用的材料方面，参考了以下内容：保罗·科斯蒂宁（Paul A. Koistinen）的《二战阿森纳：美国战争的政治经济学，1940—1945年》（Arsenal of World War II: The Political Economy of American Warfare, 1940—1945）和《军事工业综合体：历史视角》（the Military-industrial Complex: A Historical Perspective）；杰拉德·纳什（Gerald D. Nash）的《二战和西方：重塑经济》（World War II and the West: Reshaping the Economy）；纳尔逊的《民主军团：美国战争生产的故事》（Arsenal of Democracy: The Story of American War Production）；以及埃尔伯顿史密斯（R. Elberton Smith）的《军队和经济动员》（The Army and Economic Mobilization）。讨论美国企业与德国合作的三本书是埃德温·布莱克（Edwin Black）的《IBM和大屠杀：纳粹德国与美国最强大的公司之间的战略联盟》（IBMand the Holocaust: The Strategic Alliance between Nazi Germany and America's Most Powerful Corporation); 小亨利·阿什比特纳（Henry Ashby Turner Jr.）的《通用汽车和纳粹：控制欧宝，欧洲最大的汽车制造商的斗争》（General Motors and the Nazis: The Struggle for Control of Opel, Europe's Biggest Carmaker）；美国商务部的米拉·威尔金斯（Mira Wilkins）和弗兰克·欧内斯特·黑尔（Frank Ernest Hill）的《横跨六大洲的福特》（Ford on Six Continent）；亚瑟·普洛斯（Arthur Pulos）的《美国设计大冒险》（The American Design Adventure）。1940—1975年，描述了美国工业设计师对战争的贡献的书籍来自柯基姆·考尔姆（Charles Kirkham）、查尔斯（Charles Eames）和雷·艾姆斯（Ray Eames）的《二十世纪设计师》（Designers of the Twentieth Century）以及亨利·德雷夫斯（Henry Dreyfussh）和布鲁克斯·史蒂文斯（Brooks Stevens）的专著。
+有关计算机历史、控制工程、人体工程学和运营研究的书籍包括米切尔·威廉姆斯（Michael Williams）的《计算技术史》（A History of Computing Technology）第二版、保罗·格鲁兹（Paul E. Ceruzzi）的《计算机：数字计算机的史前史，从继电器到存储的程序概念，1935—1945》（Reckoners: The Prehistory of the Digital Computer, From Relays to the Stored Program Concept, 1935—1945）；斯图尔·特班尼特（Stuart Bennett）的《控制工程史，1930—1955》（A History of Control Engineering, 1930—1955）；戴维·明德尔（David A Mindell）的《人与机之间：控制论之前的反馈，控制和计算》（Between Human and Machine: Feedback, Control, and Computing before Cybernetics）；大卫·迈斯特（David Meister）的《人类因素与人类工程学史》（The History of Human Factors and Ergonomics）；撒乌耳·I.加斯（Saul I. Gass）和阿萨德·A.阿琼（Assad A. Arjang）的《运营研究的注释时间表：非正式历史》（An Annotated Timeline of Operations Research: An Informal History）以及Raúl Rojas和Ulf Hashagen的《第一台计算机-历史和架构》（The First Computers—History and Architectures）。约瑟夫·麦克洛斯基（Joseph McCloskey）的关于英国和美国运营研究的文章也是非常重要的，见《运营研究的起点：1934—1941》（the Beginnings of Operations Research: 1934—1941），运营研究35，第一辑（1987年1月至2月）；《第二次世界大战英国业务研究》（British Operational Research in World War II），运营研究35，第三辑（1987年5月至6月）；还有《美国第二次世界大战运行研究》（U.S. Operations Research in World War II），运营研究35，第六辑（1987年11月至12月）。詹姆斯·菲尼·巴克斯特（James Phinney Baxter）的《科学家反对时间》（Scientists Against Time），描述了科学研究与发展办公室这个机构，它是美国武器研究的重要部门。
+
+===== PAGE 2 =====
+美国设计部分参考了辛西娅·李·亨桑 Cynthia Lee Henthorn 的著作《从潜艇到郊区：出售更好的美国，1939—1959 年》（From Submarines to Suburbs: Selling a Better America, 1939—1959），以及约翰·莫顿布鲁姆的著作《V 为胜利：二战期间的政治与美国文化》（V was for Victory: Politics and American Culture during
+World War II）。关于英国的公用事业计划部分参考了朱迪·阿特菲尔德（Judy Attfield）编辑的《效用评估：伦理在设计实践中的作用》（Utility Reassessed: The Role of Ethics in the Practice of Design）。哈丽特·多佛（Harriet Dover）的《家庭前家具：英国实用设计，1941—1951》（Home Front Furniture: British Utility Design, 1941—1951）以及展览目录《实用家具与时尚，1941—1951》（Utility Furniture and Fashion）中也有相关内容提及。展览目录中夏洛特·佩里安（Charlotte Perriand）和夏洛特·本顿（Charlotte Benton）的文章《从钢管到竹子：Charlotte Perriand，迁徙的 Chaise-longue 和日本》[设计史杂志 11，第 1 辑（1998）] 中描述了佩里安在日本的战时活动。
+有关第二次世界大战宣传，特别是海报设计的文献非常丰富。安东尼·罗德斯（Anthony Rhodes）主持，维克多·马尔科林（Victor Margolin）编辑的《第二次世界大战的劝服艺术》（The Art of Persuasion, WWII）是对这一主题的广泛研究。关于介绍所有国家的海报的书籍包括约瑟夫·达拉科特（Joseph Darracott）和贝琳达·洛夫特斯（Belinda Loftus）的《第二次世界大战海报》（Second World War Posters）；马里奥·德·米歇尔（Mario De Micheli）的《第二次世界大战海报》（Manifesti della Seconda Guerra Mondiale）；丹尼斯·朱德（Denis Judd）的《二战海报》（Posters of World War Two）；彼得·帕雷特（Peter Paret）、贝丝·欧文·刘易斯（Beth Irwin Lewis）和保罗·帕雷特（Paul Paret）的《说服性图像：战争海报和胡佛机构档案馆的革命》（Persuasive Images:
+
+===== PAGE 3 =====
+Posters of War and Revolution from the Hoover Institution Archives）；《战争做了什么？：宣传海报的视觉史和ZbyněkZeman》，《出售战争：第二次世界大战中的艺术与宣传》。关于苏联塔斯社海报的书籍是由彼得·科特·席格斯（Peter Kort Zegers）和道格拉斯·德鲁克（Douglas Druick）编辑的《战争时期的窗口：苏维埃塔斯社海报（1941年至1945年）》（Windows on the War: Soviet Tass Posters at Home and Abroad, 1941—1945）。维多利亚·邦内尔（Victoria Bonnell）的《权力肖像：列宁和斯大林下的苏维埃政治海报》中有关于第二次世界大战的一节内容，以及克劳斯·瓦斯奇克（Klaus Waschik）和尼娜·巴布里纳（Nina Baburina）的《乌托邦：20世界俄罗斯艺术海报》（Werbenfürdie Utopie: Russische Plakatkunst des 20 Jahrhunderts）。亚里斯多德·卡利斯（Aristotle A. Kallis），《第二次世界大战中的纳粹宣传》（Nazi Propaganda and the Second World War）描述了德国宣传的政策和政治，而《欺骗状态：纳粹宣传的力量》（State of Deception: The Power of Nazi Propaganda）则更加强调具体主题的视觉表现。另见安德烈亚斯·弗莱舍（Andreas Fleischer）和Frank Kämpfer的《第三帝国的政治海报》（The Political Poster in the ird Reich）。布朗顿·泰勒（Brandon Taylor）和威尔弗里德·凡·德·威尔（Wilfried van der Will）编著的《纳粹艺术：艺术，设计，音乐，建筑与电影在第三帝国》（The Nazification of Art: Art, Design, Music, Architecture & Film in the Third Reich）。埃尔温·肖克尔（Erwin Schockel）的《政治海报：一个心理战术》（Das Politische Plakat: Eine Psychologische
+Betrachtung)是纳粹党发表的宣传海报研究报告。
+英国海报展开具体讨论是在约翰·坎特维尔（John D. Cantwell）的《战争的形象：英国海报（1939—1945）》（Images of War: British Posters, 1939—1945）和奥利弗·格瑞（Oliver Green）的《地下艺术：伦敦交通海报（1908年至今）》（Underground Art: London Transport Posters, 1908 to the Present）。纳奥米·盖姆斯（Naomi Games）、凯瑟琳·莫里亚蒂（Catherine Moriarty）和六月玫瑰的《亚伯兰游戏：他的生活和工作》也涉及第二次世界大战中的广泛内容。
+关于战时被占领的法国的战时宣传，在以下三本书中有载有充分信息，它们分别是Stéphane Marchetti的《法国图片：装饰，1939—1945》（Images d'une Certaine France: Affiches, 1939—1945）；劳伦特·格雷沃（Laurent Gervereau）和丹尼斯·佩斯金斯基（Denis Peschanski）的《传播者维基》（La Propagande sous Vichy, 1940—1944）；以及米歇尔·瓦拉西科（Michel Wlassiko）和菲利普·德洛克（Philippe Delangle）的短文《编制的设计和作用》（Signes de la Collaboration et de la Résistance）。在日本，Barak Kushner在《设计问题25》，第5期（秋季2009）中发表的文章《思想战争：日本帝国宣传在战争中有广告》（The Thought War: Japanese Imperial Propaganda），其中有关于艺术指导和平面设计的很好的诠释；而詹妮弗·维森菲尔德（Gennifer Weisenfeld）在他的文章《20世纪30年代的日本宣传：现代主义模式》（Publicity and Propaganda in 1930s Japan: Modernism as Method）中也提到了这个问题。
+雷伊冈本（Rei Okamoto）就约翰·伦特
+
+===== PAGE 4 =====
+（John Lent）编辑的《战时漫画杂志》（1941—1945）中的“敌对形象”发表的短文《亚洲说明：漫画、幽默杂志和图画书》（Illustrating Asia: Comics, Humor Magazines, and Picture Books）是我讨论日本战时漫画的根源。常泰洪（Chang-Tai Hung）的《战争与大众文化：现代中国的抵抗 1937—1945 年》（War and Popular Culture: Resistance in Modern China, 1937—1945）详细介绍了中国反日海报运动。
+宣传政治学家艾伦·温克勒（Alan M. Winkler）的《战争信息办公室1942—1945》（The Office of War Information, 1942—1945）描述了美国宣传机构的创立和运作，关于美国海报的讨论分散在二战海报和宣传的一般书籍中。个人平面设计师的贡献可以在赫伯特·拜耶（Herbert Bayer）和莱斯特·比尔（Lester Beall）的专著中找到，还有罗杰雷·明顿（Roger Remington）和巴巴拉·霍迪克（Barbara Hodik）的专著《美国平面设计中的九位先驱》（Nine Pioneers in American Graphic Design），雷明顿（Remington）的《美国现代主义平面设计（1920—1960）》中也有提到。利奥·马格林（Leo Margolin）的论文《宣传战争：第二次世界大战心理战争简史》（A Brief History of Psychological Warfare in World War II）中讨论了各方如何使用宣传海报。
+著作
+综合
+Atkins, Jacqueline M., ed. Wearing Propaganda: Textiles on the Home Front in Japan, Britain, and the United States, 1931–1945. New Haven and London: Yale University Press, 2007.
+Published for the Bard Graduate Center for Studies in the Decorative Arts, Design, and Culture.
+Darracott, Joseph and Belinda Loftus. Second World War Posters. London: Imperial War Museum, 1972.
+De Micheli, Mario. Manifesti della Seconda Guerra Mondiale. Milano: Fratelli Fabbri Editori, 1972.
+
+===== PAGE 6 =====
+德国
+英国和英联邦国家
+
+===== PAGE 7 =====
+苏联
+日本
+Brandt, Kim. Kingdom of Beauty: Mingei and
+
+===== PAGE 8 =====
+Berkeley, Los Angeles, and London: University of California Press, 1998.
+美国
+
+===== PAGE 9 =====
+Turner, Henry Ashby Jr. General Motors and the Nazis: The Struggle for Control of Opel, Europe's Biggest Carmaker. New Haven and London: Yale University Press, 2005.
+Wilkins, Mira and Frank Ernest Hill. American Business Abroad: Ford on Six Continents. Introduction by Allan Nevins. Detroit: Wayne State University Press, 1964.
+Winkler, Alan M. The Politics of Propaganda: The Office of War Information, 1942—1945. New
+法国
+Wlasiko, Michel. The Story of Graphic Design in France. Corte Maderia, CA: Gingko Press, 2005.
+荷兰
+Purvis, Alston W. Dutch Graphic Design, 1918—1945. New York: Van Nostrand Reinhold,
+
+===== PAGE 10 =====
+墨西哥
+中国
+Hung, Chang-Tai. War and Popular Culture: Resistance in Modern China, 1937—1945. Berkeley, Los Angeles, and London: University of California Press, 1994.
+著作章节
+Fleischer, Andreas and Frank Kämpfer, e Political Poster in the ird Reich, in Brandon Taylor and Wilfried van der Will, eds. The Nazi cation of Art: Art, Design, Music, Architecture & Film in the Third Reich. Winchester: e Winchester Press, 1990.
+
+===== PAGE 11 =====
+论文
+Benton, Charlotte, From Tubular Steel to Bamboo: Charlotte Perriand, the Migrating Chaiselongue and Japan, Journal of Design History 11, no. 1 (1998).
+Llewelyn, Mark, Designed by Women and Designing Women: Gender, Planning and the Geographies of the Kitchen in Britain, 1917—1946, Cultural Geographies 11, no. 1 (2004).
+McCloskey, Joseph, e Beginnings of Operations Research:1934—1941, Operations Research 35, no. 1 (January—February 1987).
+—British Operational Research in World War II, Operations Research 35, no. 3 (May—June 1987).
+Rabinach, Anson G., e Aesthetics of Production in the ird Reich, Journal of Contemporary History 11, no. 4 (October 1976).
+Weisenfeld, Gennifer, Publicity and Propaganda in 1930s Japan: Modernism as Method, Design Issues 25, no. 4 (Autumn 2009).
+网络

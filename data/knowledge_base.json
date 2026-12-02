@@ -1,0 +1,4284 @@
+{
+  "meta": {
+    "title": "包豪斯(1919—1933)及其国际传播·设计史论专题知识库",
+    "topic": "Bauhaus and Its International Diffusion",
+    "version": "1.0",
+    "built_by": "人机协同：MinerU解析 + AI知识元抽取 + 人工核验纠偏",
+    "source_corpus": "《世界设计史》I、II 分章PDF，MinerU vlm 解析 content_list.json"
+  },
+  "sources": [
+    {
+      "id": "WD21",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第21章 魏玛德国(1918—1933)",
+      "author": "[美] 教材编写组",
+      "bibliography": "课程指定教材，分章PDF经Mineru解析",
+      "use": "核心语料：包豪斯魏玛/德绍/柏林三时期、人物、作品、运动、参考文献"
+    },
+    {
+      "id": "WD28",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第28章 美国(1917—1941)",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "交叉验证：包豪斯成员流散美国、新包豪斯、黑山学院"
+    },
+    {
+      "id": "WD20",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第20章 苏联(1905—1928)",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "交叉验证：构成主义、罗德琴科、包豪斯旅赴苏"
+    },
+    {
+      "id": "WD22",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第22章 法国(1918—1939)",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "交叉验证：风格派、纯粹主义、柯布西耶机器美学论争"
+    },
+    {
+      "id": "WD10",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第10章 手工艺理想与艺术运动",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "前史边界：工艺美术运动与莫里斯手工艺理想"
+    },
+    {
+      "id": "WD12",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第12章 新艺术和装饰的冲动",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "前史边界：新艺术运动"
+    },
+    {
+      "id": "WD17",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第17章 欧美现代设计",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "背景边界：现代主义与工业化"
+    },
+    {
+      "id": "WD18",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第18章 先锋派的艺术与文学",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "背景：达达与先锋派"
+    },
+    {
+      "id": "WD25",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第25章 中欧和东欧",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "背景：中欧设计教育"
+    },
+    {
+      "id": "WD27",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第27章 意大利、德国、苏联和葡萄牙",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "背景：德苏设计交流"
+    },
+    {
+      "id": "WD37",
+      "type": "二手-教材章节",
+      "title": "《世界设计史》第37章 二战时期",
+      "author": "课程指定教材",
+      "bibliography": "分章PDF经Mineru解析",
+      "use": "背景：战争与流散"
+    },
+    {
+      "id": "P01",
+      "type": "一手-宣言原典",
+      "title": "包豪斯宣言(1919)",
+      "author": "Walter Gropius 起草",
+      "bibliography": "载《世界设计史》第21章p10；封面木刻 Lyonel Feininger",
+      "use": "原典：总体艺术与手工业合并主张"
+    },
+    {
+      "id": "P02",
+      "type": "一手-原始出版物",
+      "title": "《包豪斯》丛书 Bauhausbücher(1925—1929)",
+      "author": "格罗皮乌斯、莫霍利·纳吉 主编",
+      "bibliography": "14册，含克利《写生教学》、康定斯基《点线面》等",
+      "use": "原典：包豪斯教育思想第一手文献"
+    },
+    {
+      "id": "P03",
+      "type": "一手-原始出版物",
+      "title": "《新版式》Die Neue Typographie(1928)",
+      "author": "Jan Tschichold",
+      "bibliography": "第21章p33—34著录",
+      "use": "原典：新版式十项准则"
+    },
+    {
+      "id": "P04",
+      "type": "一手-期刊",
+      "title": "《新版式》随笔 The New Typography(1923)",
+      "author": "László Moholy-Nagy",
+      "bibliography": "载1923年包豪斯展览目录，第21章p14",
+      "use": "原典：交流优先、摄影核心论"
+    },
+    {
+      "id": "P05",
+      "type": "一手-期刊",
+      "title": "《物象》Veshch(1922)",
+      "author": "El Lissitzky、Ilya Ehrenburg 编",
+      "bibliography": "柏林出版，第21章p7",
+      "use": "原典：构成主义组织者宣言"
+    },
+    {
+      "id": "P06",
+      "type": "一手-原典引文",
+      "title": "《走向新建筑》Toward a New Architecture(1923)",
+      "author": "Le Corbusier",
+      "bibliography": "第22章p46 引述",
+      "use": "论争：机器美学与反装饰"
+    },
+    {
+      "id": "P07",
+      "type": "一手-实物著录",
+      "title": "瓦西里椅、MR10椅、康登灯等实物图像著录",
+      "author": "Various",
+      "bibliography": "第21章图21.17、21.18、21.21",
+      "use": "图像著录：作品知识元"
+    },
+    {
+      "id": "S01",
+      "type": "二手-权威研究",
+      "title": "Bauhaus: Weimar, Dessau, Berlin, Chicago",
+      "author": "Hans Wingler",
+      "bibliography": "MIT Press, 1969",
+      "use": "章末参考文献：档案图像权威来源"
+    },
+    {
+      "id": "S02",
+      "type": "二手-权威研究",
+      "title": "Bauhaus(包豪斯)",
+      "author": "Frank Whitford",
+      "bibliography": "章末参考文献",
+      "use": "章末参考文献：短篇概要"
+    },
+    {
+      "id": "S03",
+      "type": "二手-权威研究",
+      "title": "Bauhaus and Bauhaus People",
+      "author": "Eckhard Neumann 编",
+      "bibliography": "章末参考文献",
+      "use": "章末参考文献：第一手回忆资料"
+    },
+    {
+      "id": "S04",
+      "type": "二手-权威研究",
+      "title": "包豪斯现代社会主义：追随与崇拜",
+      "author": "Winfried Nerdinger",
+      "bibliography": "章末参考文献",
+      "use": "章末参考文献：纳粹时期研究"
+    },
+    {
+      "id": "S05",
+      "type": "二手-权威研究",
+      "title": "The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy",
+      "author": "教材笔者",
+      "bibliography": "章末参考文献",
+      "use": "章末参考文献：构成主义脉络"
+    }
+  ],
+  "entities": [
+    {
+      "id": "gropius",
+      "label": "沃尔特·格罗皮乌斯",
+      "en": "Walter Gropius",
+      "aliases": [
+        "格罗皮乌斯",
+        "Walter Gropius"
+      ],
+      "type": "人物",
+      "dates": "1883—1969",
+      "desc": "包豪斯首任校长(1919—1928)。曾任职彼得·贝伦斯工作室、与阿道夫·迈耶设计法格斯鞋楦厂；1919年任校长并将工作者协会理念熔铸为包豪斯宣言。1928年辞职，后赴美。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 22,
+      "knowledge_unit_id": "KU-GROPIUS"
+    },
+    {
+      "id": "van_de_velde",
+      "label": "亨利·凡·德·维尔德",
+      "en": "Henry van de Velde",
+      "aliases": [
+        "凡·德·维尔德"
+      ],
+      "type": "人物",
+      "dates": "1863—1957",
+      "desc": "1914年科隆博览会上与穆特修斯就标准化展开争论，主张工业生产中保持艺术个性；其魏玛工艺美术学校校舍与部分教员为包豪斯沿用。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-VAN-DE-VELDE"
+    },
+    {
+      "id": "muthesius",
+      "label": "赫尔曼·穆特修斯",
+      "en": "Herman Muthesius",
+      "aliases": [
+        "穆特修斯"
+      ],
+      "type": "人物",
+      "dates": "1861—1927",
+      "desc": "德意志制造联盟核心人物，1914年主张标准化；其1914年争论理论被勒·柯布西耶引为家具设计理想形式的呼应。",
+      "src": "WD21@p3",
+      "conf": "medium",
+      "degree": 3,
+      "knowledge_unit_id": "KU-MUTHESIUS"
+    },
+    {
+      "id": "behrens",
+      "label": "彼得·贝伦斯",
+      "en": "Peter Behrens",
+      "aliases": [
+        "贝伦斯"
+      ],
+      "type": "人物",
+      "dates": "1868—1940",
+      "desc": "通用电气公司(AEG)设计指导，格罗皮乌斯曾在其工作室任职；魏森霍夫展参展建筑师之一。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-BEHRENS"
+    },
+    {
+      "id": "adolf_meyer",
+      "label": "阿道夫·迈耶",
+      "en": "Adolf Meyer",
+      "aliases": [
+        "迈耶(建筑师)"
+      ],
+      "type": "人物",
+      "dates": "1881—1929",
+      "desc": "与格罗皮乌斯合作设计德国最早的玻璃幕墙建筑法格斯鞋楦厂，并协助霍恩街住宅设计。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-ADOLF-MEYER"
+    },
+    {
+      "id": "taut",
+      "label": "布朗诺·陶特",
+      "en": "Bruno Taut",
+      "aliases": [
+        "陶特"
+      ],
+      "type": "人物",
+      "dates": "1880—1938",
+      "desc": "工作者协会创建者之一，与格罗皮乌斯观点一致；著《阿尔卑斯山的建筑》《城市的解散》，设计柏林布里茨住宅。",
+      "src": "WD21@p4",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-TAUT"
+    },
+    {
+      "id": "scheerbart",
+      "label": "保罗·史克尔巴特",
+      "en": "Paul Scheerbart",
+      "aliases": [],
+      "type": "人物",
+      "dates": "1863—1915",
+      "desc": "诗人小说家，陶特为其诗歌小说构想神秘主义玻璃圣殿。",
+      "src": "WD21@p4",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-SCHEERBART"
+    },
+    {
+      "id": "feininger",
+      "label": "里奥奈尔·法宁格",
+      "en": "Lyonel Feininger",
+      "aliases": [
+        "法宁格"
+      ],
+      "type": "人物",
+      "dates": "1871—1956",
+      "desc": "包豪斯教员，创作包豪斯宣言封面木刻版画『社会主义大教堂』。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-FEININGER"
+    },
+    {
+      "id": "schlemmer",
+      "label": "奥斯卡·施莱默",
+      "en": "Oskar Schlemmer",
+      "aliases": [
+        "施莱默"
+      ],
+      "type": "人物",
+      "dates": "1888—1943",
+      "desc": "1922年创作包豪斯校徽(环绕校名的人物侧面头像)；1923年接管剧场工作室，壁画与雕塑工作室教员。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-SCHLEMMER"
+    },
+    {
+      "id": "itten",
+      "label": "约翰内斯·伊顿",
+      "en": "Johannes Itten",
+      "aliases": [
+        "伊顿"
+      ],
+      "type": "人物",
+      "dates": "1888—1967",
+      "desc": "瑞士艺术家，包豪斯基础课首任教师，提出对比理论，崇奉拜火教；1923年被莫霍利·纳吉取代，1926年在柏林创办伊顿学校。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-ITTEN"
+    },
+    {
+      "id": "marcks",
+      "label": "格哈德·马克斯",
+      "en": "Gerhard Marcks",
+      "aliases": [
+        "马克斯"
+      ],
+      "type": "人物",
+      "dates": "1889—1981",
+      "desc": "表现主义雕塑家，包豪斯陶器工作室形式导师；后任哈雷艺术和设计学院校长，与华根菲尔德设计辛特拉咖啡壶。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-MARCKS"
+    },
+    {
+      "id": "muche",
+      "label": "乔格·穆赫",
+      "en": "Georg Muche",
+      "aliases": [
+        "穆赫"
+      ],
+      "type": "人物",
+      "dates": "1895—1987",
+      "desc": "包豪斯编织工作室形式导师，曾协助伊顿教授基础课，设计霍恩街住宅；后随伊顿到伊顿学校。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-MUCHE"
+    },
+    {
+      "id": "klee",
+      "label": "保罗·克利",
+      "en": "Paul Klee",
+      "aliases": [
+        "克利"
+      ],
+      "type": "人物",
+      "dates": "1879—1940",
+      "desc": "瑞士画家，教授基础设计课程以补充伊顿课程；包豪斯丛书《写生教学》作者。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-KLEE"
+    },
+    {
+      "id": "kandinsky",
+      "label": "瓦西里·康定斯基",
+      "en": "Wassily Kandinsky",
+      "aliases": [
+        "康定斯基"
+      ],
+      "type": "人物",
+      "dates": "1866—1944",
+      "desc": "俄罗斯艺术家，包豪斯教员；包豪斯丛书《点线面》作者；布劳耶为其设计瓦西里椅并以此命名。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-KANDINSKY"
+    },
+    {
+      "id": "moholy",
+      "label": "拉兹洛·莫霍利·纳吉",
+      "en": "László Moholy-Nagy",
+      "aliases": [
+        "莫霍利·纳吉",
+        "莫霍利"
+      ],
+      "type": "人物",
+      "dates": "1895—1946",
+      "desc": "匈牙利艺术家，1923年加入包豪斯接替伊顿并任金属工作室形式导师，首位对工业设计感兴趣的教员；著《新版式》，1937年赴芝加哥创办『新包豪斯』。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 18,
+      "knowledge_unit_id": "KU-MOHOLY"
+    },
+    {
+      "id": "brandt",
+      "label": "玛丽安·布兰德",
+      "en": "Marianne Brandt",
+      "aliases": [
+        "布兰德"
+      ],
+      "type": "人物",
+      "dates": "1893—1983",
+      "desc": "包豪斯金属工作室唯一女性学生，以圆环、半球等几何形体设计茶壶、水罐与康登床头灯。",
+      "src": "WD21@p12",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-BRANDT"
+    },
+    {
+      "id": "jucker",
+      "label": "卡尔·雅各布·尤克尔",
+      "en": "Karl Jacob Jucker",
+      "aliases": [
+        "尤克尔"
+      ],
+      "type": "人物",
+      "dates": "1902—1997",
+      "desc": "莫霍利金属工作室学生，与华根菲尔德合作设计环形底座、管状灯柱、半球灯罩的台灯。",
+      "src": "WD21@p12",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-JUCKER"
+    },
+    {
+      "id": "wagenfeld",
+      "label": "威廉·华根菲尔德",
+      "en": "Wilhelm Wagenfeld",
+      "aliases": [
+        "华根菲尔德"
+      ],
+      "type": "人物",
+      "dates": "1900—1990",
+      "desc": "包豪斯金属工作室学生，参与台灯设计，为耶钠玻璃厂、肖特公司设计玻璃器皿，与马克斯设计辛特拉咖啡壶。",
+      "src": "WD21@p12",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-WAGENFELD"
+    },
+    {
+      "id": "breuer",
+      "label": "马塞尔·布劳耶",
+      "en": "Marcel Breuer",
+      "aliases": [
+        "布劳耶"
+      ],
+      "type": "人物",
+      "dates": "1902—1981",
+      "desc": "匈牙利学生，后掌管家具工作室；设计瓦西里椅(1925)、西斯卡椅(1928)，受里特维尔德影响，通过『标准家具』公司推向市场。",
+      "src": "WD21@p12",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-BREUER"
+    },
+    {
+      "id": "otte",
+      "label": "贝妮塔·奥特",
+      "en": "Benita Otte",
+      "aliases": [
+        "奥特"
+      ],
+      "type": "人物",
+      "dates": "1892—1976",
+      "desc": "包豪斯编织工作室学生，手工编织地毯展现纤维、色彩、形状与质感对比；后加入哈雷艺校马克斯团队。",
+      "src": "WD21@p11",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-OTTE"
+    },
+    {
+      "id": "buscher",
+      "label": "阿尔玛·布赫",
+      "en": "Alma Buscher",
+      "aliases": [
+        "布赫"
+      ],
+      "type": "人物",
+      "dates": "1899—1944",
+      "desc": "家具工作室唯一女学生，专注儿童实木家具与玩具，为霍恩街住宅儿童房设计模块化系统。",
+      "src": "WD21@p13",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-BUSCHER"
+    },
+    {
+      "id": "bayer",
+      "label": "赫伯特·拜耳",
+      "en": "Herbert Bayer",
+      "aliases": [
+        "拜耳"
+      ],
+      "type": "人物",
+      "dates": "1900—1985",
+      "desc": "学生出身，1923年展览图册封面采用无衬线字体；将绘画作坊改为现代广告展示设计工作室，设计通用字母表(1925)。",
+      "src": "WD21@p13",
+      "conf": "high",
+      "degree": 5,
+      "knowledge_unit_id": "KU-BAYER"
+    },
+    {
+      "id": "joost_schmidt",
+      "label": "约斯特·施密特",
+      "en": "Joost Schmidt",
+      "aliases": [
+        "施密特"
+      ],
+      "type": "人物",
+      "dates": "1893—1948",
+      "desc": "设计萨默菲尔德别墅雕花外梁与1923年展览海报(伊顿对比理论体现)；迈耶时期任雕塑工作室负责人。",
+      "src": "WD21@p12",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-JOOST-SCHMIDT"
+    },
+    {
+      "id": "albers",
+      "label": "约瑟夫·亚伯斯",
+      "en": "Josef Albers",
+      "aliases": [
+        "亚伯斯"
+      ],
+      "type": "人物",
+      "dates": "1888—1976",
+      "desc": "设计萨默菲尔德别墅彩色玻璃；与莫霍利共担基础课；创『作文体』；1933年赴美在黑山学院延续包豪斯精神。",
+      "src": "WD21@p12",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-ALBERS"
+    },
+    {
+      "id": "dieckmann",
+      "label": "埃里希·迪克曼",
+      "en": "Erich Dieckmann",
+      "aliases": [
+        "迪克曼"
+      ],
+      "type": "人物",
+      "dates": "1896—1944",
+      "desc": "包豪斯家具工作室学生，为霍恩街住宅设计现代家具；后在哈雷艺校管理家具工作室。",
+      "src": "WD21@p13",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-DIECKMANN"
+    },
+    {
+      "id": "hannes_meyer",
+      "label": "汉斯·迈耶",
+      "en": "Hannes Meyer",
+      "aliases": [
+        "迈耶(校长)"
+      ],
+      "type": "人物",
+      "dates": "1889—1954",
+      "desc": "瑞士建筑师，1927年任建筑学院院长，1928年接任校长；强调社会经济角度建造，1930年被德绍市政委员会迫使辞职。",
+      "src": "WD21@p18",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-HANNES-MEYER"
+    },
+    {
+      "id": "scheper",
+      "label": "汉尼克·舍佩尔",
+      "en": "Hinnerk Scheper",
+      "aliases": [
+        "舍佩尔"
+      ],
+      "type": "人物",
+      "dates": "1897—1957",
+      "desc": "负责壁画工作室，为德绍校舍设计墙面色彩体系；迈耶时期率队为墙纸生产商拉施设计墙纸，首年销售450万卷。",
+      "src": "WD21@p19",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-SCHEPER"
+    },
+    {
+      "id": "stotzl",
+      "label": "根塔·斯托尔兹",
+      "en": "Gunta Stötzl",
+      "aliases": [
+        "斯托尔兹",
+        "Gunta Stözl"
+      ],
+      "type": "人物",
+      "dates": "1897—1983",
+      "desc": "1927年取代穆赫管理纺织工作室，引入机器化新材料， designs被纺织厂商购买投产。",
+      "src": "WD21@p20",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-STOTZL"
+    },
+    {
+      "id": "mies",
+      "label": "米斯·凡·德·罗",
+      "en": "Mies van der Rohe",
+      "aliases": [
+        "密斯·凡·德·罗",
+        "凡·德·罗"
+      ],
+      "type": "人物",
+      "dates": "1886—1969",
+      "desc": "1930年接任校长，重心转向建筑；主持魏森霍夫国际建筑展；设计MR10悬臂椅、巴塞罗那德国馆；1933年关闭柏林包豪斯。",
+      "src": "WD21@p23",
+      "conf": "high",
+      "degree": 8,
+      "knowledge_unit_id": "KU-MIES"
+    },
+    {
+      "id": "lilly_reich",
+      "label": "丽丽·莱许",
+      "en": "Lilly Reich",
+      "aliases": [
+        "赖希"
+      ],
+      "type": "人物",
+      "dates": "1885—1947",
+      "desc": "室内建筑师，1932年起掌管包豪斯室内设计学院并主管纺织工作室。",
+      "src": "WD21@p23",
+      "conf": "medium",
+      "degree": 3,
+      "knowledge_unit_id": "KU-LILLY-REICH"
+    },
+    {
+      "id": "fritz_hesse",
+      "label": "弗里茨·赫西",
+      "en": "Fritz Hesse",
+      "aliases": [
+        "赫西"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "德绍市长，意识到包豪斯对现代化工业城市的作用，促成1925年包豪斯在德绍复校。",
+      "src": "WD21@p14",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-FRITZ-HESSE"
+    },
+    {
+      "id": "doesburg",
+      "label": "特奥·凡·杜斯伯格",
+      "en": "Theo van Doesburg",
+      "aliases": [
+        "凡·杜斯伯格",
+        "杜斯伯格"
+      ],
+      "type": "人物",
+      "dates": "1883—1931",
+      "desc": "荷兰风格派创始人、德国构成派核心，办《机械》杂志；1924年参与斯特拉斯堡黎明宫项目；影响柯布西耶几何元素与轴测视图。",
+      "src": "WD21@p7",
+      "conf": "high",
+      "degree": 7,
+      "knowledge_unit_id": "KU-DOESBURG"
+    },
+    {
+      "id": "lissitzky",
+      "label": "埃尔·李西茨基",
+      "en": "El Lissitzky",
+      "aliases": [
+        "李西茨基"
+      ],
+      "type": "人物",
+      "dates": "1890—1941",
+      "desc": "俄罗斯构成主义者，与爱伦堡编《物象》杂志，提出『我们并非生活的修饰者，而是其组织者』；著《版式形貌》。",
+      "src": "WD21@p7",
+      "conf": "high",
+      "degree": 7,
+      "knowledge_unit_id": "KU-LISSITZKY"
+    },
+    {
+      "id": "schwitters",
+      "label": "库尔特·施维特斯",
+      "en": "Kurt Schwitters",
+      "aliases": [
+        "施维特斯"
+      ],
+      "type": "人物",
+      "dates": "1887—1949",
+      "desc": "发起『墨茨』单人运动，与杜斯伯格合作《机械》杂志，出版同名杂志；1928年创立『新广告设计师环』。",
+      "src": "WD21@p8",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-SCHWITTERS"
+    },
+    {
+      "id": "tschichold",
+      "label": "扬·奇肖尔德",
+      "en": "Jan Tschichold",
+      "aliases": [
+        "奇肖尔德"
+      ],
+      "type": "人物",
+      "dates": "1898—1974",
+      "desc": "新版式主要倡导者，1923年参观包豪斯展受莫霍利影响；1925年提出十项准则，1928年著《新版式》；纳粹上台后移居瑞士。",
+      "src": "WD21@p33",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-TSCHICHOLD"
+    },
+    {
+      "id": "heartfield",
+      "label": "约翰·哈特菲尔德",
+      "en": "John Heartfield",
+      "aliases": [
+        "赫特菲尔德"
+      ],
+      "type": "人物",
+      "dates": "1891—1968",
+      "desc": "柏林达达核心，将蒙太奇发展为政治鼓动手段，改德式姓名以示反民族主义；任马利克出版社艺术总监，为AIZ创作反纳粹蒙太奇。",
+      "src": "WD21@p5",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-HEARTFIELD"
+    },
+    {
+      "id": "hock",
+      "label": "汉娜·霍克",
+      "en": "Hannah Hoch",
+      "aliases": [
+        "霍克"
+      ],
+      "type": "人物",
+      "dates": "1889—1978",
+      "desc": "柏林达达派蒙太奇中坚，作《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》，探索性别身份。",
+      "src": "WD21@p6",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-HOCK"
+    },
+    {
+      "id": "hausmann",
+      "label": "劳尔·豪斯曼",
+      "en": "Raoul Hausmann",
+      "aliases": [
+        "豪斯曼"
+      ],
+      "type": "人物",
+      "dates": "1886—1971",
+      "desc": "柏林达达俱乐部标志设计者，作《塔特林在家中》《达达征服者》，以蒙太奇探索无意识。",
+      "src": "WD21@p5",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-HAUSMANN"
+    },
+    {
+      "id": "grosz",
+      "label": "乔治·格罗兹",
+      "en": "George Grosz",
+      "aliases": [
+        "格罗兹"
+      ],
+      "type": "人物",
+      "dates": "1893—1959",
+      "desc": "柏林达达成员，第一批加入德国共产党，持续以嘲讽性艺术语言绘画。",
+      "src": "WD21@p5",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-GROSZ"
+    },
+    {
+      "id": "tzara",
+      "label": "特里斯坦·查拉",
+      "en": "Tristan Tzara",
+      "aliases": [
+        "查拉"
+      ],
+      "type": "人物",
+      "dates": "1896—1963",
+      "desc": "达达主义发起者之一，在苏黎世伏尔泰酒馆组织活动，影响柏林与巴黎达达。",
+      "src": "WD21@p4",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-TZARA"
+    },
+    {
+      "id": "huelsenbeck",
+      "label": "理查德·胡尔森贝克",
+      "en": "Richard Huelsenbeck",
+      "aliases": [
+        "胡尔森贝克"
+      ],
+      "type": "人物",
+      "dates": "1898—1970",
+      "desc": "1917年将『达达』之名从苏黎世带回柏林。",
+      "src": "WD21@p4",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-HUELSENBECK"
+    },
+    {
+      "id": "herzfelde",
+      "label": "维兰特·赫兹菲尔德",
+      "en": "Wieland Herzfelde",
+      "aliases": [
+        "赫兹菲尔德"
+      ],
+      "type": "人物",
+      "dates": "1896—1988",
+      "desc": "马利克出版社创办人，出版左翼报纸《新青年》。",
+      "src": "WD21@p4",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-HERZFELDE"
+    },
+    {
+      "id": "malevich",
+      "label": "卡西米尔·马列维奇",
+      "en": "Kazimir Malevich",
+      "aliases": [
+        "马列维奇"
+      ],
+      "type": "人物",
+      "dates": "1879—1935",
+      "desc": "俄罗斯艺术家，包豪斯丛书《抽象世界》作者。",
+      "src": "WD21@p21",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MALEVICH"
+    },
+    {
+      "id": "renner",
+      "label": "保罗·伦纳",
+      "en": "Paul Renner",
+      "aliases": [
+        "伦纳"
+      ],
+      "type": "人物",
+      "dates": "1878—1956",
+      "desc": "德意志制造联盟早期支持者，设计『未来体』(Futura)，1927年聘奇肖尔德任教。",
+      "src": "WD21@p32",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-RENNER"
+    },
+    {
+      "id": "hohlwein",
+      "label": "路德维希·霍尔韦恩",
+      "en": "Ludwig Hohlwein",
+      "aliases": [
+        "霍尔韦恩"
+      ],
+      "type": "人物",
+      "dates": "1869—1949",
+      "desc": "慕尼黑海报设计领头人，哈特菲尔德青年时仰慕其海报艺术；曾任《国际广告艺术》杂志重点推介对象。",
+      "src": "WD21@p29",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-HOHLWEIN"
+    },
+    {
+      "id": "tatlin",
+      "label": "弗拉基米尔·塔特林",
+      "en": "Vladimir Tatlin",
+      "aliases": [
+        "塔特林"
+      ],
+      "type": "人物",
+      "dates": "1885—1953",
+      "desc": "苏俄艺术家，设计第三国际纪念塔；豪斯曼《塔特林在家中》指向其名。",
+      "src": "WD21@p6",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-TATLIN"
+    },
+    {
+      "id": "rodchenko",
+      "label": "亚历山大·罗德琴科",
+      "en": "Alexander Rodchenko",
+      "aliases": [
+        "罗德琴科"
+      ],
+      "type": "人物",
+      "dates": "1891—1956",
+      "desc": "苏俄构成主义代表，把金工系当实验室；为1925年巴黎博览会苏联展厅设计工人俱乐部。",
+      "src": "WD20@p87",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-RODCHENKO"
+    },
+    {
+      "id": "anni_albers",
+      "label": "安妮·亚伯斯",
+      "en": "Anni Albers",
+      "aliases": [
+        "安妮"
+      ],
+      "type": "人物",
+      "dates": "1899—1994",
+      "desc": "曾在斯托尔兹手下学习编织，与约瑟夫·亚伯斯1933年赴美，在黑山学院负责编织与纺织品车间。",
+      "src": "WD28@p57",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-ANNI-ALBERS"
+    },
+    {
+      "id": "kepes",
+      "label": "杰奥杰·凯普斯",
+      "en": "Gyorgy Kepes",
+      "aliases": [
+        "凯普斯"
+      ],
+      "type": "人物",
+      "dates": "1906—2001",
+      "desc": "曾与莫霍利在柏林、伦敦工作，主持新包豪斯特殊照明车间，著《视觉语言》(1944)。",
+      "src": "WD28@p57",
+      "conf": "medium",
+      "degree": 3,
+      "knowledge_unit_id": "KU-KEPES"
+    },
+    {
+      "id": "ehrmann",
+      "label": "玛丽·埃尔曼",
+      "en": "Marli Ehrmann",
+      "aliases": [
+        "埃尔曼"
+      ],
+      "type": "人物",
+      "dates": "1904—1982",
+      "desc": "曾在包豪斯学习纺织品设计，芝加哥设计学校纺织专业负责人，获1941年MOMA有机家居纺织品竞赛一等奖。",
+      "src": "WD28@p56",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-EHRMANN"
+    },
+    {
+      "id": "saarinen",
+      "label": "埃利尔·沙里宁",
+      "en": "Eliel Saarinen",
+      "aliases": [
+        "沙里宁"
+      ],
+      "type": "人物",
+      "dates": "1873—1950",
+      "desc": "芬兰建筑师，克兰布鲁克学院首任院长，其校园规划与包豪斯校舍理念相呼应。",
+      "src": "WD28@p55",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-SAARINEN"
+    },
+    {
+      "id": "lihotzky",
+      "label": "玛格丽特·许特·利霍茨基",
+      "en": "Grete Schütte-Lihotzky",
+      "aliases": [
+        "利霍茨基"
+      ],
+      "type": "人物",
+      "dates": "1897—2000",
+      "desc": "法兰克福厨房设计者，受恩斯特·梅社会愿景与弗雷德里克家政效率观启发。",
+      "src": "WD21@p25",
+      "conf": "low",
+      "degree": 3,
+      "knowledge_unit_id": "KU-LIHOTZKY"
+    },
+    {
+      "id": "ernst_may",
+      "label": "恩斯特·梅",
+      "en": "Ernst May",
+      "aliases": [
+        "梅"
+      ],
+      "type": "人物",
+      "dates": "1886—1970",
+      "desc": "『新法兰克福』多学科设计团队领导者，1925—1930年率队赴苏联马格尼托格尔斯克。",
+      "src": "WD21@p25",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-ERNST-MAY"
+    },
+    {
+      "id": "baermann",
+      "label": "沃尔特·贝尔曼",
+      "en": "Walter Baermann",
+      "aliases": [
+        "贝尔曼"
+      ],
+      "type": "人物",
+      "dates": "1903—1972",
+      "desc": "1937年参与创立帕萨迪纳设计研究学院，1941年并入加州理工；后受邀领导克兰布鲁克工业设计系。",
+      "src": "WD28@p55",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-BAERMANN"
+    },
+    {
+      "id": "wright",
+      "label": "弗兰克·劳埃德·赖特",
+      "en": "Frank Lloyd Wright",
+      "aliases": [
+        "赖特"
+      ],
+      "type": "人物",
+      "dates": "1867—1959",
+      "desc": "反对包豪斯教育方式因其非美国本土，但认可其学徒制；创办塔利埃森团学徒学院。",
+      "src": "WD28@p58",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WRIGHT"
+    },
+    {
+      "id": "fagus",
+      "label": "法格斯鞋楦厂",
+      "en": "Fagus Factory",
+      "aliases": [
+        "法古斯工厂"
+      ],
+      "type": "作品/器物",
+      "dates": "1911",
+      "desc": "格罗皮乌斯与阿道夫·迈耶设计，德国最早的玻璃幕墙建筑。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-FAGUS"
+    },
+    {
+      "id": "bauhaus_manifesto_cover",
+      "label": "包豪斯宣言封面『社会主义大教堂』",
+      "en": "Bauhaus Manifesto Cover",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1919",
+      "desc": "法宁格创作的木刻版画，以共同目的汇聚各手工业门类的伟大建筑奇迹。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-BAUHAUS-MANIFESTO-COVER"
+    },
+    {
+      "id": "bauhaus_emblem",
+      "label": "包豪斯校徽",
+      "en": "Bauhaus Emblem",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1922",
+      "desc": "奥斯卡·施莱默创作的环绕学校名称的人物侧面头像，沿用至闭校。",
+      "src": "WD21@p10",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-BAUHAUS-EMBLEM"
+    },
+    {
+      "id": "sommerfeld_house",
+      "label": "萨默菲尔德别墅",
+      "en": "Sommerfeld House",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1921",
+      "desc": "格罗皮乌斯为木材商萨默菲尔德设计，综合运用木刻、彩色玻璃与家具设计，体现包豪斯主流手工艺审美。",
+      "src": "WD21@p12",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-SOMMERFELD-HOUSE"
+    },
+    {
+      "id": "haus_am_horn",
+      "label": "霍恩街住宅",
+      "en": "Haus am Horn",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1923",
+      "desc": "穆赫设计、格罗皮乌斯与迈耶协助，运用德国最新材料与厨房设备，是廉价型大批量产品设计的范本。",
+      "src": "WD21@p13",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-HAUS-AM-HORN"
+    },
+    {
+      "id": "bauhaus_building",
+      "label": "德绍包豪斯校舍",
+      "en": "Bauhaus Building Dessau",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1926",
+      "desc": "格罗皮乌斯设计，将各功能空间整合于独立建筑，翼面覆玻璃幕墙，展现现代主义理性主义。",
+      "src": "WD21@p19",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-BAUHAUS-BUILDING"
+    },
+    {
+      "id": "wassily_chair",
+      "label": "瓦西里椅",
+      "en": "Wassily Chair",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1925",
+      "desc": "布劳耶设计，镀镍钢管框架配织物/皮革，灵感或来自自行车车把，为同事康定斯基设计故名。",
+      "src": "WD21@p19",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WASSILY-CHAIR"
+    },
+    {
+      "id": "cesca_chair",
+      "label": "西斯卡椅",
+      "en": "Cesca Chair",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1928",
+      "desc": "布劳耶设计的悬臂结构，仅结构部分用钢管，黑色木材靠背椅面，藤条紧绷框架。",
+      "src": "WD21@p27",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-CESCA-CHAIR"
+    },
+    {
+      "id": "mr10",
+      "label": "MR10悬臂钢管椅",
+      "en": "MR10 Chair",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1927",
+      "desc": "米斯基于马特·斯坦悬臂构想改良的镀铬钢管椅，线条简单，黑色皮革或柳条椅面。",
+      "src": "WD21@p27",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MR10"
+    },
+    {
+      "id": "kandem_lamp",
+      "label": "康登床头灯",
+      "en": "Kandem Lamp",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "—",
+      "desc": "布兰德设计，康汀·马修公司生产，灯罩与底座间可旋转支架令使用者自由变换照射角度。",
+      "src": "WD21@p19",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-KANDEM-LAMP"
+    },
+    {
+      "id": "jucker_lamp",
+      "label": "尤克尔-华根菲尔德台灯",
+      "en": "MT8 Lamp",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "—",
+      "desc": "尤克尔与华根菲尔德合作，环形金属底座、管状灯柱、半球状灯罩的经典几何形态。",
+      "src": "WD21@p12",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-JUCKER-LAMP"
+    },
+    {
+      "id": "sintrax",
+      "label": "辛特拉咖啡渗滤壶",
+      "en": "Sintrax Coffee Percolator",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1925—1930",
+      "desc": "马克斯与华根菲尔德在哈雷艺校为耶钠玻璃制品公司设计。",
+      "src": "WD21@p23",
+      "conf": "low",
+      "degree": 2,
+      "knowledge_unit_id": "KU-SINTRAX"
+    },
+    {
+      "id": "universal_alphabet",
+      "label": "通用字母表",
+      "en": "Universal Alphabet",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1925",
+      "desc": "拜耳以纯粹小写字母设计的字母表，排斥传统罗马字母，用圆环与弧线等基本元素组合，倡导文字交流效率。",
+      "src": "WD21@p20",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-UNIVERSAL-ALPHABET"
+    },
+    {
+      "id": "bauhaus_poster_1923",
+      "label": "1923年包豪斯展览海报",
+      "en": "Bauhaus Exhibition Poster 1923",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1923",
+      "desc": "约斯特·施密特设计，体现伊顿对比关系理论，『施密特式结构』紧密有序整合各元素。",
+      "src": "WD21@p13",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-BAUHAUS-POSTER-1923"
+    },
+    {
+      "id": "bauhausbücher",
+      "label": "包豪斯丛书",
+      "en": "Bauhausbücher",
+      "aliases": [
+        "包豪斯丛书"
+      ],
+      "type": "作品/器物",
+      "dates": "1925—1929",
+      "desc": "莫霍利与格罗皮乌斯合作编辑，原计划50本实际出版14本，含克利、康定斯基、马列维奇、莫霍利著作。",
+      "src": "WD21@p21",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-BAUHAUSBÜCHER"
+    },
+    {
+      "id": "tatlin_tower",
+      "label": "第三国际纪念塔",
+      "en": "Monument to the Third International",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1919—1920",
+      "desc": "塔特林设计，拟高于埃菲尔铁塔，因结构过于复杂未能建成。",
+      "src": "WD21@p6",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-TATLIN-TOWER"
+    },
+    {
+      "id": "barcelona_pavilion",
+      "label": "巴塞罗那德国馆",
+      "en": "Barcelona Pavilion",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1929",
+      "desc": "米斯设计，附镀铬金属条框架、皮革坐垫椅与十字支架玻璃咖啡桌。",
+      "src": "WD21@p28",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-BARCELONA-PAVILION"
+    },
+    {
+      "id": "weissenhof",
+      "label": "魏森霍夫住宅区",
+      "en": "Weissenhof Estate",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1927",
+      "desc": "米斯主持的国际建筑展，格罗皮乌斯、贝伦斯、柯布西耶、夏隆等参与，钢管椅广泛展示。",
+      "src": "WD21@p26",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WEISSENHOF"
+    },
+    {
+      "id": "frankfurt_kitchen",
+      "label": "法兰克福厨房",
+      "en": "Frankfurt Kitchen",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1926—",
+      "desc": "利霍茨基设计，以船上厨房形式、连续橱柜空间与金属抽屉实现效率化家居。",
+      "src": "WD21@p25",
+      "conf": "low",
+      "degree": 2,
+      "knowledge_unit_id": "KU-FRANKFURT-KITCHEN"
+    },
+    {
+      "id": "veshch_cover",
+      "label": "《物象》封面",
+      "en": "Veshch Cover",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1922",
+      "desc": "李西茨基设计，黑色斜线搭配水平标题，将字母视作构成元素，创造全新页面布局。",
+      "src": "WD21@p7",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-VESHCH-COVER"
+    },
+    {
+      "id": "torten_housing",
+      "label": "托腾住宅",
+      "en": "Törten Housing",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "—",
+      "desc": "迈耶时期由标准化组件构成的住宅，廉价高效模式渐在德国建筑业普及。",
+      "src": "WD21@p22",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-TORTEN-HOUSING"
+    },
+    {
+      "id": "gesamtkunstwerk",
+      "label": "总体艺术/大教堂理想",
+      "en": "Gesamtkunstwerk",
+      "aliases": [
+        "大教堂"
+      ],
+      "type": "概念",
+      "dates": "—",
+      "desc": "格罗皮乌斯将各手工业门类汇聚于大建筑体系下的乌托邦理想，包豪斯宣言封面即其象征。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-GESAMTKUNSTWERK"
+    },
+    {
+      "id": "art_tech_unity",
+      "label": "艺术与技术统一",
+      "en": "Unity of Art and Technology",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1923—",
+      "desc": "格罗皮乌斯1923年展览演讲阐述结合艺术与技术的新理念，标志包豪斯方向转变。",
+      "src": "WD21@p13",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-ART-TECH-UNITY"
+    },
+    {
+      "id": "master_form_master",
+      "label": "形式导师/工作室导师双轨制",
+      "en": "Master of Form / Workshop Master",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1919—",
+      "desc": "格罗皮乌斯在每个工作室配备艺术家『形式导师』与手工艺人『工作室导师』，引入艺术家角色于设计过程。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-MASTER-FORM-MASTER"
+    },
+    {
+      "id": "vorkurs",
+      "label": "基础课",
+      "en": "Vorkurs",
+      "aliases": [
+        "基础课程"
+      ],
+      "type": "概念",
+      "dates": "1919—",
+      "desc": "包豪斯教程关键环节，伊顿首创，莫霍利接手后成为芝加哥设计学校核心，打开学生思维尝试各种材料。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-VORKURS"
+    },
+    {
+      "id": "contrast_theory",
+      "label": "对比理论",
+      "en": "Contrast Theory",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "伊顿基础课中心，通过纹理雕刻、对比色、特殊材质雕塑与自然写生培养视觉词汇。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-CONTRAST-THEORY"
+    },
+    {
+      "id": "standardization",
+      "label": "标准化",
+      "en": "Standardization",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1914—",
+      "desc": "穆特修斯与凡·德·维尔德1914年争论焦点；德国标准委员会推行DIN，涵盖纸张标准尺寸。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-STANDARDIZATION"
+    },
+    {
+      "id": "mass_production",
+      "label": "批量化生产",
+      "en": "Mass Production",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1926—",
+      "desc": "格罗皮乌斯将工作室定义为『为批量化大生产和时代特征形态不断尝试创造新范本的实验室』。",
+      "src": "WD21@p18",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MASS-PRODUCTION"
+    },
+    {
+      "id": "neue_typographie",
+      "label": "新版式",
+      "en": "Die Neue Typographie",
+      "aliases": [
+        "新排版"
+      ],
+      "type": "概念",
+      "dates": "1923—",
+      "desc": "莫霍利1923年提出『一切版式都应无碍于交流』『摄影是新海报艺术的核心』；奇肖尔德1928年系统化十项准则。",
+      "src": "WD21@p14",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-NEUE-TYPOGRAPHIE"
+    },
+    {
+      "id": "neue_sachlichkeit",
+      "label": "新写实主义",
+      "en": "Neue Sachlichkeit",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1924—",
+      "desc": "1924年『无装饰的形式』展后成为进步艺术、设计与建筑的标志性理性审美观念。",
+      "src": "WD21@p14",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-NEUE-SACHLICHKEIT"
+    },
+    {
+      "id": "constructivism",
+      "label": "构成主义",
+      "en": "Constructivism",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1922—",
+      "desc": "以客观性艺术语言表现，李西茨基等主张『我们并非生活的修饰者，而是其组织者』，影响版式与海报。",
+      "src": "WD21@p7",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-CONSTRUCTIVISM"
+    },
+    {
+      "id": "functionalism",
+      "label": "功能主义",
+      "en": "Functionalism",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "强调形式服从功能、去除装饰的设计观，体现于华根菲尔德玻璃设计、米斯钢管椅。",
+      "src": "WD21@p16",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-FUNCTIONALISM"
+    },
+    {
+      "id": "form_ohne_ornament",
+      "label": "无装饰的形式",
+      "en": "Form ohne Ornament",
+      "aliases": [],
+      "type": "概念",
+      "dates": "1924",
+      "desc": "1924年德意志制造联盟展览，展品无论机器或手工制作均无装饰，标志摆脱表现主义转向理性审美。",
+      "src": "WD21@p14",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-FORM-OHNE-ORNAMENT"
+    },
+    {
+      "id": "machine_aesthetic",
+      "label": "机器美学",
+      "en": "Machine Aesthetic",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "柯布西耶宣称『机器是设计的理想模板』，与包豪斯工业化主张同构。",
+      "src": "WD22@p46",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-MACHINE-AESTHETIC"
+    },
+    {
+      "id": "international_style",
+      "label": "国际风格",
+      "en": "International Style",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "包豪斯与其成员流散后形成的跨国现代主义建筑与设计风格。",
+      "src": "WD21@p19",
+      "conf": "low",
+      "degree": 2,
+      "knowledge_unit_id": "KU-INTERNATIONAL-STYLE"
+    },
+    {
+      "id": "design_for_all",
+      "label": "为大众设计",
+      "en": "Design for All",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "廉价高效住宅与标准化家具的理想，贯穿于德绍时期、迈耶时期与『人民公寓』展览。",
+      "src": "WD21@p22",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-DESIGN-FOR-ALL"
+    },
+    {
+      "id": "new_architecture",
+      "label": "新建筑",
+      "en": "New Architecture",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "魏森霍夫展与各城市建筑项目推动的理性设计新建筑风格，柏林、法兰克福、斯图加特为窗口。",
+      "src": "WD21@p24",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-NEW-ARCHITECTURE"
+    },
+    {
+      "id": "bauhaus",
+      "label": "包豪斯运动",
+      "en": "Bauhaus",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "1919—1933",
+      "desc": "格罗皮乌斯创立的设计学校与运动，历经魏玛、德绍、柏林三时期，整合艺术与手工艺并转向工业生产。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 28,
+      "knowledge_unit_id": "KU-BAUHAUS"
+    },
+    {
+      "id": "werkbund",
+      "label": "德意志制造联盟",
+      "en": "Deutscher Werkbund",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "1907—",
+      "desc": "1914年科隆博览会标准化争论舞台，战后关注优质设计与建筑，1926年转向建筑问题并主办魏森霍夫展。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-WERKBUND"
+    },
+    {
+      "id": "arbeitsrat",
+      "label": "艺术工作者协会",
+      "en": "Arts Workers Council",
+      "aliases": [
+        "工作者协会"
+      ],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "格罗皮乌斯与陶特所属组织，主张前工业社会手工业模式，理念被融入包豪斯宣言。",
+      "src": "WD21@p3",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-ARBEITSRAT"
+    },
+    {
+      "id": "kunstkommission",
+      "label": "艺术委员会",
+      "en": "Art Commission",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "战后左翼艺术与建筑家团体，反感工业设计，试图营造前工业社会理想世界。",
+      "src": "WD21@p3",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-KUNSTKOMMISSION"
+    },
+    {
+      "id": "novembergruppe",
+      "label": "十一月学社",
+      "en": "November Group",
+      "aliases": [
+        "十一月组织"
+      ],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "激进艺术组织，对工业设计反感，与艺术委员会同为战后左翼文化团体。",
+      "src": "WD21@p3",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-NOVEMBERGRUPPE"
+    },
+    {
+      "id": "de_stijl",
+      "label": "风格派",
+      "en": "De Stijl",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "1917—",
+      "desc": "凡·杜斯伯格创办，主张客观法则与几何秩序；影响包豪斯版式与装饰艺术风格。",
+      "src": "WD21@p7",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-DE-STIJL"
+    },
+    {
+      "id": "dada_berlin",
+      "label": "柏林达达",
+      "en": "Berlin Dada",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "1917—1920",
+      "desc": "以蒙太奇批判魏玛政治文化价值，1920年『第一国际达达展』达顶点。",
+      "src": "WD21@p5",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-DADA-BERLIN"
+    },
+    {
+      "id": "constructivism_movement",
+      "label": "德国构成派",
+      "en": "German Constructivism",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "1922—1923",
+      "desc": "非苏俄分部，李西茨基、凡·杜斯伯格、莫霍利·纳吉等在柏林活跃，通过书籍封面与期刊展现构成价值。",
+      "src": "WD21@p7",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-CONSTRUCTIVISM-MOVEMENT"
+    },
+    {
+      "id": "jugendstil",
+      "label": "青年风格(新艺术)",
+      "en": "Jugendstil",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "德国新艺术运动，潘科等为其设计师，是包豪斯表现主义渊源之一。",
+      "src": "WD21@p23",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-JUGENDSTIL"
+    },
+    {
+      "id": "arts_crafts",
+      "label": "工艺美术运动",
+      "en": "Arts and Crafts Movement",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "莫里斯等倡导，影响包豪斯早期手工艺理想与克兰布鲁克学院。",
+      "src": "WD10@p1",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-ARTS-CRAFTS"
+    },
+    {
+      "id": "expressionism",
+      "label": "表现主义",
+      "en": "Expressionism",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "魏玛时期包豪斯教员多来自表现主义阵营，直至1923年莫霍利加入才改变。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-EXPRESSIONISM"
+    },
+    {
+      "id": "pureism",
+      "label": "纯粹主义",
+      "en": "Purism",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "1920—",
+      "desc": "柯布西耶与奥泽方在《新精神》提出，赞颂立方体、圆锥等纯粹形式与机器美学。",
+      "src": "WD22@p44",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-PUREISM"
+    },
+    {
+      "id": "weimar_bauhaus",
+      "label": "魏玛包豪斯",
+      "en": "Bauhaus Weimar",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1919—1924",
+      "desc": "沿用凡·德·维尔德工艺美术学校校舍与部分教员，1924年被图林根议会关闭。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 14,
+      "knowledge_unit_id": "KU-WEIMAR-BAUHAUS"
+    },
+    {
+      "id": "dessau_bauhaus",
+      "label": "德绍包豪斯",
+      "en": "Bauhaus Dessau",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1925—1932",
+      "desc": "在德绍市长赫西推动下复校，工作室转向批量化产品范本，1932年被德绍议会关闭。",
+      "src": "WD21@p14",
+      "conf": "high",
+      "degree": 12,
+      "knowledge_unit_id": "KU-DESSAU-BAUHAUS"
+    },
+    {
+      "id": "berlin_bauhaus",
+      "label": "柏林包豪斯",
+      "en": "Bauhaus Berlin",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1932—1933",
+      "desc": "米斯将学校迁至柏林空置电话工厂，1933年8月被迫关闭。",
+      "src": "WD21@p23",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-BERLIN-BAUHAUS"
+    },
+    {
+      "id": "weimar_arts_school",
+      "label": "魏玛工艺美术学校",
+      "en": "Weimar Arts and Crafts School",
+      "aliases": [],
+      "type": "机构",
+      "dates": "—",
+      "desc": "凡·德·维尔德设计校舍，为包豪斯沿用。",
+      "src": "WD21@p10",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-WEIMAR-ARTS-SCHOOL"
+    },
+    {
+      "id": "burg_giebichenstein",
+      "label": "哈雷艺术和设计学院",
+      "en": "Burg Giebichenstein Halle",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1915—",
+      "desc": "与包豪斯关系最紧密，保罗·泰尔施创办，马克斯1928年任校长，多位包豪斯学生加入。",
+      "src": "WD21@p23",
+      "conf": "medium",
+      "degree": 3,
+      "knowledge_unit_id": "KU-BURG-GIEBICHENSTEIN"
+    },
+    {
+      "id": "itten_school",
+      "label": "伊顿学校",
+      "en": "Itten School",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1926—",
+      "desc": "伊顿1926年在柏林开办，课程根植于包豪斯基础课，穆赫、帕普、莫霍利妻子露西娅任教。",
+      "src": "WD21@p24",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-ITTEN-SCHOOL"
+    },
+    {
+      "id": "riemann_school",
+      "label": "黎曼学校",
+      "en": "Reimann-Schule",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1902—",
+      "desc": "黎曼夫妇创办于柏林，实用美术课程，与制造联盟联系紧密。",
+      "src": "WD21@p24",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-RIEMANN-SCHOOL"
+    },
+    {
+      "id": "black_mountain",
+      "label": "黑山学院",
+      "en": "Black Mountain College",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1933—",
+      "desc": "1933年成立于美国，约瑟夫与安妮·亚伯斯在此保留包豪斯精神。",
+      "src": "WD28@p57",
+      "conf": "medium",
+      "degree": 6,
+      "knowledge_unit_id": "KU-BLACK-MOUNTAIN"
+    },
+    {
+      "id": "new_bauhaus",
+      "label": "新包豪斯(芝加哥)",
+      "en": "New Bauhaus Chicago",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1937—",
+      "desc": "莫霍利1937年受『艺术与工业联合会』邀请创办，1942年改设计学校，1944年改设计学院，1949年并入伊利诺伊理工。",
+      "src": "WD28@p56",
+      "conf": "high",
+      "degree": 6,
+      "knowledge_unit_id": "KU-NEW-BAUHAUS"
+    },
+    {
+      "id": "cranbrook",
+      "label": "克兰布鲁克学院",
+      "en": "Cranbrook Academy",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1932—",
+      "desc": "沙里宁创办于密歇根，根植艺术与工艺美术运动及斯堪的纳维亚浪漫主义，培养埃姆斯等。",
+      "src": "WD28@p55",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-CRANBROOK"
+    },
+    {
+      "id": "malik_verlag",
+      "label": "马利克出版社",
+      "en": "Malik-Verlag",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1916—1947",
+      "desc": "维兰特·赫兹菲尔德创办，哈特菲尔德任艺术总监，出版左翼出版物。",
+      "src": "WD21@p4",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-MALIK-VERLAG"
+    },
+    {
+      "id": "bauhaus_gmbh",
+      "label": "包豪斯公司",
+      "en": "Bauhaus GmbH",
+      "aliases": [],
+      "type": "机构",
+      "dates": "—",
+      "desc": "在木材商萨默菲尔德资助下成立，推广包豪斯工业设计产品。",
+      "src": "WD21@p19",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-BAUHAUS-GMBH"
+    },
+    {
+      "id": "standard_furniture",
+      "label": "标准家具公司",
+      "en": "Standard Furniture",
+      "aliases": [],
+      "type": "机构",
+      "dates": "—",
+      "desc": "布劳耶与合作者在柏林开设，将瓦西里椅等引入市场。",
+      "src": "WD21@p19",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-STANDARD-FURNITURE"
+    },
+    {
+      "id": "thuringian_parliament",
+      "label": "图林根议会",
+      "en": "Thuringian Parliament",
+      "aliases": [],
+      "type": "机构",
+      "dates": "—",
+      "desc": "1924年右翼分子入选后缩减包豪斯经费并关闭学校。",
+      "src": "WD21@p14",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-THURINGIAN-PARLIAMENT"
+    },
+    {
+      "id": "dessau_council",
+      "label": "德绍市政委员会",
+      "en": "Dessau City Council",
+      "aliases": [],
+      "type": "机构",
+      "dates": "—",
+      "desc": "1930年迫使迈耶辞职，1932年含众多纳粹党人时关闭包豪斯。",
+      "src": "WD21@p22",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-DESSAU-COUNCIL"
+    },
+    {
+      "id": "weissenhof_exhibition",
+      "label": "魏森霍夫国际建筑展",
+      "en": "Weissenhof International Exhibition",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1927",
+      "desc": "德意志制造联盟主办，米斯主持，展示欧洲建筑最先进思想。",
+      "src": "WD21@p26",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WEISSENHOF-EXHIBITION"
+    },
+    {
+      "id": "ciam",
+      "label": "国际现代建筑协会",
+      "en": "CIAM",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1928—",
+      "desc": "包豪斯成员参与的国际建筑组织，与『现代艺术家联盟』对照。",
+      "src": "WD21@p21",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-CIAM"
+    },
+    {
+      "id": "werkbund_debate_1914",
+      "label": "1914年科隆标准化争论",
+      "en": "Werkbund Cologne Debate 1914",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1914",
+      "desc": "穆特修斯与凡·德·维尔德就工业生产中标准化与艺术个性展开争论。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-WERKBUND-DEBATE-1914"
+    },
+    {
+      "id": "bauhaus_founding_1919",
+      "label": "包豪斯成立",
+      "en": "Bauhaus Founding",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1919",
+      "desc": "格罗皮乌斯4月任校长，合并工艺美术学校与艺术学校，发表宣言。",
+      "src": "WD21@p3",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-BAUHAUS-FOUNDING-1919"
+    },
+    {
+      "id": "bauhaus_exhibition_1923",
+      "label": "1923年包豪斯展览",
+      "en": "Bauhaus Exhibition 1923",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1923",
+      "desc": "在图林根政府压力下展示四年成果，格罗皮乌斯演讲阐述艺术与技术结合，拜耳封面、莫霍利新版式、霍恩街住宅亮相。",
+      "src": "WD21@p13",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-BAUHAUS-EXHIBITION-1923"
+    },
+    {
+      "id": "weimar_closure_1924",
+      "label": "魏玛包豪斯关闭",
+      "en": "Weimar Bauhaus Closure",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1924",
+      "desc": "右翼分子入选图林根议会，以『过于全球化』等理由缩减经费并关闭学校。",
+      "src": "WD21@p14",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-WEIMAR-CLOSURE-1924"
+    },
+    {
+      "id": "dessau_move_1925",
+      "label": "包豪斯迁德绍",
+      "en": "Move to Dessau",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1925",
+      "desc": "德绍市长赫西推动复校，工作室转向批量化产品范本设计。",
+      "src": "WD21@p14",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-DESSAU-MOVE-1925"
+    },
+    {
+      "id": "weissenhof_1927",
+      "label": "魏森霍夫展",
+      "en": "Weissenhof Exhibition",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1927",
+      "desc": "米斯主持，钢管椅广泛展示，成为现代家具设计转折点。",
+      "src": "WD21@p26",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-WEISSENHOF-1927"
+    },
+    {
+      "id": "gropius_resign_1928",
+      "label": "格罗皮乌斯辞职",
+      "en": "Gropius Resignation",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1928",
+      "desc": "格罗皮乌斯年初辞职，拜耳、莫霍利、布劳耶同期离开，留下难以填补的鸿沟。",
+      "src": "WD21@p21",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-GROPIUS-RESIGN-1928"
+    },
+    {
+      "id": "meyer_dismissal_1930",
+      "label": "迈耶辞职与包豪斯旅赴苏",
+      "en": "Meyer Dismissal & Bauhaus Brigade",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1930",
+      "desc": "迈耶因政治态度被德绍委员会命辞职，带部分学生组成『包豪斯旅』赴苏联参与五年计划建筑项目。",
+      "src": "WD21@p22",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-MEYER-DISMISSAL-1930"
+    },
+    {
+      "id": "mies_directorship_1932",
+      "label": "米斯任校长与德绍关闭",
+      "en": "Mies Directorship & Dessau Closure",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1932",
+      "desc": "米斯接任，重心转向建筑；年末德绍议会关闭包豪斯，学校迁柏林。",
+      "src": "WD21@p23",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-MIES-DIRECTORSHIP-1932"
+    },
+    {
+      "id": "berlin_closure_1933",
+      "label": "柏林包豪斯关闭",
+      "en": "Berlin Bauhaus Closure",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1933",
+      "desc": "1933年8月米斯被迫关闭学校，现代主义价值观与纳粹截然不同。",
+      "src": "WD21@p23",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-BERLIN-CLOSURE-1933"
+    },
+    {
+      "id": "new_bauhaus_found_1937",
+      "label": "新包豪斯创办",
+      "en": "New Bauhaus Founded",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1937",
+      "desc": "莫霍利赴芝加哥创办『新包豪斯』，将包豪斯基础课与实验精神移植美国。",
+      "src": "WD28@p56",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-NEW-BAUHAUS-FOUND-1937"
+    },
+    {
+      "id": "bauhaus_books_pub",
+      "label": "包豪斯丛书出版",
+      "en": "Bauhausbücher Publication",
+      "aliases": [],
+      "type": "事件",
+      "dates": "1925—1929",
+      "desc": "莫霍利与格罗皮乌斯编辑，原计划50本实际14本，加深公众对包豪斯认识。",
+      "src": "WD21@p21",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-BAUHAUS-BOOKS-PUB"
+    },
+    {
+      "id": "manifesto_doc",
+      "label": "包豪斯宣言",
+      "en": "Bauhaus Manifesto",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1919",
+      "desc": "格罗皮乌斯起草，号召所有手工业置于大建筑体系下，法宁格作封面木刻。",
+      "src": "WD21@p10",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MANIFESTO-DOC"
+    },
+    {
+      "id": "point_line_plane",
+      "label": "《点线面》",
+      "en": "Point and Line to Plane",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1926",
+      "desc": "康定斯基著，包豪斯丛书之一。",
+      "src": "WD21@p21",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-POINT-LINE-PLANE"
+    },
+    {
+      "id": "pedagogical_sketchbook",
+      "label": "《写生教学》",
+      "en": "Pedagogical Sketchbook",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1925",
+      "desc": "保罗·克利著，包豪斯丛书之一。",
+      "src": "WD21@p21",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-PEDAGOGICAL-SKETCHBOOK"
+    },
+    {
+      "id": "painting_photography_film",
+      "label": "《绘画摄影电影》",
+      "en": "Painting Photography Film",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1925",
+      "desc": "莫霍利·纳吉著，包豪斯丛书之一，含无相机摄影探索。",
+      "src": "WD21@p21",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-PAINTING-PHOTOGRAPHY-FILM"
+    },
+    {
+      "id": "non_objective_world",
+      "label": "《抽象世界》",
+      "en": "The Non-Objective World",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1925",
+      "desc": "马列维奇著，包豪斯丛书之一。",
+      "src": "WD21@p21",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-NON-OBJECTIVE-WORLD"
+    },
+    {
+      "id": "neue_typographie_moholy",
+      "label": "《新版式》(莫霍利)",
+      "en": "The New Typography",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1923",
+      "desc": "莫霍利在1923年包豪斯目录发表的随笔，提『一切版式都应无碍于交流』。",
+      "src": "WD21@p14",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-NEUE-TYPOGRAPHIE-MOHOLY"
+    },
+    {
+      "id": "neue_typographie_tschichold",
+      "label": "《新版式》(奇肖尔德)",
+      "en": "Die Neue Typographie",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1928",
+      "desc": "奇肖尔德著，系统阐述新版式十项准则在各类图形设计中的应用。",
+      "src": "WD21@p34",
+      "conf": "high",
+      "degree": 0,
+      "knowledge_unit_id": "KU-NEUE-TYPOGRAPHIE-TSCHICHOLD"
+    },
+    {
+      "id": "veshch_journal",
+      "label": "《物象》杂志",
+      "en": "Veshch",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1922",
+      "desc": "李西茨基与爱伦堡在柏林编辑，意图成为欧洲与苏俄艺术家交流桥梁。",
+      "src": "WD21@p7",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-VESHCH-JOURNAL"
+    },
+    {
+      "id": "mecano_journal",
+      "label": "《机械》杂志",
+      "en": "Mécano",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1922—1923",
+      "desc": "凡·杜斯伯格编辑，出版四期，混合达达与风格派立场。",
+      "src": "WD21@p8",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-MECANO-JOURNAL"
+    },
+    {
+      "id": "merz_journal",
+      "label": "《墨茨》杂志",
+      "en": "Merz",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1923—",
+      "desc": "施维特斯不定期出版，刊发先锋诗作与李西茨基《版式形貌》。",
+      "src": "WD21@p8",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MERZ-JOURNAL"
+    },
+    {
+      "id": "toward_new_architecture",
+      "label": "《走向新建筑》",
+      "en": "Toward a New Architecture",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1923",
+      "desc": "柯布西耶著，坚持机器美学论战，与包豪斯工业化主张呼应。",
+      "src": "WD22@p46",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-TOWARD-NEW-ARCHITECTURE"
+    },
+    {
+      "id": "visual_language_book",
+      "label": "《视觉语言》",
+      "en": "Visual Language",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1944",
+      "desc": "凯普斯在芝加哥出版，阐述灯光、空间、线条、色彩与蒙太奇等抽象元素的教学。",
+      "src": "WD28@p57",
+      "conf": "medium",
+      "degree": 0,
+      "knowledge_unit_id": "KU-VISUAL-LANGUAGE-BOOK"
+    },
+    {
+      "id": "alpine_architecture",
+      "label": "《阿尔卑斯山的建筑》",
+      "en": "Alpine Architecture",
+      "aliases": [],
+      "type": "文献",
+      "dates": "—",
+      "desc": "陶特著，宣称重回手工业与农业基础上的小型社会。",
+      "src": "WD21@p4",
+      "conf": "low",
+      "degree": 0,
+      "knowledge_unit_id": "KU-ALPINE-ARCHITECTURE"
+    },
+    {
+      "id": "rietveld",
+      "label": "格里特·里特维尔德",
+      "en": "Gerrit Rietveld",
+      "aliases": [
+        "里特维尔德"
+      ],
+      "type": "人物",
+      "dates": "1888—1964",
+      "desc": "荷兰家具设计师，倡导简约线形结构，深刻影响布劳耶的椅具设计。",
+      "src": "WD21@p12",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-RIETVELD"
+    },
+    {
+      "id": "ehrenburg",
+      "label": "伊利亚·爱伦堡",
+      "en": "Ilya Ehrenburg",
+      "aliases": [
+        "爱伦堡"
+      ],
+      "type": "人物",
+      "dates": "1891—1967",
+      "desc": "俄罗斯作家，与李西茨基合作编辑《物象》杂志。",
+      "src": "WD21@p7",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-EHRENBURG"
+    },
+    {
+      "id": "frederick",
+      "label": "克里斯汀·弗雷德里克",
+      "en": "Christine Frederick",
+      "aliases": [
+        "弗雷德里克"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "美国作家，《新家政：家庭管理中的效率研究》1922年译成德语，启发法兰克福厨房的效率观。",
+      "src": "WD21@p25",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-FREDERICK"
+    },
+    {
+      "id": "simmons",
+      "label": "舍温·西蒙斯",
+      "en": "Sherwin Simmons",
+      "aliases": [
+        "Simmons"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "设计史学者，撰有关于柏林达达与魏玛政治图像的辩论性论文。",
+      "src": "WD21@p41",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-SIMMONS"
+    },
+    {
+      "id": "wingler",
+      "label": "汉斯·温勒",
+      "en": "Hans Wingler",
+      "aliases": [
+        "Wingler"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "《包豪斯：魏玛、德绍、柏林、芝加哥》作者，该书囊括极丰富的图像与档案资料。",
+      "src": "WD21@p40",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WINGLER"
+    },
+    {
+      "id": "whitford",
+      "label": "弗兰克·怀特佛德",
+      "en": "Frank Whitford",
+      "aliases": [
+        "Whitford"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "《包豪斯》作者，重心偏魏玛时期，为优秀短篇概要。",
+      "src": "WD21@p40",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WHITFORD"
+    },
+    {
+      "id": "nerdinger",
+      "label": "温弗里德·奈丁格",
+      "en": "Winfried Nerdinger",
+      "aliases": [
+        "Nerdinger"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "《包豪斯现代社会主义：追随与崇拜》作者。",
+      "src": "WD21@p40",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-NERDINGER"
+    },
+    {
+      "id": "neumann",
+      "label": "埃克哈德·纽曼",
+      "en": "Eckhard Neumann",
+      "aliases": [
+        "Neumann"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "编辑《包豪斯和包豪斯的人们》与《20世纪的功能性图像设计》，使用第一手资料。",
+      "src": "WD21@p40",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-NEUMANN"
+    },
+    {
+      "id": "mcquaid",
+      "label": "玛蒂尔达·麦奎德",
+      "en": "Matilda McQuaid",
+      "aliases": [
+        "McQuaid"
+      ],
+      "type": "人物",
+      "dates": "—",
+      "desc": "展览目录《莉莉·赖希：设计师和建筑师》作者，丰富魏玛女性建筑师史料。",
+      "src": "WD21@p40",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MCQUAID"
+    },
+    {
+      "id": "ehmcke",
+      "label": "弗里茨·海尔默特·埃姆克",
+      "en": "Fritz Hellmut Ehmcke",
+      "aliases": [
+        "埃姆克"
+      ],
+      "type": "人物",
+      "dates": "1874—1965",
+      "desc": "德国商业艺术家、历史学家称其为『现代保守主义者』，带着对包豪斯及新版式的批评。",
+      "src": "WD21@p30",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-EHMCKE"
+    },
+    {
+      "id": "art_individual",
+      "label": "艺术个性",
+      "en": "Artistic Individuality",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "凡·德·维尔德在1914年争论中主张的价值，与穆特修斯的标准化相对立。",
+      "src": "WD21@p3",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-ART-INDIVIDUAL"
+    },
+    {
+      "id": "traditional_typography",
+      "label": "传统手写体版式",
+      "en": "Traditional Typography",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "以手绘图像与手写字体为衡量标准的商业艺术传统，被新版式挑战。",
+      "src": "WD21@p34",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-TRADITIONAL-TYPOGRAPHY"
+    },
+    {
+      "id": "traditional_decoration",
+      "label": "传统装饰",
+      "en": "Traditional Decoration",
+      "aliases": [],
+      "type": "概念",
+      "dates": "—",
+      "desc": "历史主义与新艺术运动的华丽装饰，构成现代主义反对的对象。",
+      "src": "WD22@p46",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-TRADITIONAL-DECORATION"
+    },
+    {
+      "id": "merz",
+      "label": "墨茨运动",
+      "en": "Merz",
+      "aliases": [],
+      "type": "流派/运动",
+      "dates": "—",
+      "desc": "施维特斯在汉诺威发起的单人运动，词源为德语『商业』末四字母。",
+      "src": "WD21@p8",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-MERZ"
+    },
+    {
+      "id": "futura",
+      "label": "未来体",
+      "en": "Futura",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1927",
+      "desc": "保罗·伦纳设计的几何无衬线字体，鲍尔铸字厂发行，成为广告与现代文学最常用字体。",
+      "src": "WD21@p32",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-FUTURA"
+    },
+    {
+      "id": "struggle_utopia",
+      "label": "《乌托邦的奋斗》",
+      "en": "The Struggle for Utopia",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1997",
+      "desc": "教材笔者所著，讨论罗德琴科、李西茨基、莫霍利·纳吉与德国构成主义。",
+      "src": "WD21@p41",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-STRUGGLE-UTOPIA"
+    },
+    {
+      "id": "weimar_republic",
+      "label": "魏玛共和国",
+      "en": "Weimar Republic",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1918—1933",
+      "desc": "1918年11月成立的德国议会制共和国，1919—1933年间艺术与设计领域价值冲突激烈。",
+      "src": "WD21@p2",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-WEIMAR-REPUBLIC"
+    },
+    {
+      "id": "nazi",
+      "label": "纳粹党",
+      "en": "Nazi Party",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1920—1945",
+      "desc": "德国国家社会主义工人党，1933年希特勒任首脑，反对现代主义设计并关闭包豪斯。",
+      "src": "WD21@p11",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-NAZI"
+    },
+    {
+      "id": "right_wing",
+      "label": "图林根右翼势力",
+      "en": "Thuringian Right-wingers",
+      "aliases": [],
+      "type": "机构",
+      "dates": "1924—",
+      "desc": "1924年入选图林根议会的右翼分子，以『过于全球化』为由关闭魏玛包豪斯。",
+      "src": "WD21@p14",
+      "conf": "medium",
+      "degree": 1,
+      "knowledge_unit_id": "KU-RIGHT-WING"
+    },
+    {
+      "id": "usa",
+      "label": "美国",
+      "en": "United States",
+      "aliases": [],
+      "type": "地点",
+      "dates": "—",
+      "desc": "包豪斯成员1933年后流散目的地，莫霍利、亚伯斯、格罗皮乌斯等移植包豪斯教育。",
+      "src": "WD28@p56",
+      "conf": "high",
+      "degree": 4,
+      "knowledge_unit_id": "KU-USA"
+    },
+    {
+      "id": "ussr",
+      "label": "苏联",
+      "en": "USSR",
+      "aliases": [],
+      "type": "地点",
+      "dates": "—",
+      "desc": "1930年迈耶率『包豪斯旅』赴苏参与第一个五年计划建筑项目。",
+      "src": "WD21@p22",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-USSR"
+    },
+    {
+      "id": "switzerland",
+      "label": "瑞士",
+      "en": "Switzerland",
+      "aliases": [],
+      "type": "地点",
+      "dates": "—",
+      "desc": "奇肖尔德1933年后移居地，新版式在此及荷兰、捷克斯洛伐克持续发展。",
+      "src": "WD21@p35",
+      "conf": "medium",
+      "degree": 2,
+      "knowledge_unit_id": "KU-SWITZERLAND"
+    },
+    {
+      "id": "hausmann_tatlin",
+      "label": "《塔特林在家中》",
+      "en": "Tatlin at Home",
+      "aliases": [],
+      "type": "作品/器物",
+      "dates": "1920",
+      "desc": "豪斯曼的蒙太奇作品，名称指向苏俄艺术家塔特林，满足无意识探索兴趣。",
+      "src": "WD21@p6",
+      "conf": "low",
+      "degree": 1,
+      "knowledge_unit_id": "KU-HAUSMANN-TATLIN"
+    }
+  ],
+  "relations": [
+    {
+      "subj": "gropius",
+      "pred": "师承/影响",
+      "obj": "behrens",
+      "src": "WD21@p3",
+      "note": "格罗皮乌斯战前短暂任职贝伦斯工作室",
+      "conf": "high",
+      "relation_id": "REL-001"
+    },
+    {
+      "subj": "gropius",
+      "pred": "师承/影响",
+      "obj": "van_de_velde",
+      "src": "WD21@p3",
+      "note": "包豪斯沿用凡·德·维尔德的校舍与部分教员",
+      "conf": "high",
+      "relation_id": "REL-002"
+    },
+    {
+      "subj": "gropius",
+      "pred": "师承/影响",
+      "obj": "arbeitsrat",
+      "src": "WD21@p3",
+      "note": "格罗皮乌斯为工作者协会忠实拥护者，理念融入宣言",
+      "conf": "high",
+      "relation_id": "REL-003"
+    },
+    {
+      "subj": "taut",
+      "pred": "师承/影响",
+      "obj": "scheerbart",
+      "src": "WD21@p4",
+      "note": "陶特为史克尔巴特诗歌构想神秘主义玻璃圣殿",
+      "conf": "medium",
+      "relation_id": "REL-004"
+    },
+    {
+      "subj": "breuer",
+      "pred": "师承/影响",
+      "obj": "rietveld",
+      "src": "WD21@p12",
+      "note": "布劳耶兴趣转向里特维尔德倡导的简约线形结构",
+      "conf": "high",
+      "relation_id": "REL-005"
+    },
+    {
+      "subj": "muche",
+      "pred": "师承/影响",
+      "obj": "itten",
+      "src": "WD21@p11",
+      "note": "穆赫挂毯设计明显受伊顿影响",
+      "conf": "medium",
+      "relation_id": "REL-006"
+    },
+    {
+      "subj": "klee",
+      "pred": "师承/影响",
+      "obj": "itten",
+      "src": "WD21@p11",
+      "note": "克利的基础设计课程是对伊顿基础课的补充",
+      "conf": "medium",
+      "relation_id": "REL-007"
+    },
+    {
+      "subj": "moholy",
+      "pred": "师承/影响",
+      "obj": "doesburg",
+      "src": "WD21@p14",
+      "note": "莫霍利内页再现凡·杜斯伯格与李西茨基的理性范式",
+      "conf": "high",
+      "relation_id": "REL-008"
+    },
+    {
+      "subj": "moholy",
+      "pred": "师承/影响",
+      "obj": "lissitzky",
+      "src": "WD21@p14",
+      "note": "莫霍利新版式受李西茨基理性版式影响",
+      "conf": "high",
+      "relation_id": "REL-009"
+    },
+    {
+      "subj": "tschichold",
+      "pred": "师承/影响",
+      "obj": "moholy",
+      "src": "WD21@p33",
+      "note": "奇肖尔德参观包豪斯展，最强影响来自莫霍利新版式",
+      "conf": "high",
+      "relation_id": "REL-010"
+    },
+    {
+      "subj": "tschichold",
+      "pred": "师承/影响",
+      "obj": "lissitzky",
+      "src": "WD21@p33",
+      "note": "奇肖尔德引入李西茨基《关于两个正方形》等思想",
+      "conf": "high",
+      "relation_id": "REL-011"
+    },
+    {
+      "subj": "bayer",
+      "pred": "师承/影响",
+      "obj": "moholy",
+      "src": "WD21@p20",
+      "note": "拜耳无衬线字体源自莫霍利1923新版式原则",
+      "conf": "high",
+      "relation_id": "REL-012"
+    },
+    {
+      "subj": "brandt",
+      "pred": "师承/影响",
+      "obj": "moholy",
+      "src": "WD21@p12",
+      "note": "布兰德运用莫霍利结构主义几何形体设计器皿",
+      "conf": "high",
+      "relation_id": "REL-013"
+    },
+    {
+      "subj": "jucker",
+      "pred": "师承/影响",
+      "obj": "moholy",
+      "src": "WD21@p12",
+      "note": "尤克尔台灯运用莫霍利几何设计语言",
+      "conf": "medium",
+      "relation_id": "REL-014"
+    },
+    {
+      "subj": "doesburg",
+      "pred": "师承/影响",
+      "obj": "tschichold",
+      "src": "WD21@p33",
+      "note": "奇肖尔德以杜斯伯格等先锋派为例证准则",
+      "conf": "medium",
+      "relation_id": "REL-015"
+    },
+    {
+      "subj": "schwitters",
+      "pred": "师承/影响",
+      "obj": "doesburg",
+      "src": "WD21@p8",
+      "note": "施维特斯与杜斯伯格合作《机械》杂志",
+      "conf": "medium",
+      "relation_id": "REL-016"
+    },
+    {
+      "subj": "lihotzky",
+      "pred": "师承/影响",
+      "obj": "frederick",
+      "src": "WD21@p25",
+      "note": "利霍茨基受弗雷德里克《新家政》效率观激发",
+      "conf": "low",
+      "relation_id": "REL-017"
+    },
+    {
+      "subj": "kepes",
+      "pred": "师承/影响",
+      "obj": "moholy",
+      "src": "WD28@p57",
+      "note": "凯普斯曾与莫霍利在柏林伦敦共事，承接其照明车间",
+      "conf": "medium",
+      "relation_id": "REL-018"
+    },
+    {
+      "subj": "albers",
+      "pred": "师承/影响",
+      "obj": "stotzl",
+      "src": "WD28@p57",
+      "note": "安妮·亚伯斯曾在斯托尔兹手下学习编织",
+      "conf": "medium",
+      "relation_id": "REL-019"
+    },
+    {
+      "subj": "new_bauhaus",
+      "pred": "师承/影响",
+      "obj": "weimar_bauhaus",
+      "src": "WD28@p56",
+      "note": "芝加哥设计学校基础课源自魏玛包豪斯",
+      "conf": "high",
+      "relation_id": "REL-020"
+    },
+    {
+      "subj": "black_mountain",
+      "pred": "师承/影响",
+      "obj": "bauhaus",
+      "src": "WD28@p57",
+      "note": "黑山学院约瑟夫·亚伯斯延续包豪斯精神",
+      "conf": "high",
+      "relation_id": "REL-021"
+    },
+    {
+      "subj": "cranbrook",
+      "pred": "师承/影响",
+      "obj": "bauhaus",
+      "src": "WD28@p55",
+      "note": "沙里宁校园规划与包豪斯校舍理念相呼应",
+      "conf": "medium",
+      "relation_id": "REL-022"
+    },
+    {
+      "subj": "constructivism",
+      "pred": "师承/影响",
+      "obj": "de_stijl",
+      "src": "WD21@p7",
+      "note": "德国构成派与风格派共享几何秩序追求",
+      "conf": "medium",
+      "relation_id": "REL-023"
+    },
+    {
+      "subj": "pureism",
+      "pred": "师承/影响",
+      "obj": "behrens",
+      "src": "WD22@p49",
+      "note": "柯布西耶家具理念接近贝伦斯在联盟争论中的理论",
+      "conf": "low",
+      "relation_id": "REL-024"
+    },
+    {
+      "subj": "international_style",
+      "pred": "师承/影响",
+      "obj": "bauhaus",
+      "src": "WD21@p19",
+      "note": "包豪斯理性主义成为国际风格源头",
+      "conf": "medium",
+      "relation_id": "REL-025"
+    },
+    {
+      "subj": "gropius",
+      "pred": "提出/阐释",
+      "obj": "manifesto_doc",
+      "src": "WD21@p10",
+      "note": "格罗皮乌斯熔铸工作者协会理念成为包豪斯宣言",
+      "conf": "high",
+      "relation_id": "REL-026"
+    },
+    {
+      "subj": "gropius",
+      "pred": "提出/阐释",
+      "obj": "gesamtkunstwerk",
+      "src": "WD21@p10",
+      "note": "要求所有手工业置于大建筑体系下",
+      "conf": "high",
+      "relation_id": "REL-027"
+    },
+    {
+      "subj": "gropius",
+      "pred": "提出/阐释",
+      "obj": "art_tech_unity",
+      "src": "WD21@p13",
+      "note": "1923年展览演讲阐述结合艺术与技术的新理念",
+      "conf": "high",
+      "relation_id": "REL-028"
+    },
+    {
+      "subj": "gropius",
+      "pred": "提出/阐释",
+      "obj": "mass_production",
+      "src": "WD21@p18",
+      "note": "将工作室定义为批量化生产新范本的实验室",
+      "conf": "high",
+      "relation_id": "REL-029"
+    },
+    {
+      "subj": "itten",
+      "pred": "提出/阐释",
+      "obj": "contrast_theory",
+      "src": "WD21@p10",
+      "note": "伊顿基础课以对比理论为中心",
+      "conf": "high",
+      "relation_id": "REL-030"
+    },
+    {
+      "subj": "moholy",
+      "pred": "提出/阐释",
+      "obj": "neue_typographie",
+      "src": "WD21@p14",
+      "note": "莫霍利《新版式》随笔：一切版式都应无碍于交流",
+      "conf": "high",
+      "relation_id": "REL-031"
+    },
+    {
+      "subj": "moholy",
+      "pred": "提出/阐释",
+      "obj": "vorkurs",
+      "src": "WD21@p12",
+      "note": "接替伊顿后重塑基础课程，强调工业设计",
+      "conf": "high",
+      "relation_id": "REL-032"
+    },
+    {
+      "subj": "tschichold",
+      "pred": "提出/阐释",
+      "obj": "neue_typographie",
+      "src": "WD21@p33",
+      "note": "1928年著书系统化十项准则",
+      "conf": "high",
+      "relation_id": "REL-033"
+    },
+    {
+      "subj": "lissitzky",
+      "pred": "提出/阐释",
+      "obj": "constructivism",
+      "src": "WD21@p7",
+      "note": "《物象》编辑宣言：我们并非生活的修饰者而是组织者",
+      "conf": "high",
+      "relation_id": "REL-034"
+    },
+    {
+      "subj": "doesburg",
+      "pred": "提出/阐释",
+      "obj": "de_stijl",
+      "src": "WD21@p7",
+      "note": "凡·杜斯伯格发起风格派运动",
+      "conf": "high",
+      "relation_id": "REL-035"
+    },
+    {
+      "subj": "muthesius",
+      "pred": "提出/阐释",
+      "obj": "standardization",
+      "src": "WD21@p3",
+      "note": "在1914科隆博览会主张工业标准化",
+      "conf": "high",
+      "relation_id": "REL-036"
+    },
+    {
+      "subj": "van_de_velde",
+      "pred": "提出/阐释",
+      "obj": "art_individual",
+      "src": "WD21@p3",
+      "note": "主张工业生产中保持艺术个性（对手概念）",
+      "conf": "medium",
+      "relation_id": "REL-037"
+    },
+    {
+      "subj": "kandinsky",
+      "pred": "提出/阐释",
+      "obj": "point_line_plane",
+      "src": "WD21@p21",
+      "note": "包豪斯丛书《点线面》作者",
+      "conf": "medium",
+      "relation_id": "REL-038"
+    },
+    {
+      "subj": "klee",
+      "pred": "提出/阐释",
+      "obj": "pedagogical_sketchbook",
+      "src": "WD21@p21",
+      "note": "包豪斯丛书《写生教学》作者",
+      "conf": "medium",
+      "relation_id": "REL-039"
+    },
+    {
+      "subj": "malevich",
+      "pred": "提出/阐释",
+      "obj": "non_objective_world",
+      "src": "WD21@p21",
+      "note": "《抽象世界》作者",
+      "conf": "medium",
+      "relation_id": "REL-040"
+    },
+    {
+      "subj": "bayer",
+      "pred": "提出/阐释",
+      "obj": "universal_alphabet",
+      "src": "WD21@p20",
+      "note": "设计通用字母表，排斥罗马字母",
+      "conf": "medium",
+      "relation_id": "REL-041"
+    },
+    {
+      "subj": "schwitters",
+      "pred": "提出/阐释",
+      "obj": "merz",
+      "src": "WD21@p8",
+      "note": "发起墨茨单人运动",
+      "conf": "medium",
+      "relation_id": "REL-042"
+    },
+    {
+      "subj": "renner",
+      "pred": "提出/阐释",
+      "obj": "futura",
+      "src": "WD21@p32",
+      "note": "设计未来体无衬线字体",
+      "conf": "low",
+      "relation_id": "REL-043"
+    },
+    {
+      "subj": "hannes_meyer",
+      "pred": "提出/阐释",
+      "obj": "design_for_all",
+      "src": "WD21@p22",
+      "note": "关注从社会经济角度建造合理合用房屋",
+      "conf": "high",
+      "relation_id": "REL-044"
+    },
+    {
+      "subj": "lihotzky",
+      "pred": "提出/阐释",
+      "obj": "frankfurt_kitchen",
+      "src": "WD21@p25",
+      "note": "以效率化家居观设计法兰克福厨房",
+      "conf": "low",
+      "relation_id": "REL-045"
+    },
+    {
+      "subj": "gropius",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p10",
+      "note": "1919年4月任包豪斯校长",
+      "conf": "high",
+      "relation_id": "REL-046"
+    },
+    {
+      "subj": "gropius",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p18",
+      "note": "主导德绍时期工作",
+      "conf": "high",
+      "relation_id": "REL-047"
+    },
+    {
+      "subj": "gropius",
+      "pred": "任职/参与",
+      "obj": "werkbund",
+      "src": "WD21@p3",
+      "note": "德意志制造联盟成员",
+      "conf": "high",
+      "relation_id": "REL-048"
+    },
+    {
+      "subj": "gropius",
+      "pred": "任职/参与",
+      "obj": "arbeitsrat",
+      "src": "WD21@p3",
+      "note": "工作者协会成员",
+      "conf": "high",
+      "relation_id": "REL-049"
+    },
+    {
+      "subj": "hannes_meyer",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p18",
+      "note": "1927年任建筑学院领导，1928年任校长",
+      "conf": "high",
+      "relation_id": "REL-050"
+    },
+    {
+      "subj": "mies",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p23",
+      "note": "1930年接任校长",
+      "conf": "high",
+      "relation_id": "REL-051"
+    },
+    {
+      "subj": "mies",
+      "pred": "任职/参与",
+      "obj": "weissenhof_exhibition",
+      "src": "WD21@p26",
+      "note": "主持魏森霍夫国际建筑展",
+      "conf": "high",
+      "relation_id": "REL-052"
+    },
+    {
+      "subj": "mies",
+      "pred": "任职/参与",
+      "obj": "berlin_bauhaus",
+      "src": "WD21@p23",
+      "note": "1932年将学校迁至柏林",
+      "conf": "high",
+      "relation_id": "REL-053"
+    },
+    {
+      "subj": "lilly_reich",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p23",
+      "note": "1932年起掌管室内设计学院",
+      "conf": "medium",
+      "relation_id": "REL-054"
+    },
+    {
+      "subj": "itten",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p10",
+      "note": "任基础课教学",
+      "conf": "high",
+      "relation_id": "REL-055"
+    },
+    {
+      "subj": "moholy",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p11",
+      "note": "1923年加入教员团队",
+      "conf": "high",
+      "relation_id": "REL-056"
+    },
+    {
+      "subj": "moholy",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p18",
+      "note": "管理金属工作室至1928年",
+      "conf": "high",
+      "relation_id": "REL-057"
+    },
+    {
+      "subj": "moholy",
+      "pred": "任职/参与",
+      "obj": "new_bauhaus",
+      "src": "WD28@p56",
+      "note": "1937年赴芝加哥任新包豪斯校长",
+      "conf": "high",
+      "relation_id": "REL-058"
+    },
+    {
+      "subj": "klee",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p11",
+      "note": "包豪斯教员",
+      "conf": "high",
+      "relation_id": "REL-059"
+    },
+    {
+      "subj": "kandinsky",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p11",
+      "note": "包豪斯教员",
+      "conf": "high",
+      "relation_id": "REL-060"
+    },
+    {
+      "subj": "schlemmer",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p10",
+      "note": "壁画雕塑工作室，1923年接管剧场工作室",
+      "conf": "high",
+      "relation_id": "REL-061"
+    },
+    {
+      "subj": "feininger",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p10",
+      "note": "包豪斯教员",
+      "conf": "high",
+      "relation_id": "REL-062"
+    },
+    {
+      "subj": "marcks",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p11",
+      "note": "陶器工作室形式导师",
+      "conf": "high",
+      "relation_id": "REL-063"
+    },
+    {
+      "subj": "muche",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p11",
+      "note": "编织工作室形式导师",
+      "conf": "high",
+      "relation_id": "REL-064"
+    },
+    {
+      "subj": "breuer",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p18",
+      "note": "掌管家具工作室",
+      "conf": "high",
+      "relation_id": "REL-065"
+    },
+    {
+      "subj": "stotzl",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p18",
+      "note": "协助管理纺织工作室",
+      "conf": "medium",
+      "relation_id": "REL-066"
+    },
+    {
+      "subj": "bayer",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p18",
+      "note": "绘画作坊改为广告展示设计工作室",
+      "conf": "high",
+      "relation_id": "REL-067"
+    },
+    {
+      "subj": "scheper",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p18",
+      "note": "负责壁画工作室",
+      "conf": "medium",
+      "relation_id": "REL-068"
+    },
+    {
+      "subj": "brandt",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p12",
+      "note": "金属工作室学生",
+      "conf": "high",
+      "relation_id": "REL-069"
+    },
+    {
+      "subj": "wagenfeld",
+      "pred": "任职/参与",
+      "obj": "weimar_bauhaus",
+      "src": "WD21@p12",
+      "note": "金属工作室学生",
+      "conf": "medium",
+      "relation_id": "REL-070"
+    },
+    {
+      "subj": "joost_schmidt",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p22",
+      "note": "迈耶时期任雕塑工作室负责人",
+      "conf": "medium",
+      "relation_id": "REL-071"
+    },
+    {
+      "subj": "albers",
+      "pred": "任职/参与",
+      "obj": "black_mountain",
+      "src": "WD28@p57",
+      "note": "1933年赴美在黑山学院任教",
+      "conf": "high",
+      "relation_id": "REL-072"
+    },
+    {
+      "subj": "anni_albers",
+      "pred": "任职/参与",
+      "obj": "black_mountain",
+      "src": "WD28@p57",
+      "note": "负责编织与纺织品车间",
+      "conf": "medium",
+      "relation_id": "REL-073"
+    },
+    {
+      "subj": "marcks",
+      "pred": "任职/参与",
+      "obj": "burg_giebichenstein",
+      "src": "WD21@p23",
+      "note": "1928年任哈雷艺校校长",
+      "conf": "medium",
+      "relation_id": "REL-074"
+    },
+    {
+      "subj": "otte",
+      "pred": "任职/参与",
+      "obj": "burg_giebichenstein",
+      "src": "WD21@p24",
+      "note": "加入马克斯团队掌管纺织工作室",
+      "conf": "medium",
+      "relation_id": "REL-075"
+    },
+    {
+      "subj": "dieckmann",
+      "pred": "任职/参与",
+      "obj": "burg_giebichenstein",
+      "src": "WD21@p24",
+      "note": "管理家具工作室",
+      "conf": "medium",
+      "relation_id": "REL-076"
+    },
+    {
+      "subj": "fritz_hesse",
+      "pred": "任职/参与",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p14",
+      "note": "作为德绍市长促成复校",
+      "conf": "medium",
+      "relation_id": "REL-077"
+    },
+    {
+      "subj": "heartfield",
+      "pred": "任职/参与",
+      "obj": "malik_verlag",
+      "src": "WD21@p4",
+      "note": "任马利克出版社艺术总监",
+      "conf": "medium",
+      "relation_id": "REL-078"
+    },
+    {
+      "subj": "herzfelde",
+      "pred": "任职/参与",
+      "obj": "malik_verlag",
+      "src": "WD21@p4",
+      "note": "创办马利克出版社",
+      "conf": "medium",
+      "relation_id": "REL-079"
+    },
+    {
+      "subj": "saarinen",
+      "pred": "任职/参与",
+      "obj": "cranbrook",
+      "src": "WD28@p55",
+      "note": "克兰布鲁克学院首任院长",
+      "conf": "medium",
+      "relation_id": "REL-080"
+    },
+    {
+      "subj": "ehrmann",
+      "pred": "任职/参与",
+      "obj": "new_bauhaus",
+      "src": "WD28@p57",
+      "note": "芝加哥设计学校纺织专业负责人",
+      "conf": "medium",
+      "relation_id": "REL-081"
+    },
+    {
+      "subj": "kepes",
+      "pred": "任职/参与",
+      "obj": "new_bauhaus",
+      "src": "WD28@p57",
+      "note": "领导特殊照明车间",
+      "conf": "medium",
+      "relation_id": "REL-082"
+    },
+    {
+      "subj": "gropius",
+      "pred": "设计/创作",
+      "obj": "fagus",
+      "src": "WD21@p3",
+      "note": "与迈耶设计德国最早玻璃幕墙建筑",
+      "conf": "high",
+      "relation_id": "REL-083"
+    },
+    {
+      "subj": "gropius",
+      "pred": "设计/创作",
+      "obj": "sommerfeld_house",
+      "src": "WD21@p12",
+      "note": "为木材商萨默菲尔德设计别墅",
+      "conf": "medium",
+      "relation_id": "REL-084"
+    },
+    {
+      "subj": "gropius",
+      "pred": "设计/创作",
+      "obj": "haus_am_horn",
+      "src": "WD21@p13",
+      "note": "与迈耶协助穆赫设计",
+      "conf": "high",
+      "relation_id": "REL-085"
+    },
+    {
+      "subj": "gropius",
+      "pred": "设计/创作",
+      "obj": "bauhaus_building",
+      "src": "WD21@p19",
+      "note": "整合所有工作室于德绍校舍",
+      "conf": "high",
+      "relation_id": "REL-086"
+    },
+    {
+      "subj": "adolf_meyer",
+      "pred": "设计/创作",
+      "obj": "fagus",
+      "src": "WD21@p3",
+      "note": "与格罗皮乌斯合作设计",
+      "conf": "high",
+      "relation_id": "REL-087"
+    },
+    {
+      "subj": "feininger",
+      "pred": "设计/创作",
+      "obj": "bauhaus_manifesto_cover",
+      "src": "WD21@p10",
+      "note": "宣言封面木刻社会主义大教堂",
+      "conf": "high",
+      "relation_id": "REL-088"
+    },
+    {
+      "subj": "schlemmer",
+      "pred": "设计/创作",
+      "obj": "bauhaus_emblem",
+      "src": "WD21@p10",
+      "note": "1922年创作包豪斯校徽",
+      "conf": "high",
+      "relation_id": "REL-089"
+    },
+    {
+      "subj": "muche",
+      "pred": "设计/创作",
+      "obj": "haus_am_horn",
+      "src": "WD21@p13",
+      "note": "霍恩街住宅设计者",
+      "conf": "high",
+      "relation_id": "REL-090"
+    },
+    {
+      "subj": "breuer",
+      "pred": "设计/创作",
+      "obj": "wassily_chair",
+      "src": "WD21@p19",
+      "note": "1925年设计瓦西里椅",
+      "conf": "high",
+      "relation_id": "REL-091"
+    },
+    {
+      "subj": "breuer",
+      "pred": "设计/创作",
+      "obj": "cesca_chair",
+      "src": "WD21@p27",
+      "note": "1928年设计西斯卡椅",
+      "conf": "medium",
+      "relation_id": "REL-092"
+    },
+    {
+      "subj": "mies",
+      "pred": "设计/创作",
+      "obj": "mr10",
+      "src": "WD21@p27",
+      "note": "改良斯坦悬臂构想成镀铬钢管椅",
+      "conf": "high",
+      "relation_id": "REL-093"
+    },
+    {
+      "subj": "mies",
+      "pred": "设计/创作",
+      "obj": "barcelona_pavilion",
+      "src": "WD21@p28",
+      "note": "1929年巴塞罗那德国馆",
+      "conf": "low",
+      "relation_id": "REL-094"
+    },
+    {
+      "subj": "brandt",
+      "pred": "设计/创作",
+      "obj": "kandem_lamp",
+      "src": "WD21@p19",
+      "note": "康登床头灯",
+      "conf": "medium",
+      "relation_id": "REL-095"
+    },
+    {
+      "subj": "jucker",
+      "pred": "设计/创作",
+      "obj": "jucker_lamp",
+      "src": "WD21@p12",
+      "note": "与华根菲尔德合作台灯",
+      "conf": "medium",
+      "relation_id": "REL-096"
+    },
+    {
+      "subj": "wagenfeld",
+      "pred": "设计/创作",
+      "obj": "jucker_lamp",
+      "src": "WD21@p12",
+      "note": "与尤克尔合作台灯",
+      "conf": "medium",
+      "relation_id": "REL-097"
+    },
+    {
+      "subj": "marcks",
+      "pred": "设计/创作",
+      "obj": "sintrax",
+      "src": "WD21@p23",
+      "note": "与华根菲尔德为耶钠玻璃厂设计",
+      "conf": "low",
+      "relation_id": "REL-098"
+    },
+    {
+      "subj": "wagenfeld",
+      "pred": "设计/创作",
+      "obj": "sintrax",
+      "src": "WD21@p23",
+      "note": "与马克斯设计辛特拉咖啡壶",
+      "conf": "low",
+      "relation_id": "REL-099"
+    },
+    {
+      "subj": "bayer",
+      "pred": "设计/创作",
+      "obj": "universal_alphabet",
+      "src": "WD21@p20",
+      "note": "1925年通用字母表",
+      "conf": "medium",
+      "relation_id": "REL-100"
+    },
+    {
+      "subj": "joost_schmidt",
+      "pred": "设计/创作",
+      "obj": "bauhaus_poster_1923",
+      "src": "WD21@p13",
+      "note": "1923年展览海报设计",
+      "conf": "high",
+      "relation_id": "REL-101"
+    },
+    {
+      "subj": "joost_schmidt",
+      "pred": "设计/创作",
+      "obj": "sommerfeld_house",
+      "src": "WD21@p12",
+      "note": "雕花外梁与室内门墙",
+      "conf": "medium",
+      "relation_id": "REL-102"
+    },
+    {
+      "subj": "albers",
+      "pred": "设计/创作",
+      "obj": "sommerfeld_house",
+      "src": "WD21@p12",
+      "note": "彩色玻璃画",
+      "conf": "medium",
+      "relation_id": "REL-103"
+    },
+    {
+      "subj": "buscher",
+      "pred": "设计/创作",
+      "obj": "haus_am_horn",
+      "src": "WD21@p13",
+      "note": "儿童房模块化家具",
+      "conf": "medium",
+      "relation_id": "REL-104"
+    },
+    {
+      "subj": "schlemmer",
+      "pred": "设计/创作",
+      "obj": "bauhaus_emblem",
+      "src": "WD21@p10",
+      "note": "校徽设计",
+      "conf": "medium",
+      "relation_id": "REL-105"
+    },
+    {
+      "subj": "lissitzky",
+      "pred": "设计/创作",
+      "obj": "veshch_cover",
+      "src": "WD21@p7",
+      "note": "《物象》封面构成主义版式",
+      "conf": "medium",
+      "relation_id": "REL-106"
+    },
+    {
+      "subj": "moholy",
+      "pred": "设计/创作",
+      "obj": "bauhausbücher",
+      "src": "WD21@p21",
+      "note": "与格罗皮乌斯合作编辑丛书",
+      "conf": "high",
+      "relation_id": "REL-107"
+    },
+    {
+      "subj": "gropius",
+      "pred": "设计/创作",
+      "obj": "bauhausbücher",
+      "src": "WD21@p21",
+      "note": "发起丛书编辑计划",
+      "conf": "high",
+      "relation_id": "REL-108"
+    },
+    {
+      "subj": "hausmann",
+      "pred": "设计/创作",
+      "obj": "hausmann_tatlin",
+      "src": "WD21@p6",
+      "note": "豪斯曼蒙太奇《塔特林在家中》",
+      "conf": "low",
+      "relation_id": "REL-109"
+    },
+    {
+      "subj": "lihotzky",
+      "pred": "设计/创作",
+      "obj": "frankfurt_kitchen",
+      "src": "WD21@p25",
+      "note": "法兰克福厨房",
+      "conf": "low",
+      "relation_id": "REL-110"
+    },
+    {
+      "subj": "tatlin",
+      "pred": "设计/创作",
+      "obj": "tatlin_tower",
+      "src": "WD21@p6",
+      "note": "第三国际纪念塔设计者",
+      "conf": "medium",
+      "relation_id": "REL-111"
+    },
+    {
+      "subj": "mies",
+      "pred": "设计/创作",
+      "obj": "weissenhof",
+      "src": "WD21@p26",
+      "note": "魏森霍夫展公寓大楼",
+      "conf": "high",
+      "relation_id": "REL-112"
+    },
+    {
+      "subj": "gropius",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p10",
+      "note": "创始人及首任校长",
+      "conf": "high",
+      "relation_id": "REL-113"
+    },
+    {
+      "subj": "hannes_meyer",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p18",
+      "note": "第二任校长",
+      "conf": "high",
+      "relation_id": "REL-114"
+    },
+    {
+      "subj": "mies",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p23",
+      "note": "第三任校长",
+      "conf": "high",
+      "relation_id": "REL-115"
+    },
+    {
+      "subj": "itten",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p10",
+      "note": "基础课教师",
+      "conf": "high",
+      "relation_id": "REL-116"
+    },
+    {
+      "subj": "moholy",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p11",
+      "note": "教员",
+      "conf": "high",
+      "relation_id": "REL-117"
+    },
+    {
+      "subj": "klee",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p11",
+      "note": "教员",
+      "conf": "high",
+      "relation_id": "REL-118"
+    },
+    {
+      "subj": "kandinsky",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p11",
+      "note": "教员",
+      "conf": "high",
+      "relation_id": "REL-119"
+    },
+    {
+      "subj": "feininger",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p10",
+      "note": "教员",
+      "conf": "high",
+      "relation_id": "REL-120"
+    },
+    {
+      "subj": "schlemmer",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p10",
+      "note": "教员",
+      "conf": "high",
+      "relation_id": "REL-121"
+    },
+    {
+      "subj": "marcks",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p11",
+      "note": "陶器工作室导师",
+      "conf": "high",
+      "relation_id": "REL-122"
+    },
+    {
+      "subj": "muche",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p11",
+      "note": "编织工作室导师",
+      "conf": "high",
+      "relation_id": "REL-123"
+    },
+    {
+      "subj": "breuer",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p12",
+      "note": "学生及家具工作室负责人",
+      "conf": "high",
+      "relation_id": "REL-124"
+    },
+    {
+      "subj": "bayer",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p13",
+      "note": "学生及教师",
+      "conf": "high",
+      "relation_id": "REL-125"
+    },
+    {
+      "subj": "brandt",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p12",
+      "note": "金属工作室学生",
+      "conf": "high",
+      "relation_id": "REL-126"
+    },
+    {
+      "subj": "albers",
+      "pred": "成员/归属",
+      "obj": "bauhaus",
+      "src": "WD21@p12",
+      "note": "学生及教师",
+      "conf": "high",
+      "relation_id": "REL-127"
+    },
+    {
+      "subj": "doesburg",
+      "pred": "成员/归属",
+      "obj": "de_stijl",
+      "src": "WD21@p7",
+      "note": "风格派创始人",
+      "conf": "high",
+      "relation_id": "REL-128"
+    },
+    {
+      "subj": "doesburg",
+      "pred": "成员/归属",
+      "obj": "constructivism_movement",
+      "src": "WD21@p7",
+      "note": "德国构成派核心成员",
+      "conf": "high",
+      "relation_id": "REL-129"
+    },
+    {
+      "subj": "lissitzky",
+      "pred": "成员/归属",
+      "obj": "constructivism_movement",
+      "src": "WD21@p7",
+      "note": "德国构成派成员",
+      "conf": "high",
+      "relation_id": "REL-130"
+    },
+    {
+      "subj": "schwitters",
+      "pred": "成员/归属",
+      "obj": "dada_berlin",
+      "src": "WD21@p8",
+      "note": "有时具达达主义身份",
+      "conf": "medium",
+      "relation_id": "REL-131"
+    },
+    {
+      "subj": "heartfield",
+      "pred": "成员/归属",
+      "obj": "dada_berlin",
+      "src": "WD21@p5",
+      "note": "柏林达达中坚",
+      "conf": "high",
+      "relation_id": "REL-132"
+    },
+    {
+      "subj": "hock",
+      "pred": "成员/归属",
+      "obj": "dada_berlin",
+      "src": "WD21@p6",
+      "note": "柏林达达蒙太奇中坚",
+      "conf": "medium",
+      "relation_id": "REL-133"
+    },
+    {
+      "subj": "hausmann",
+      "pred": "成员/归属",
+      "obj": "dada_berlin",
+      "src": "WD21@p5",
+      "note": "达达俱乐部组织者",
+      "conf": "medium",
+      "relation_id": "REL-134"
+    },
+    {
+      "subj": "grosz",
+      "pred": "成员/归属",
+      "obj": "dada_berlin",
+      "src": "WD21@p5",
+      "note": "柏林达达成员",
+      "conf": "medium",
+      "relation_id": "REL-135"
+    },
+    {
+      "subj": "gropius",
+      "pred": "成员/归属",
+      "obj": "werkbund",
+      "src": "WD21@p3",
+      "note": "成员",
+      "conf": "high",
+      "relation_id": "REL-136"
+    },
+    {
+      "subj": "muthesius",
+      "pred": "成员/归属",
+      "obj": "werkbund",
+      "src": "WD21@p3",
+      "note": "核心成员",
+      "conf": "medium",
+      "relation_id": "REL-137"
+    },
+    {
+      "subj": "gesamtkunstwerk",
+      "pred": "演变/转化",
+      "obj": "art_tech_unity",
+      "src": "WD21@p13",
+      "note": "从手工艺乌托邦转向艺术与技术结合",
+      "conf": "high",
+      "relation_id": "REL-138"
+    },
+    {
+      "subj": "expressionism",
+      "pred": "演变/转化",
+      "obj": "constructivism",
+      "src": "WD21@p11",
+      "note": "莫霍利加入后表现主义阵营构成被构成主义冲淡",
+      "conf": "high",
+      "relation_id": "REL-139"
+    },
+    {
+      "subj": "weimar_bauhaus",
+      "pred": "演变/转化",
+      "obj": "dessau_bauhaus",
+      "src": "WD21@p14",
+      "note": "1924关闭后1925在德绍复校",
+      "conf": "high",
+      "relation_id": "REL-140"
+    },
+    {
+      "subj": "dessau_bauhaus",
+      "pred": "演变/转化",
+      "obj": "berlin_bauhaus",
+      "src": "WD21@p23",
+      "note": "1932年迁柏林",
+      "conf": "high",
+      "relation_id": "REL-141"
+    },
+    {
+      "subj": "berlin_bauhaus",
+      "pred": "演变/转化",
+      "obj": "new_bauhaus",
+      "src": "WD28@p56",
+      "note": "1933闭校后莫霍利1937在芝加哥创办新包豪斯",
+      "conf": "high",
+      "relation_id": "REL-142"
+    },
+    {
+      "subj": "berlin_bauhaus",
+      "pred": "演变/转化",
+      "obj": "black_mountain",
+      "src": "WD28@p57",
+      "note": "亚伯斯夫妇将包豪斯精神带到黑山学院",
+      "conf": "high",
+      "relation_id": "REL-143"
+    },
+    {
+      "subj": "contrast_theory",
+      "pred": "演变/转化",
+      "obj": "neue_typographie",
+      "src": "WD21@p14",
+      "note": "伊顿表现性对比转向莫霍利理性版式",
+      "conf": "medium",
+      "relation_id": "REL-144"
+    },
+    {
+      "subj": "vorkurs",
+      "pred": "演变/转化",
+      "obj": "vorkurs",
+      "src": "WD28@p56",
+      "note": "芝加哥设计学校基础课源自包豪斯基础课",
+      "conf": "high",
+      "relation_id": "REL-145"
+    },
+    {
+      "subj": "bauhaus",
+      "pred": "演变/转化",
+      "obj": "international_style",
+      "src": "WD21@p19",
+      "note": "理性主义现代主义传播为国际风格",
+      "conf": "medium",
+      "relation_id": "REL-146"
+    },
+    {
+      "subj": "dada_berlin",
+      "pred": "演变/转化",
+      "obj": "constructivism_movement",
+      "src": "WD21@p7",
+      "note": "达达与构成主义出版物的短暂活跃与交叉",
+      "conf": "medium",
+      "relation_id": "REL-147"
+    },
+    {
+      "subj": "de_stijl",
+      "pred": "演变/转化",
+      "obj": "neue_typographie",
+      "src": "WD21@p14",
+      "note": "风格派理性版式为新版式吸收",
+      "conf": "medium",
+      "relation_id": "REL-148"
+    },
+    {
+      "subj": "standardization",
+      "pred": "演变/转化",
+      "obj": "form_ohne_ornament",
+      "src": "WD21@p14",
+      "note": "标准化争论转向无装饰形式展",
+      "conf": "medium",
+      "relation_id": "REL-149"
+    },
+    {
+      "subj": "moholy",
+      "pred": "批评/回应",
+      "obj": "itten",
+      "src": "WD21@p11",
+      "note": "莫霍利取代伊顿，因其倾向纯艺术家而非应用艺术",
+      "conf": "high",
+      "relation_id": "REL-150"
+    },
+    {
+      "subj": "ehmcke",
+      "pred": "批评/回应",
+      "obj": "bauhaus",
+      "src": "WD21@p29",
+      "note": "埃姆克对包豪斯及新版式持批评态度",
+      "conf": "low",
+      "relation_id": "REL-151"
+    },
+    {
+      "subj": "tschichold",
+      "pred": "批评/回应",
+      "obj": "traditional_typography",
+      "src": "WD21@p34",
+      "note": "新版式对德国商业艺术家手绘图形发起信心挑战",
+      "conf": "high",
+      "relation_id": "REL-152"
+    },
+    {
+      "subj": "heartfield",
+      "pred": "批评/回应",
+      "obj": "weimar_republic",
+      "src": "WD21@p5",
+      "note": "达达主义者以蒙太奇批判魏玛政治文化价值",
+      "conf": "high",
+      "relation_id": "REL-153"
+    },
+    {
+      "subj": "nazi",
+      "pred": "批评/回应",
+      "obj": "neue_typographie",
+      "src": "WD21@p35",
+      "note": "纳粹视新版式为左翼国际主义，奇肖尔德被打上文化布尔什维克烙印",
+      "conf": "high",
+      "relation_id": "REL-154"
+    },
+    {
+      "subj": "nazi",
+      "pred": "批评/回应",
+      "obj": "bauhaus",
+      "src": "WD21@p23",
+      "note": "纳粹与包豪斯社会主义/现代主义价值观截然不同",
+      "conf": "high",
+      "relation_id": "REL-155"
+    },
+    {
+      "subj": "wright",
+      "pred": "批评/回应",
+      "obj": "bauhaus",
+      "src": "WD28@p58",
+      "note": "赖特反对包豪斯教育方式因其不源自美国",
+      "conf": "medium",
+      "relation_id": "REL-156"
+    },
+    {
+      "subj": "right_wing",
+      "pred": "批评/回应",
+      "obj": "bauhaus",
+      "src": "WD21@p14",
+      "note": "图林根右翼分子批评包豪斯过于全球化",
+      "conf": "high",
+      "relation_id": "REL-157"
+    },
+    {
+      "subj": "gropius",
+      "pred": "批评/回应",
+      "obj": "traditional_decoration",
+      "src": "WD22@p46",
+      "note": "柯布西耶批评装饰艺术为死去的精神（旁证）",
+      "conf": "low",
+      "relation_id": "REL-158"
+    },
+    {
+      "subj": "muthesius",
+      "pred": "批评/回应",
+      "obj": "van_de_velde",
+      "src": "WD21@p3",
+      "note": "1914科隆博览会标准化争论",
+      "conf": "high",
+      "relation_id": "REL-159"
+    },
+    {
+      "subj": "bauhausbücher",
+      "pred": "著录/引证",
+      "obj": "point_line_plane",
+      "src": "WD21@p21",
+      "note": "康定斯基《点线面》收入丛书",
+      "conf": "high",
+      "relation_id": "REL-160"
+    },
+    {
+      "subj": "bauhausbücher",
+      "pred": "著录/引证",
+      "obj": "pedagogical_sketchbook",
+      "src": "WD21@p21",
+      "note": "克利《写生教学》收入丛书",
+      "conf": "high",
+      "relation_id": "REL-161"
+    },
+    {
+      "subj": "bauhausbücher",
+      "pred": "著录/引证",
+      "obj": "painting_photography_film",
+      "src": "WD21@p21",
+      "note": "莫霍利《绘画摄影电影》收入丛书",
+      "conf": "high",
+      "relation_id": "REL-162"
+    },
+    {
+      "subj": "bauhausbücher",
+      "pred": "著录/引证",
+      "obj": "non_objective_world",
+      "src": "WD21@p21",
+      "note": "马列维奇《抽象世界》收入丛书",
+      "conf": "high",
+      "relation_id": "REL-163"
+    },
+    {
+      "subj": "merz_journal",
+      "pred": "著录/引证",
+      "obj": "lissitzky",
+      "src": "WD21@p8",
+      "note": "第四期刊发李西茨基《版式形貌》",
+      "conf": "medium",
+      "relation_id": "REL-164"
+    },
+    {
+      "subj": "wingler",
+      "pred": "著录/引证",
+      "obj": "bauhaus",
+      "src": "WD21@p40",
+      "note": "Wingler《包豪斯：魏玛、德绍、柏林、芝加哥》为权威档案",
+      "conf": "high",
+      "relation_id": "REL-165"
+    },
+    {
+      "subj": "whitford",
+      "pred": "著录/引证",
+      "obj": "bauhaus",
+      "src": "WD21@p40",
+      "note": "Whitford《包豪斯》为优秀短篇概要",
+      "conf": "medium",
+      "relation_id": "REL-166"
+    },
+    {
+      "subj": "nerdinger",
+      "pred": "著录/引证",
+      "obj": "bauhaus",
+      "src": "WD21@p40",
+      "note": "Nerdinger《包豪斯现代社会主义》研究纳粹时期",
+      "conf": "medium",
+      "relation_id": "REL-167"
+    },
+    {
+      "subj": "struggle_utopia",
+      "pred": "著录/引证",
+      "obj": "constructivism",
+      "src": "WD21@p41",
+      "note": "笔者《乌托邦的奋斗：罗德琴科、李西茨基、莫霍利·纳吉》讨论德国构成主义",
+      "conf": "medium",
+      "relation_id": "REL-168"
+    },
+    {
+      "subj": "neumann",
+      "pred": "著录/引证",
+      "obj": "bauhaus",
+      "src": "WD21@p40",
+      "note": "Neumann《包豪斯和包豪斯的人们》用第一手资料",
+      "conf": "medium",
+      "relation_id": "REL-169"
+    },
+    {
+      "subj": "mcquaid",
+      "pred": "著录/引证",
+      "obj": "lilly_reich",
+      "src": "WD21@p40",
+      "note": "McQuaid《莉莉·赖希：设计师和建筑师》",
+      "conf": "low",
+      "relation_id": "REL-170"
+    },
+    {
+      "subj": "simmons",
+      "pred": "著录/引证",
+      "obj": "heartfield",
+      "src": "WD21@p41",
+      "note": "Simmons论文研究魏玛政治图像与柏林达达",
+      "conf": "medium",
+      "relation_id": "REL-171"
+    },
+    {
+      "subj": "gropius",
+      "pred": "合作",
+      "obj": "adolf_meyer",
+      "src": "WD21@p3",
+      "note": "设计法格斯鞋楦厂与霍恩街住宅",
+      "conf": "high",
+      "relation_id": "REL-172"
+    },
+    {
+      "subj": "gropius",
+      "pred": "合作",
+      "obj": "moholy",
+      "src": "WD21@p21",
+      "note": "合作编辑包豪斯丛书",
+      "conf": "high",
+      "relation_id": "REL-173"
+    },
+    {
+      "subj": "moholy",
+      "pred": "合作",
+      "obj": "albers",
+      "src": "WD21@p18",
+      "note": "共同承担基础课程",
+      "conf": "high",
+      "relation_id": "REL-174"
+    },
+    {
+      "subj": "lissitzky",
+      "pred": "合作",
+      "obj": "ehrenburg",
+      "src": "WD21@p7",
+      "note": "合作编辑《物象》杂志",
+      "conf": "medium",
+      "relation_id": "REL-175"
+    },
+    {
+      "subj": "schwitters",
+      "pred": "合作",
+      "obj": "doesburg",
+      "src": "WD21@p8",
+      "note": "合作《机械》杂志",
+      "conf": "medium",
+      "relation_id": "REL-176"
+    },
+    {
+      "subj": "mies",
+      "pred": "合作",
+      "obj": "lilly_reich",
+      "src": "WD21@p23",
+      "note": "室内设计领域合作",
+      "conf": "medium",
+      "relation_id": "REL-177"
+    },
+    {
+      "subj": "breuer",
+      "pred": "合作",
+      "obj": "standard_furniture",
+      "src": "WD21@p19",
+      "note": "通过标准家具公司推向市场",
+      "conf": "medium",
+      "relation_id": "REL-178"
+    },
+    {
+      "subj": "moholy",
+      "pred": "流散/传播",
+      "obj": "new_bauhaus",
+      "src": "WD28@p56",
+      "note": "1937年赴芝加哥创办新包豪斯",
+      "conf": "high",
+      "relation_id": "REL-179"
+    },
+    {
+      "subj": "albers",
+      "pred": "流散/传播",
+      "obj": "black_mountain",
+      "src": "WD28@p57",
+      "note": "1933年赴美在黑山学院",
+      "conf": "high",
+      "relation_id": "REL-180"
+    },
+    {
+      "subj": "anni_albers",
+      "pred": "流散/传播",
+      "obj": "black_mountain",
+      "src": "WD28@p57",
+      "note": "1933年与丈夫同赴美",
+      "conf": "medium",
+      "relation_id": "REL-181"
+    },
+    {
+      "subj": "gropius",
+      "pred": "流散/传播",
+      "obj": "usa",
+      "src": "WD28@p55",
+      "note": "包豪斯校长赴美影响美国设计教育",
+      "conf": "medium",
+      "relation_id": "REL-182"
+    },
+    {
+      "subj": "hannes_meyer",
+      "pred": "流散/传播",
+      "obj": "ussr",
+      "src": "WD21@p22",
+      "note": "1930年率包豪斯旅赴苏联",
+      "conf": "high",
+      "relation_id": "REL-183"
+    },
+    {
+      "subj": "tschichold",
+      "pred": "流散/传播",
+      "obj": "switzerland",
+      "src": "WD21@p35",
+      "note": "纳粹上台后移居瑞士，新版式传播至荷兰瑞士捷克斯洛伐克",
+      "conf": "high",
+      "relation_id": "REL-184"
+    },
+    {
+      "subj": "neue_typographie",
+      "pred": "流散/传播",
+      "obj": "switzerland",
+      "src": "WD21@p35",
+      "note": "新版式传播至荷兰、瑞士、捷克斯洛伐克",
+      "conf": "medium",
+      "relation_id": "REL-185"
+    },
+    {
+      "subj": "bauhaus",
+      "pred": "流散/传播",
+      "obj": "usa",
+      "src": "WD28@p57",
+      "note": "包豪斯成员流散深刻影响美国设计教育",
+      "conf": "high",
+      "relation_id": "REL-186"
+    },
+    {
+      "subj": "kepes",
+      "pred": "流散/传播",
+      "obj": "usa",
+      "src": "WD28@p57",
+      "note": "随莫霍利赴美传播视觉语言教学",
+      "conf": "medium",
+      "relation_id": "REL-187"
+    },
+    {
+      "subj": "ehrmann",
+      "pred": "流散/传播",
+      "obj": "usa",
+      "src": "WD28@p56",
+      "note": "前包豪斯学生赴美任教",
+      "conf": "medium",
+      "relation_id": "REL-188"
+    }
+  ],
+  "statistics": {
+    "专题": "包豪斯(1919—1933)及其国际传播",
+    "知识元总数": 169,
+    "知识关系总数": 188,
+    "文献来源总数": 23,
+    "实体类型分布": {
+      "人物": 65,
+      "作品/器物": 23,
+      "概念": 19,
+      "流派/运动": 13,
+      "机构": 20,
+      "事件": 12,
+      "文献": 14,
+      "地点": 3
+    },
+    "关系类型分布": {
+      "师承/影响": 25,
+      "提出/阐释": 20,
+      "任职/参与": 37,
+      "设计/创作": 30,
+      "成员/归属": 25,
+      "演变/转化": 12,
+      "批评/回应": 10,
+      "著录/引证": 12,
+      "合作": 7,
+      "流散/传播": 10
+    },
+    "知识元置信度分布": {
+      "high": 77,
+      "medium": 68,
+      "low": 24
+    },
+    "图谱节点数": 169,
+    "图谱边数": 178,
+    "图谱连通分量数": 47,
+    "最大连通分量节点数": 118,
+    "平均度": 2.22,
+    "出处使用分布": {
+      "WD21": 151,
+      "WD20": 1,
+      "WD28": 12,
+      "WD22": 4,
+      "WD10": 1
+    },
+    "核验": {
+      "悬空引用": 0,
+      "无效出处": 0
+    }
+  }
+}

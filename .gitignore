@@ -1,0 +1,14 @@
+# 敏感信息（API Key 等）绝不入库
+sk.txt
+*.key
+*.token
+*secret*
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db
