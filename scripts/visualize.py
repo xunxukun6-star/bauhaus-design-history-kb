@@ -28,6 +28,7 @@ TYPE_COLOR = {
     "人物": "#C0392B", "作品/器物": "#2980B9", "概念": "#8E44AD",
     "流派/运动": "#E67E22", "机构": "#16A085", "事件": "#D4AC0D",
     "文献": "#7F8C8D", "地点": "#34495E", "学术数据库": "#1F618D",
+    "课程/工作室": "#117864",
 }
 PRED_STYLE = {
     "师承/影响": ("#8E44AD", "solid"), "批评/回应": ("#C0392B", "dashed"),
@@ -49,9 +50,14 @@ def draw(G, title, outname, figsize=(16, 11), preds=None, label_top=0, seed=42):
     fig, ax = plt.subplots(figsize=figsize, dpi=200)
     fig.patch.set_facecolor("white")
     ax.set_facecolor("white")
-    core = max(nx.weakly_connected_components(G), key=len)
-    SG = G.subgraph(core).copy()
-    pos = nx.spring_layout(SG, seed=seed, k=0.55, iterations=180)
+    active = {n for u, v in G.edges() for n in (u, v)}
+    if preds and len(active) <= 90:
+        # 局部子图展示全部有边节点，避免只取最大分量而遗漏传播支线
+        SG = G.subgraph(active).copy()
+    else:
+        core = max(nx.weakly_connected_components(G), key=len)
+        SG = G.subgraph(core).copy()
+    pos = nx.spring_layout(SG, seed=seed, k=0.55, iterations=260)
 
     node_colors = [TYPE_COLOR.get(SG.nodes[n]["type"], "#95A5A6") for n in SG.nodes()]
     sizes = [180 + 55 * SG.degree(n) for n in SG.nodes()]
@@ -91,15 +97,18 @@ G1 = build_graph()
 draw(G1, "包豪斯专题知识库：核心关联网络（最大连通分量）", "fig1_core_network.png",
      figsize=(18, 12), seed=7)
 
-# 图2: 师承影响 + 批评回应
+# 图2: 师承影响 + 批评回应（纸面用核心子图，仓库另存完整支线版）
 G2 = build_graph({"师承/影响", "批评/回应"})
-draw(G2, "隐性师承与批判性对话子图（师承/影响 · 批评/回应）", "fig2_influence_critique.png",
-     figsize=(17, 11), seed=11)
+core2 = {n for n, d in G2.degree() if d >= 2}
+draw(G2.subgraph(core2).copy(), "隐性师承与批判性对话核心子图（师承/影响 · 批评/回应）", "fig2_influence_critique.png",
+     figsize=(17, 11), preds={"师承/影响", "批评/回应"}, seed=11)
+draw(G2, "隐性师承与批判性对话完整支线图（师承/影响 · 批评/回应）", "fig2b_influence_full.png",
+     figsize=(18, 12), preds={"师承/影响", "批评/回应"}, seed=11)
 
 # 图3: 流散传播 + 演变转化
 G3 = build_graph({"流散/传播", "演变/转化"})
 draw(G3, "跨时期演变与国际传播子图（演变/转化 · 流散/传播）", "fig3_diffusion.png",
-     figsize=(16, 10), seed=3)
+     figsize=(16, 10), preds={"流散/传播", "演变/转化"}, seed=3)
 
 # 图4: 著录/引证层（含第二轮扩展著录来源）——局部高清子图
 def draw_citation_subgraph(outname="fig4_citation_layer.png"):

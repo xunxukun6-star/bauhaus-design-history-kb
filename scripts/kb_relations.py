@@ -33,7 +33,7 @@ R = [
 ("black_mountain","师承/影响","bauhaus","WD28@p57","黑山学院约瑟夫·亚伯斯延续包豪斯精神","high"),
 ("cranbrook","师承/影响","bauhaus","WD28@p55","沙里宁校园规划与包豪斯校舍理念相呼应","medium"),
 ("constructivism","师承/影响","de_stijl","WD21@p7","德国构成派与风格派共享几何秩序追求","medium"),
-("pureism","师承/影响","behrens","WD22@p49","柯布西耶家具理念接近贝伦斯在联盟争论中的理论","low"),
+("pureism","师承/影响","behrens","WD22@p9","柯布西耶家具理念接近贝伦斯在联盟争论中的理论","low"),
 ("international_style","师承/影响","bauhaus","WD21@p19","包豪斯理性主义成为国际风格源头","medium"),
 
 # ---- 提出/阐释 FORMULATES ----
@@ -65,7 +65,7 @@ R = [
 ("gropius","任职/参与","arbeitsrat","WD21@p3","工作者协会成员","high"),
 ("hannes_meyer","任职/参与","dessau_bauhaus","WD21@p18","1927年任建筑学院领导，1928年任校长","high"),
 ("mies","任职/参与","dessau_bauhaus","WD21@p23","1930年接任校长","high"),
-("mies","任职/参与","weissenhof_exhibition","WD21@p26","主持魏森霍夫国际建筑展","high"),
+("mies","参与","weissenhof_1927","WD21@p26","主持魏森霍夫国际建筑展","high"),
 ("mies","任职/参与","berlin_bauhaus","WD21@p23","1932年将学校迁至柏林","high"),
 ("lilly_reich","任职/参与","dessau_bauhaus","WD21@p23","1932年起掌管室内设计学院","medium"),
 ("itten","任职/参与","weimar_bauhaus","WD21@p10","任基础课教学","high"),
@@ -81,7 +81,7 @@ R = [
 ("breuer","任职/参与","dessau_bauhaus","WD21@p18","掌管家具工作室","high"),
 ("stotzl","任职/参与","dessau_bauhaus","WD21@p18","协助管理纺织工作室","medium"),
 ("bayer","任职/参与","dessau_bauhaus","WD21@p18","绘画作坊改为广告展示设计工作室","high"),
-("scheper","任职/参与","weimar_bauhaus","WD21@p18","负责壁画工作室","medium"),
+("scheper","任职/参与","dessau_bauhaus","WD21@p18","负责德绍时期壁画工作室","high"),
 ("brandt","任职/参与","weimar_bauhaus","WD21@p12","金属工作室学生","high"),
 ("wagenfeld","任职/参与","weimar_bauhaus","WD21@p12","金属工作室学生","medium"),
 ("joost_schmidt","任职/参与","dessau_bauhaus","WD21@p22","迈耶时期任雕塑工作室负责人","medium"),
@@ -90,7 +90,7 @@ R = [
 ("marcks","任职/参与","burg_giebichenstein","WD21@p23","1928年任哈雷艺校校长","medium"),
 ("otte","任职/参与","burg_giebichenstein","WD21@p24","加入马克斯团队掌管纺织工作室","medium"),
 ("dieckmann","任职/参与","burg_giebichenstein","WD21@p24","管理家具工作室","medium"),
-("fritz_hesse","任职/参与","dessau_bauhaus","WD21@p14","作为德绍市长促成复校","medium"),
+("fritz_hesse","参与","dessau_move_1925","WD21@p14","作为德绍市长促成包豪斯复校","high"),
 ("heartfield","任职/参与","malik_verlag","WD21@p4","任马利克出版社艺术总监","medium"),
 ("herzfelde","任职/参与","malik_verlag","WD21@p4","创办马利克出版社","medium"),
 ("saarinen","任职/参与","cranbrook","WD28@p55","克兰布鲁克学院首任院长","medium"),
@@ -126,7 +126,7 @@ R = [
 ("gropius","设计/创作","bauhausbücher","WD21@p21","发起丛书编辑计划","high"),
 ("hausmann","设计/创作","hausmann_tatlin","WD21@p6","豪斯曼蒙太奇《塔特林在家中》","low"),
 ("lihotzky","设计/创作","frankfurt_kitchen","WD21@p25","法兰克福厨房","low"),
-("tatlin","设计/创作","tatlin_tower","WD21@p6","第三国际纪念塔设计者","medium"),
+("tatlin","设计/创作","tatlin_tower","WD20@p11","第三国际纪念塔设计者","high"),
 ("mies","设计/创作","weissenhof","WD21@p26","魏森霍夫展公寓大楼","high"),
 
 # ---- 成员/归属 MEMBER_OF ----
@@ -164,11 +164,11 @@ R = [
 ("berlin_bauhaus","演变/转化","new_bauhaus","WD28@p56","1933闭校后莫霍利1937在芝加哥创办新包豪斯","high"),
 ("berlin_bauhaus","演变/转化","black_mountain","WD28@p57","亚伯斯夫妇将包豪斯精神带到黑山学院","high"),
 ("contrast_theory","演变/转化","neue_typographie","WD21@p14","伊顿表现性对比转向莫霍利理性版式","medium"),
-("vorkurs","演变/转化","vorkurs","WD28@p56","芝加哥设计学校基础课源自包豪斯基础课","high"),
+("new_bauhaus","课程/教学","vorkurs","WD28@p57","芝加哥设计学校以基础课为课程核心","high"),
 ("bauhaus","演变/转化","international_style","WD21@p19","理性主义现代主义传播为国际风格","medium"),
 ("dada_berlin","演变/转化","constructivism_movement","WD21@p7","达达与构成主义出版物的短暂活跃与交叉","medium"),
 ("de_stijl","演变/转化","neue_typographie","WD21@p14","风格派理性版式为新版式吸收","medium"),
-("standardization","演变/转化","form_ohne_ornament","WD21@p14","标准化争论转向无装饰形式展","medium"),
+("form_ohne_ornament","师承/影响","werkbund_debate_1914","WD21@p14","1924年无装饰形式展再次提出1914年争论的工业生产标准化问题","medium"),
 
 # ---- 批评/回应 CRITIQUES ----
 ("moholy","批评/回应","itten","WD21@p11","莫霍利取代伊顿，因其倾向纯艺术家而非应用艺术","high"),
@@ -179,7 +179,7 @@ R = [
 ("nazi","批评/回应","bauhaus","WD21@p23","纳粹与包豪斯社会主义/现代主义价值观截然不同","high"),
 ("wright","批评/回应","bauhaus","WD28@p58","赖特反对包豪斯教育方式因其不源自美国","medium"),
 ("right_wing","批评/回应","bauhaus","WD21@p14","图林根右翼分子批评包豪斯过于全球化","high"),
-("gropius","批评/回应","traditional_decoration","WD22@p46","柯布西耶批评装饰艺术为死去的精神（旁证）","low"),
+("gropius","批评/回应","traditional_decoration","WD22@p9","柯布西耶批评装饰艺术为死去的精神（旁证）","low"),
 ("muthesius","批评/回应","van_de_velde","WD21@p3","1914科隆博览会标准化争论","high"),
 
 # ---- 著录/引证 CITES ----
@@ -209,7 +209,7 @@ R = [
 ("moholy","流散/传播","new_bauhaus","WD28@p56","1937年赴芝加哥创办新包豪斯","high"),
 ("albers","流散/传播","black_mountain","WD28@p57","1933年赴美在黑山学院","high"),
 ("anni_albers","流散/传播","black_mountain","WD28@p57","1933年与丈夫同赴美","medium"),
-("gropius","流散/传播","usa","WD28@p55","包豪斯校长赴美影响美国设计教育","medium"),
+("gropius","流散/传播","usa","WD28@p14","1937年移民美国并任哈佛大学建筑系主任","high"),
 ("hannes_meyer","流散/传播","ussr","WD21@p22","1930年率包豪斯旅赴苏联","high"),
 ("tschichold","流散/传播","switzerland","WD21@p35","纳粹上台后移居瑞士，新版式传播至荷兰瑞士捷克斯洛伐克","high"),
 ("neue_typographie","流散/传播","switzerland","WD21@p35","新版式传播至荷兰、瑞士、捷克斯洛伐克","medium"),
