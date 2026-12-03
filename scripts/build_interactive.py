@@ -4,7 +4,9 @@
 推送到 GitHub 后可用 GitHub Pages 变成在线动态链接。
 """
 import json
+import math
 import os
+import numpy as np
 import networkx as nx
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,12 +28,79 @@ for r in relations:
     if r["subj"] in ids and r["obj"] in ids:
         G.add_edge(r["subj"], r["obj"])
 
-pos = nx.spring_layout(G, seed=21, k=0.115, iterations=320, scale=1.0)
-xs = [p[0] for p in pos.values()]
-ys = [p[1] for p in pos.values()]
-minx, maxx, miny, maxy = min(xs), max(xs), min(ys), max(ys)
-sx = (maxx - minx) or 1.0
-sy = (maxy - miny) or 1.0
+W, H = 1500, 1000
+MAIN_BOX = (80, 1180, 80, 920)     # 主连通分量：x0,x1,y0,y1
+SIDE_BOX = (1240, 1460, 80, 925)   # 右侧带：孤立 / 小分量知识元
+
+
+def _spread(P, mix=0.62):
+    """分位数拉伸：把力导向图「中心密、外围疏」的分布拉均匀。"""
+    out = np.zeros_like(P)
+    n = len(P)
+    for c in (0, 1):
+        col = P[:, c]
+        order = np.argsort(col)
+        rank = np.empty(n)
+        rank[order] = np.arange(n) / max(1, n - 1)
+        uni = (rank - 0.5) * 2
+        lo, hi = col.min(), col.max()
+        raw = (col - lo) / (hi - lo if hi > lo else 1) * 2 - 1
+        out[:, c] = mix * uni + (1 - mix) * raw
+    return out
+
+
+def _relax(P, radii, iters=200, pad=14, step=0.34):
+    """向量化去重叠：间距小于两节点半径之和时互斥推开。"""
+    for _ in range(iters):
+        d = P[:, None, :] - P[None, :, :]
+        dist = np.sqrt((d * d).sum(-1)) + 1e-6
+        mind = radii[:, None] + radii[None, :] + pad
+        ov = np.maximum(0.0, mind - dist)
+        np.fill_diagonal(ov, 0.0)
+        f = (ov * 0.5 / dist)[..., None] * d
+        P = P + np.clip(f.sum(axis=1), -9, 9) * step
+    return P
+
+
+def _fit(P, box):
+    x0, x1, y0, y1 = box
+    for c, (a, b) in enumerate(((x0, x1), (y0, y1))):
+        col = P[:, c]
+        lo, hi = col.min(), col.max()
+        P[:, c] = a + (col - lo) / (hi - lo if hi > lo else 1) * (b - a)
+    return P
+
+
+# 按连通分量分离布局：主网络单独排，孤立/小分量整齐排到右侧带
+comps = sorted(nx.connected_components(G), key=len, reverse=True)
+main = list(comps[0])
+pm = nx.spring_layout(G.subgraph(main), seed=21, k=0.34, iterations=600, scale=1.0)
+Pm = np.array([pm[n] for n in main], dtype=float)
+Pm = _spread(Pm, 0.62)
+deg_main = {n: G.degree(n) for n in main}
+rad = np.array([6 + min(11, math.sqrt(deg_main[n]) * 2.1) for n in main])
+Pm = _relax(Pm, rad)
+Pm = _fit(Pm, MAIN_BOX)
+pos = {n: (float(Pm[i, 0]), float(Pm[i, 1])) for i, n in enumerate(main)}
+main_set = set(main)
+
+rest = [c for c in comps[1:]]
+COLS, ROWS = 3, 16
+x0, x1, y0, y1 = SIDE_BOX
+cw, ch = (x1 - x0) / COLS, (y1 - y0) / ROWS
+for idx, c in enumerate(rest):
+    cx = x0 + (idx % COLS + 0.5) * cw
+    cy = y0 + (min(idx // COLS, ROWS - 1) + 0.5) * ch
+    members = list(c)
+    if len(members) == 1:
+        pos[members[0]] = (cx, cy)
+    else:
+        pc = nx.spring_layout(G.subgraph(members), seed=31 + idx, k=0.7,
+                              iterations=260, scale=1.0)
+        Q = _fit(np.array([pc[m] for m in members], dtype=float), (-1, 1, -1, 1))
+        R = min(cw, ch) * 0.32
+        for m, q in zip(members, Q):
+            pos[m] = (cx + q[0] * R, cy + q[1] * R)
 
 TYPE_COLOR = {
     "人物": "#C0392B", "作品/器物": "#2980B9", "概念": "#8E44AD",
@@ -45,8 +114,6 @@ PRED_COLOR = {
     "流散/传播": "#B7950B",
 }
 
-PAD = 90
-W, H = 1500, 1000
 nodes = []
 for e in entities:
     p = pos[e["id"]]
@@ -56,8 +123,8 @@ for e in entities:
         "dates": e.get("dates", ""), "desc": e.get("desc", ""),
         "src": e.get("src", ""), "conf": e.get("conf", ""),
         "degree": e.get("degree", 0), "ku": e.get("knowledge_unit_id", ""),
-        "x": round(PAD + (p[0] - minx) / sx * (W - 2 * PAD), 1),
-        "y": round(PAD + (p[1] - miny) / sy * (H - 2 * PAD), 1),
+        "x": round(p[0], 1), "y": round(p[1], 1),
+        "isMain": e["id"] in main_set,
         "color": TYPE_COLOR.get(e["type"], "#95A5A6"),
     })
 
@@ -155,8 +222,9 @@ svg.grabbing{cursor:grabbing}
   <div class="badges" id="badges"></div>
   <span class="spacer"></span>
   <a id="repoLink" href="#" target="_blank">GitHub 仓库 ↗</a>
+  <button onclick="focusMain()">聚焦主网络</button>
   <button onclick="toggleTheme()">明/暗</button>
-  <button onclick="resetView()">重置视图</button>
+  <button onclick="resetView()">全图</button>
   <button onclick="exportSVG()">导出 SVG</button>
 </header>
 <div id="app">
@@ -177,7 +245,12 @@ svg.grabbing{cursor:grabbing}
     <div class="sec">
       <h3>显示选项</h3>
       <label class="row"><input type="checkbox" id="focusMode"> 仅显示选中节点的一阶邻居</label>
-      <label class="row"><input type="checkbox" id="showLabels" checked> 显示节点标签</label>
+      <div style="font-size:11px;color:var(--muted);margin:9px 0 5px">节点标签</div>
+      <select id="labelSel">
+        <option value="main">主要节点（度数≥5，默认）</option>
+        <option value="all">全部显示</option>
+        <option value="none">隐藏（悬停查看）</option>
+      </select>
       <div style="font-size:11px;color:var(--muted);margin:9px 0 5px">最低置信度</div>
       <select id="confSel">
         <option value="low">全部（high / medium / low）</option>
@@ -187,12 +260,12 @@ svg.grabbing{cursor:grabbing}
     </div>
     <div class="sec">
       <h3>图例</h3>
-      <div class="legend">节点按实体类型着色，大小随关联度数递增；<br>边按关系类型着色，选中节点时其一阶关系高亮、其余淡出。<br>实线 = high，虚线 = medium / low。</div>
+      <div class="legend">节点按实体类型着色，大小随关联度数递增；<br>边按关系类型着色，选中节点时其一阶关系高亮、其余淡出。<br>实线 = high，虚线 = medium / low。<br><br><b>布局说明</b>：左侧为主连通网络（122 节点）；右侧虚线框内为 42 个孤立知识元及其余小分量，按连通分量整齐排布，不参与主网络挤压。悬停任意节点可看完整名称。</div>
     </div>
   </aside>
   <div id="stage">
     <svg id="svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid meet">
-      <g id="viewport"><g id="edgesLayer"></g><g id="nodesLayer"></g></g>
+      <g id="viewport"><g id="bgLayer"></g><g id="edgesLayer"></g><g id="nodesLayer"></g></g>
     </svg>
     <div class="hint">滚轮缩放 · 拖拽空白处平移 · 拖拽节点调整位置 · 点击节点查看知识元详情与出处</div>
   </div>
@@ -209,7 +282,7 @@ KB.sources.forEach(s => srcById[s.id] = s);
 const state = {
   typeOn: new Set(Object.keys(KB.typeColor)),
   predOn: new Set(Object.keys(KB.predColor)),
-  conf: "low", focus: false, labels: true,
+  conf: "low", focus: false, labelMode: "main",
   selected: null, hoverSrc: null,
   tx: 0, ty: 0, scale: 1,
 };
@@ -222,9 +295,9 @@ const nLayer = document.getElementById("nodesLayer");
 /* 屏幕坐标 → SVG viewBox 坐标（兼容 preserveAspectRatio=meet 的任意窗口比例） */
 function svgPoint(cx,cy){
   const r=svg.getBoundingClientRect();
-  const k=Math.min(r.width/1500, r.height/1000);
-  return {x:(cx-r.left-(r.width-1500*k)/2)/k,
-          y:(cy-r.top-(r.height-1000*k)/2)/k, k:1/k};
+  const k=Math.min(r.width/KB.W, r.height/KB.H);
+  return {x:(cx-r.left-(r.width-KB.W*k)/2)/k,
+          y:(cy-r.top-(r.height-KB.H*k)/2)/k, k:1/k};
 }
 
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
@@ -250,7 +323,7 @@ function buildChips(host, obj, set){
 buildChips(document.getElementById("typeChips"), KB.typeColor, state.typeOn);
 buildChips(document.getElementById("predChips"), KB.predColor, state.predOn);
 document.getElementById("focusMode").onchange = e=>{state.focus=e.target.checked;render();};
-document.getElementById("showLabels").onchange = e=>{state.labels=e.target.checked;render();};
+document.getElementById("labelSel").onchange = e=>{state.labelMode=e.target.value;render();};
 document.getElementById("confSel").onchange = e=>{state.conf=e.target.value;render();};
 
 /* ---------- 可见性 ---------- */
@@ -300,16 +373,21 @@ function render(){
     const g = mk("g", {class:"node", "data-id":n.id, transform:`translate(${n.x},${n.y})`,
                        opacity: active?1:0.13});
     const r = 6 + Math.min(11, Math.sqrt(n.degree)*2.1);
+    const tip = mk("title");
+    tip.textContent = `${n.label}｜${n.type}｜出处 ${n.src}｜${n.ku}｜关联度 ${n.degree}`;
+    g.appendChild(tip);
     g.appendChild(mk("circle", {r:r, fill:n.color,
       "fill-opacity": isSel?1:0.9,
       stroke: isSel?"#111":"#fff", "stroke-width": isSel?3:1.6}));
-    if(state.labels){
+    const showLab = state.labelMode==="all" ||
+        (state.labelMode==="main" && (n.degree>=5 || n.type==="机构" || n.type==="流派/运动"));
+    if(showLab){
       const t = mk("text", {x:r+3, y:3.5, fill:"#1f2933",
         "font-family":"Microsoft YaHei,sans-serif", "font-weight":"600",
         stroke:"rgba(255,255,255,.9)", "stroke-width":"2.6px",
         "paint-order":"stroke", "stroke-linejoin":"round"});
       t.dataset.role="label";
-      t.textContent = n.label.length>13 ? n.label.slice(0,12)+"…" : n.label;
+      t.textContent = n.label.length>11 ? n.label.slice(0,10)+"…" : n.label;
       g.appendChild(t);
     }
     g.onclick = ev=>{ev.stopPropagation();select(n.id);};
@@ -362,6 +440,11 @@ function startDragNode(ev,n){
         g:ev.target.closest(".node")};
 }
 function resetView(){state.tx=0;state.ty=0;state.scale=1;state.selected=null;applyTransform();render();}
+function focusMain(){
+  state.scale=1.22;
+  state.tx=KB.W/2-630*state.scale; state.ty=KB.H/2-500*state.scale;
+  applyTransform();
+}
 function centerOn(n){
   state.scale=1.7; state.tx=750-n.x*state.scale; state.ty=500-n.y*state.scale;
   applyTransform();
@@ -468,7 +551,7 @@ search.addEventListener("keydown", ev=>{
 /* ---------- 导出 / 主题 ---------- */
 function exportSVG(){
   const clone=svg.cloneNode(true);
-  clone.setAttribute("xmlns",NS); clone.setAttribute("width","1500"); clone.setAttribute("height","1000");
+  clone.setAttribute("xmlns",NS); clone.setAttribute("width",String(KB.W)); clone.setAttribute("height",String(KB.H));
   clone.setAttribute("style","background:#ffffff;font-family:Microsoft YaHei,sans-serif");
   const blob=new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n'+new XMLSerializer().serializeToString(clone)],
                       {type:"image/svg+xml;charset=utf-8"});
@@ -479,6 +562,18 @@ function toggleTheme(){
   const dark=document.body.classList.toggle("dark");
   nLayer.querySelectorAll('text[data-role=label]').forEach(t=>t.setAttribute("fill",dark?"#e6edf3":"#1f2933"));
 }
+
+/* 右侧带的边界提示：让「孤立知识元整齐排布」的布局意图可读 */
+(function drawBackground(){
+  const bg=document.getElementById("bgLayer");
+  bg.appendChild(mk("rect",{x:1228,y:58,width:244,height:884,rx:10,
+    fill:"#1F618D","fill-opacity":"0.035",stroke:"#c2ccd6","stroke-width":"1.2",
+    "stroke-dasharray":"6 6"}));
+  const t=mk("text",{x:1350,y:80,"text-anchor":"middle",fill:"#7b8896",
+    "font-size":"11","font-family":"Microsoft YaHei,sans-serif"});
+  t.textContent="孤立 / 小分量知识元（51）";
+  bg.appendChild(t);
+})();
 
 render();
 </script>
