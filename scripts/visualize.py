@@ -27,7 +27,7 @@ plt.rcParams["axes.unicode_minus"] = False
 TYPE_COLOR = {
     "人物": "#C0392B", "作品/器物": "#2980B9", "概念": "#8E44AD",
     "流派/运动": "#E67E22", "机构": "#16A085", "事件": "#D4AC0D",
-    "文献": "#7F8C8D", "地点": "#34495E",
+    "文献": "#7F8C8D", "地点": "#34495E", "学术数据库": "#1F618D",
 }
 PRED_STYLE = {
     "师承/影响": ("#8E44AD", "solid"), "批评/回应": ("#C0392B", "dashed"),
@@ -100,3 +100,69 @@ draw(G2, "隐性师承与批判性对话子图（师承/影响 · 批评/回应�
 G3 = build_graph({"流散/传播", "演变/转化"})
 draw(G3, "跨时期演变与国际传播子图（演变/转化 · 流散/传播）", "fig3_diffusion.png",
      figsize=(16, 10), seed=3)
+
+# 图4: 著录/引证层（含第二轮扩展著录来源）——局部高清子图
+def draw_citation_subgraph(outname="fig4_citation_layer.png"):
+    preds = {"著录/引证"}
+    nodes = set()
+    edges = []
+    for r in relations:
+        if r["pred"] in preds:
+            nodes.add(r["subj"]); nodes.add(r["obj"])
+            edges.append((r["subj"], r["obj"], r["note"]))
+    # 仅保留与扩展著录层直接相关及其直接邻居的子网，保证局部清晰
+    focal = {"moma_bauhaus_1938", "vision_in_motion", "lilly_reich_study", "bauhaus_archiv_db"}
+    keep = set(focal)
+    for u, v, _ in edges:
+        if u in focal or v in focal:
+            keep.add(u); keep.add(v)
+    sub_edges = [(u, v) for u, v, _ in edges if u in keep and v in keep]
+    G = nx.DiGraph()
+    for n in keep:
+        G.add_node(n, label=entities[n]["label"], type=entities[n]["type"])
+    G.add_edges_from(sub_edges)
+
+    fig, ax = plt.subplots(figsize=(16, 10.5), dpi=220)
+    fig.patch.set_facecolor("white"); ax.set_facecolor("white")
+    # 手动布局：左侧芝加哥线 / 右侧 MoMA—档案馆线 / 下方女性研究线，避免标签互相压叠
+    pos = {
+        "moma_bauhaus_1938": (0.1, 0.15),
+        "bauhausbücher": (-1.35, 1.25),
+        "bauhaus": (1.85, 0.95),
+        "gropius": (0.35, -1.35),
+        "bauhaus_archiv_db": (2.15, -0.75),
+        "vision_in_motion": (-2.35, 0.95),
+        "new_bauhaus": (-3.25, -0.25),
+        "moholy": (-2.55, 2.05),
+        "lilly_reich_study": (-2.35, -1.85),
+        "lilly_reich": (-0.95, -2.15),
+    }
+    pos = {n: pos.get(n, (0.0, 0.0)) for n in G.nodes()}
+    label_pos = {n: (x, y - 0.30) for n, (x, y) in pos.items()}
+    colors = [TYPE_COLOR.get(G.nodes[n]["type"], "#95A5A6") for n in G.nodes()]
+    sizes = [520 + 130 * G.degree(n) for n in G.nodes()]
+    nx.draw_networkx_edges(G, pos, ax=ax, edge_color="#7F8C8D", width=1.6,
+                           alpha=0.7, arrows=True, arrowsize=13,
+                           connectionstyle="arc3,rad=0.08")
+    nx.draw_networkx_nodes(G, pos, ax=ax, node_color=colors, node_size=sizes,
+                           alpha=0.92, edgecolors="white", linewidths=1.2)
+    nx.draw_networkx_labels(G, label_pos,
+                            labels={n: G.nodes[n]["label"] for n in G.nodes()},
+                            ax=ax, font_size=10.5, font_family="Microsoft YaHei",
+                            font_weight="bold",
+                            bbox=dict(boxstyle="round,pad=0.28", fc="white",
+                                      ec="none", alpha=0.9))
+    ax.set_title("著录/引证层：核心文献与扩展著录来源（含学术数据库）",
+                 fontsize=16, fontweight="bold", pad=16)
+    legend = [Line2D([0], [0], marker="o", color="w", markerfacecolor=c,
+                     markersize=10, label=t) for t, c in TYPE_COLOR.items()
+              if any(G.nodes[n]["type"] == t for n in G.nodes())]
+    ax.legend(handles=legend, loc="upper left", fontsize=10, frameon=True,
+              title="实体类型", title_fontsize=11)
+    ax.axis("off"); plt.tight_layout()
+    out = os.path.join(FIG, outname)
+    plt.savefig(out, dpi=220, bbox_inches="tight", facecolor="white")
+    plt.close()
+    print(f"已生成: {out}  (节点{len(G)}, 边{G.number_of_edges()})")
+
+draw_citation_subgraph()

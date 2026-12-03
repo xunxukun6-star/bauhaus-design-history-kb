@@ -2,8 +2,9 @@
   "meta": {
     "title": "包豪斯(1919—1933)及其国际传播·设计史论专题知识库",
     "topic": "Bauhaus and Its International Diffusion",
-    "version": "1.0",
+    "version": "1.1",
     "built_by": "人机协同：MinerU解析 + AI知识元抽取 + 人工核验纠偏",
+    "source_policy": "扩展著录层(P08—P14/S06—S10/D01—D04)经合法渠道核验书目与获取地址，仅作著录与交叉核对，未直接用于抽取史实知识元",
     "source_corpus": "《世界设计史》I、II 分章PDF，MinerU vlm 解析 content_list.json"
   },
   "sources": [
@@ -12,184 +13,390 @@
       "type": "二手-教材章节",
       "title": "《世界设计史》第21章 魏玛德国(1918—1933)",
       "author": "[美] 教材编写组",
-      "bibliography": "课程指定教材，分章PDF经Mineru解析",
-      "use": "核心语料：包豪斯魏玛/德绍/柏林三时期、人物、作品、运动、参考文献"
+      "bibliography": "课程指定教材，分章PDF经 MinerU 解析",
+      "use": "核心语料：包豪斯魏玛/德绍/柏林三时期、人物、作品、运动、章末参考文献",
+      "access": "课程提供分章 PDF；本地 corpus/ch21_魏玛德国.txt",
+      "status": "A"
     },
     {
       "id": "WD28",
       "type": "二手-教材章节",
       "title": "《世界设计史》第28章 美国(1917—1941)",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "交叉验证：包豪斯成员流散美国、新包豪斯、黑山学院"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "交叉验证：包豪斯成员流散美国、新包豪斯、黑山学院、1938 MoMA 展览",
+      "access": "课程提供分章 PDF；本地 corpus/ch28_美国.txt",
+      "status": "A"
     },
     {
       "id": "WD20",
       "type": "二手-教材章节",
       "title": "《世界设计史》第20章 苏联(1905—1928)",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "交叉验证：构成主义、罗德琴科、包豪斯旅赴苏"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "交叉验证：构成主义、罗德琴科、包豪斯旅赴苏",
+      "access": "课程提供分章 PDF；本地 corpus/ch20_苏联.txt",
+      "status": "A"
     },
     {
       "id": "WD22",
       "type": "二手-教材章节",
       "title": "《世界设计史》第22章 法国(1918—1939)",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "交叉验证：风格派、纯粹主义、柯布西耶机器美学论争"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "交叉验证：风格派、纯粹主义、柯布西耶机器美学论争",
+      "access": "课程提供分章 PDF；本地 corpus/ch22_法国.txt",
+      "status": "A"
     },
     {
       "id": "WD10",
       "type": "二手-教材章节",
       "title": "《世界设计史》第10章 手工艺理想与艺术运动",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "前史边界：工艺美术运动与莫里斯手工艺理想"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "前史边界：工艺美术运动与莫里斯手工艺理想",
+      "access": "课程提供分章 PDF；本地 corpus/ch10_手工艺理想.txt",
+      "status": "A"
     },
     {
       "id": "WD12",
       "type": "二手-教材章节",
       "title": "《世界设计史》第12章 新艺术和装饰的冲动",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "前史边界：新艺术运动"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "前史边界：新艺术运动",
+      "access": "课程提供分章 PDF；本地 corpus/ch12_新艺术.txt",
+      "status": "A"
     },
     {
       "id": "WD17",
       "type": "二手-教材章节",
       "title": "《世界设计史》第17章 欧美现代设计",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "背景边界：现代主义与工业化"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "背景边界：现代主义与工业化",
+      "access": "课程提供分章 PDF；本地 corpus/ch17_欧美现代设计.txt",
+      "status": "A"
     },
     {
       "id": "WD18",
       "type": "二手-教材章节",
       "title": "《世界设计史》第18章 先锋派的艺术与文学",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "背景：达达与先锋派"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "背景：达达与先锋派",
+      "access": "课程提供分章 PDF；本地 corpus/ch18_先锋派.txt",
+      "status": "A"
     },
     {
       "id": "WD25",
       "type": "二手-教材章节",
       "title": "《世界设计史》第25章 中欧和东欧",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "背景：中欧设计教育"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "背景：中欧设计教育",
+      "access": "课程提供分章 PDF；本地 corpus/ch25_中欧和东欧.txt",
+      "status": "A"
     },
     {
       "id": "WD27",
       "type": "二手-教材章节",
       "title": "《世界设计史》第27章 意大利、德国、苏联和葡萄牙",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "背景：德苏设计交流"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "背景：德苏设计交流",
+      "access": "课程提供分章 PDF；本地 corpus/ch27_意大利德国苏联葡萄牙.txt",
+      "status": "A"
     },
     {
       "id": "WD37",
       "type": "二手-教材章节",
       "title": "《世界设计史》第37章 二战时期",
       "author": "课程指定教材",
-      "bibliography": "分章PDF经Mineru解析",
-      "use": "背景：战争与流散"
+      "bibliography": "分章PDF经 MinerU 解析",
+      "use": "背景：战争与流散",
+      "access": "课程提供分章 PDF；本地 corpus/ch37_二战时期.txt",
+      "status": "A"
     },
     {
       "id": "P01",
       "type": "一手-宣言原典",
       "title": "包豪斯宣言(1919)",
       "author": "Walter Gropius 起草",
-      "bibliography": "载《世界设计史》第21章p10；封面木刻 Lyonel Feininger",
-      "use": "原典：总体艺术与手工业合并主张"
+      "bibliography": "载《世界设计史》第21章 p10；封面木刻 Lyonel Feininger",
+      "use": "原典：总体艺术与手工业合并主张",
+      "access": "WD21 解析本",
+      "status": "A"
     },
     {
       "id": "P02",
       "type": "一手-原始出版物",
       "title": "《包豪斯》丛书 Bauhausbücher(1925—1929)",
       "author": "格罗皮乌斯、莫霍利·纳吉 主编",
-      "bibliography": "14册，含克利《写生教学》、康定斯基《点线面》等",
-      "use": "原典：包豪斯教育思想第一手文献"
+      "bibliography": "14 册，含克利《写生教学》、康定斯基《点线面》等",
+      "use": "原典：包豪斯教育思想第一手文献",
+      "access": "WD21 解析本 p21",
+      "status": "A"
     },
     {
       "id": "P03",
       "type": "一手-原始出版物",
       "title": "《新版式》Die Neue Typographie(1928)",
       "author": "Jan Tschichold",
-      "bibliography": "第21章p33—34著录",
-      "use": "原典：新版式十项准则"
+      "bibliography": "第21章 p33—34 著录；另见 1928 年 Berlin: Verlag des Bildungsverbandes der Deutschen Buchdrucker 初版",
+      "use": "原典：新版式十项准则",
+      "access": "WD21 解析本；WorldCat / 高校图书馆",
+      "status": "A"
     },
     {
       "id": "P04",
       "type": "一手-期刊",
       "title": "《新版式》随笔 The New Typography(1923)",
       "author": "László Moholy-Nagy",
-      "bibliography": "载1923年包豪斯展览目录，第21章p14",
-      "use": "原典：交流优先、摄影核心论"
+      "bibliography": "载 1923 年包豪斯展览目录，第21章 p14",
+      "use": "原典：交流优先、摄影核心论",
+      "access": "WD21 解析本",
+      "status": "A"
     },
     {
       "id": "P05",
       "type": "一手-期刊",
       "title": "《物象》Veshch(1922)",
       "author": "El Lissitzky、Ilya Ehrenburg 编",
-      "bibliography": "柏林出版，第21章p7",
-      "use": "原典：构成主义组织者宣言"
+      "bibliography": "柏林出版，第21章 p7",
+      "use": "原典：构成主义组织者宣言",
+      "access": "WD21 解析本",
+      "status": "A"
     },
     {
       "id": "P06",
       "type": "一手-原典引文",
       "title": "《走向新建筑》Toward a New Architecture(1923)",
       "author": "Le Corbusier",
-      "bibliography": "第22章p46 引述",
-      "use": "论争：机器美学与反装饰"
+      "bibliography": "第22章 p46 引述",
+      "use": "论争：机器美学与反装饰",
+      "access": "WD22 解析本",
+      "status": "A"
     },
     {
       "id": "P07",
       "type": "一手-实物著录",
       "title": "瓦西里椅、MR10椅、康登灯等实物图像著录",
       "author": "Various",
-      "bibliography": "第21章图21.17、21.18、21.21",
-      "use": "图像著录：作品知识元"
+      "bibliography": "第21章 图 21.17、21.18、21.21",
+      "use": "图像著录：作品知识元",
+      "access": "WD21 解析本图版",
+      "status": "A"
+    },
+    {
+      "id": "P08",
+      "type": "一手-展览图录",
+      "title": "Bauhaus 1919–1928（《包豪斯 1919—1928》）",
+      "author": "Herbert Bayer、Walter Gropius、Ise Gropius 编",
+      "bibliography": "New York: Museum of Modern Art, 1938；224 页 / 550 图；ISBN 0870702408；书末 p222—223 为 Beaumont Newhall 编《包豪斯出版物书目》",
+      "use": "扩展著录：1938 年 MoMA 机构化追认的一手图录；论文 3.4、5.2「神话层累」证据",
+      "access": "MoMA 官方免费全文 PDF：https://www.moma.org/documents/moma_catalogue_2735_300190238.pdf",
+      "status": "A"
+    },
+    {
+      "id": "P09",
+      "type": "一手-原典",
+      "title": "Vision in Motion（《运动中的视觉》）",
+      "author": "László Moholy-Nagy",
+      "bibliography": "Chicago: Paul Theobald, 1947；作者前言说明本书集中讨论芝加哥设计学院教学",
+      "use": "扩展著录：论文 3.2 / 4.1「基础课语义偏移」的芝加哥时期自述",
+      "access": "Internet Archive 受控借阅 https://archive.org/details/visioninmotion0000lasz ；普林斯顿课程合法节选 https://commons.princeton.edu/eng574-s23/wp-content/uploads/sites/348/2023/03/0-intro.pdf",
+      "status": "A"
+    },
+    {
+      "id": "P10",
+      "type": "一手-原典",
+      "title": "Language of Vision（《视觉语言》）",
+      "author": "Gyorgy Kepes",
+      "bibliography": "Chicago: Paul Theobald, 1944；Sigfried Giedion、S. I. Hayakawa 序",
+      "use": "扩展著录：论文 5.1 师承链末端（REL-187）、教材第28章 p57 已著录",
+      "access": "Internet Archive 受控借阅 https://archive.org/details/languageofvision0000kepe",
+      "status": "A"
+    },
+    {
+      "id": "P11",
+      "type": "一手-批评文本",
+      "title": "Industrial Design: A Practical Guide（《工业设计：实用手册》）",
+      "author": "Harold Van Doren",
+      "bibliography": "New York: McGraw-Hill, 1940；批评意见转引自第28章 p14",
+      "use": "扩展著录：论文 1.1 / 4.3「缺乏现实品质」反证的原文来源",
+      "access": "WorldCat / 高校图书馆；教材第28章转引",
+      "status": "B"
+    },
+    {
+      "id": "P12",
+      "type": "一手-原典",
+      "title": "Interaction of Color（《色彩的相互作用》）",
+      "author": "Josef Albers",
+      "bibliography": "New Haven: Yale University Press, 1963",
+      "use": "扩展著录：基础课「四次变形」终点（包豪斯→黑山→耶鲁）",
+      "access": "Internet Archive 受控借阅 https://archive.org/details/interactionofcol0000albe",
+      "status": "B"
+    },
+    {
+      "id": "P13",
+      "type": "一手-原典",
+      "title": "On Designing(1959) / On Weaving(1965)",
+      "author": "Anni Albers",
+      "bibliography": "New Haven: Connecticut College, 1959；Middletown, CT: Wesleyan University Press, 1965",
+      "use": "扩展著录：黑山编织车间「为工业生产设计」，支撑 REL-181 与论文 5.3",
+      "access": "高校图书馆 / WorldCat",
+      "status": "B"
+    },
+    {
+      "id": "P14",
+      "type": "一手-流亡期自述",
+      "title": "The New Architecture and the Bauhaus（《新建筑与包豪斯》）",
+      "author": "Walter Gropius",
+      "bibliography": "London: Faber & Faber, 1935",
+      "use": "扩展著录：检验「自我著录」在流散中如何延续，呼应论文 5.2",
+      "access": "Internet Archive 受控借阅 / 高校图书馆",
+      "status": "B"
     },
     {
       "id": "S01",
       "type": "二手-权威研究",
       "title": "Bauhaus: Weimar, Dessau, Berlin, Chicago",
-      "author": "Hans Wingler",
-      "bibliography": "MIT Press, 1969",
-      "use": "章末参考文献：档案图像权威来源"
+      "author": "Hans M. Wingler",
+      "bibliography": "Cambridge, MA: MIT Press, 1969",
+      "use": "章末参考文献：档案图像权威来源",
+      "access": "教材第21章章末著录",
+      "status": "A"
     },
     {
       "id": "S02",
       "type": "二手-权威研究",
-      "title": "Bauhaus(包豪斯)",
+      "title": "Bauhaus（《包豪斯》）",
       "author": "Frank Whitford",
-      "bibliography": "章末参考文献",
-      "use": "章末参考文献：短篇概要"
+      "bibliography": "London: Thames & Hudson, 1984（World of Art 丛书）",
+      "use": "章末参考文献：短篇概要",
+      "access": "教材第21章章末著录",
+      "status": "A"
     },
     {
       "id": "S03",
       "type": "二手-权威研究",
       "title": "Bauhaus and Bauhaus People",
       "author": "Eckhard Neumann 编",
-      "bibliography": "章末参考文献",
-      "use": "章末参考文献：第一手回忆资料"
+      "bibliography": "New York: Van Nostrand Reinhold, 1970；包豪斯成员及同代人回忆录",
+      "use": "章末参考文献：第一手回忆资料",
+      "access": "教材第21章章末著录",
+      "status": "A"
     },
     {
       "id": "S04",
       "type": "二手-权威研究",
       "title": "包豪斯现代社会主义：追随与崇拜",
       "author": "Winfried Nerdinger",
-      "bibliography": "章末参考文献",
-      "use": "章末参考文献：纳粹时期研究"
+      "bibliography": "教材第21章章末著录（德文原题未核，按教材译名著录）",
+      "use": "章末参考文献：纳粹时期研究",
+      "access": "教材第21章章末著录",
+      "status": "B"
     },
     {
       "id": "S05",
       "type": "二手-权威研究",
-      "title": "The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy",
-      "author": "教材笔者",
-      "bibliography": "章末参考文献",
-      "use": "章末参考文献：构成主义脉络"
+      "title": "The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946（《乌托邦的奋斗》）",
+      "author": "Victor Margolin",
+      "bibliography": "Chicago: University of Chicago Press, 1997；ISBN 0226505154；第2章「Constructivism in Germany」、第6章「Design for Business or Design for Life?」",
+      "use": "章末参考文献：构成主义脉络；论文 5.1 上游与 3.2 芝加哥时期",
+      "access": "Internet Archive 受控借阅 https://archive.org/details/struggleforutopi0000marg",
+      "status": "A"
+    },
+    {
+      "id": "S06",
+      "type": "二手-专题研究",
+      "title": "Lilly Reich: Designer and Architect（《莉莉·赖希：设计师和建筑师》）",
+      "author": "Matilda McQuaid",
+      "bibliography": "New York: Museum of Modern Art, 1996；ISBN 0870701444；含 Magdalena Droste 论文",
+      "use": "章末参考文献：报告 1.1 已提及但初版 sources 表漏收，本轮补入；论文 5.3 女性盲区",
+      "access": "MoMA 官方免费全文 PDF：https://www.moma.org/documents/moma_catalogue_278_300199443.pdf",
+      "status": "A"
+    },
+    {
+      "id": "S07",
+      "type": "二手-制度史",
+      "title": "The Arts at Black Mountain College",
+      "author": "Mary Emma Harris",
+      "bibliography": "Cambridge, MA: MIT Press, 1987",
+      "use": "扩展著录：把 REL-143 / REL-180 / REL-181 由教材单源升级为双证的候选来源",
+      "access": "高校图书馆 / WorldCat",
+      "status": "B"
+    },
+    {
+      "id": "S08",
+      "type": "二手-展览图录",
+      "title": "Design in America: The Cranbrook Vision 1925–1950",
+      "author": "Detroit Institute of Arts / Metropolitan Museum of Art",
+      "bibliography": "New York: Harry N. Abrams, 1983",
+      "use": "扩展著录：论文 4.2 的对照路径，防止把战前美国设计教育全归于包豪斯",
+      "access": "高校图书馆 / WorldCat",
+      "status": "B"
+    },
+    {
+      "id": "S09",
+      "type": "二手-图录型通史",
+      "title": "Bauhaus（《包豪斯》）",
+      "author": "Magdalena Droste",
+      "bibliography": "Bauhaus-Archiv / Köln: Taschen；作品与人物图录",
+      "use": "扩展著录：为 23 件作品知识元提供独立第二出处的候选来源",
+      "access": "Bauhaus-Archiv 官网 / 高校图书馆",
+      "status": "B"
+    },
+    {
+      "id": "S10",
+      "type": "二手-专题研究",
+      "title": "Women's Work: Textile Art from the Bauhaus",
+      "author": "Sigrid Wortmann Weltge",
+      "bibliography": "London: Thames & Hudson, 1993",
+      "use": "扩展著录：论文 5.3「叙事边缘化 vs 历史承载作用」落差的性别史旁证",
+      "access": "高校图书馆 / WorldCat",
+      "status": "B"
+    },
+    {
+      "id": "D01",
+      "type": "学术数据库-机构藏品",
+      "title": "Bauhaus-Archiv Berlin / Museum für Gestaltung 藏品数据库与 Walter Gropius Open Archive",
+      "author": "Bauhaus-Archiv e.V.",
+      "bibliography": "Bauhaus Collection Online 约 500 件作品；Gropius Open Archive 约 14,000 封书信(1910—1969)、约 6,000 张照片、1917—1925 剪报；目录走 Kalliope / KOBV / K10plus",
+      "use": "图像著录与档案核验：为作品/人物知识元提供独立于教材图版的第二出处；馆藏聚焦 1937 年芝加哥 New Bauhaus / Institute of Design，正补论文第三章",
+      "access": "https://www.bauhaus.de/en/research/collection/ ；Bauhaus Dessau Foundation https://bauhaus-dessau.de/",
+      "status": "A"
+    },
+    {
+      "id": "D02",
+      "type": "学术数据库-数字图录",
+      "title": "MoMA 数字化展览图录库（含 1938 Bauhaus 1919–1928 全文 PDF）",
+      "author": "Museum of Modern Art, New York",
+      "bibliography": "官方开放全文 PDF，含展览图录书目与作品图像著录",
+      "use": "图像著录：1938 年展览图录及书末《包豪斯出版物书目》可支撑「著录/引证」关系扩展",
+      "access": "https://www.moma.org/documents/moma_catalogue_2735_300190238.pdf",
+      "status": "A"
+    },
+    {
+      "id": "D03",
+      "type": "学术数据库-开放档案",
+      "title": "Internet Archive 受控数字馆藏 / HathiTrust / JSTOR",
+      "author": "Internet Archive 等",
+      "bibliography": "免费注册后受控借阅，合法获取绝版原典",
+      "use": "开放档案：P09 / P10 / S05 / P12 等绝版原典的合法获取渠道",
+      "access": "https://archive.org/ ；https://www.hathitrust.org/ ；https://www.jstor.org/",
+      "status": "A"
+    },
+    {
+      "id": "D04",
+      "type": "学术数据库-聚合检索",
+      "title": "Bauhaus 专题开放资源索引（BAC LibGuides）",
+      "author": "Boston Architectural College Library",
+      "bibliography": "聚合 Harvard Art Museums Bauhaus Special Collection、Syracuse Marcel Breuer Digital Archive、Met Heilbrunn Timeline、Getty、Tate、UNESCO、Bauhaus100",
+      "use": "检索入口：用于扩展著录层的发现与去重，不直接产生史实知识元",
+      "access": "https://the-bac.libguides.com/bauhaus/onlineresources",
+      "status": "A"
     }
   ],
   "entities": [
@@ -206,7 +413,7 @@
       "desc": "包豪斯首任校长(1919—1928)。曾任职彼得·贝伦斯工作室、与阿道夫·迈耶设计法格斯鞋楦厂；1919年任校长并将工作者协会理念熔铸为包豪斯宣言。1928年辞职，后赴美。",
       "src": "WD21@p3",
       "conf": "high",
-      "degree": 22,
+      "degree": 24,
       "knowledge_unit_id": "KU-GROPIUS"
     },
     {
@@ -415,7 +622,7 @@
       "desc": "匈牙利艺术家，1923年加入包豪斯接替伊顿并任金属工作室形式导师，首位对工业设计感兴趣的教员；著《新版式》，1937年赴芝加哥创办『新包豪斯』。",
       "src": "WD21@p11",
       "conf": "high",
-      "degree": 18,
+      "degree": 19,
       "knowledge_unit_id": "KU-MOHOLY"
     },
     {
@@ -642,7 +849,7 @@
       "desc": "室内建筑师，1932年起掌管包豪斯室内设计学院并主管纺织工作室。",
       "src": "WD21@p23",
       "conf": "medium",
-      "degree": 3,
+      "degree": 4,
       "knowledge_unit_id": "KU-LILLY-REICH"
     },
     {
@@ -1217,7 +1424,7 @@
       "desc": "莫霍利与格罗皮乌斯合作编辑，原计划50本实际出版14本，含克利、康定斯基、马列维奇、莫霍利著作。",
       "src": "WD21@p21",
       "conf": "high",
-      "degree": 6,
+      "degree": 7,
       "knowledge_unit_id": "KU-BAUHAUSBÜCHER"
     },
     {
@@ -1522,7 +1729,7 @@
       "desc": "格罗皮乌斯创立的设计学校与运动，历经魏玛、德绍、柏林三时期，整合艺术与手工艺并转向工业生产。",
       "src": "WD21@p10",
       "conf": "high",
-      "degree": 28,
+      "degree": 30,
       "knowledge_unit_id": "KU-BAUHAUS"
     },
     {
@@ -1786,7 +1993,7 @@
       "desc": "莫霍利1937年受『艺术与工业联合会』邀请创办，1942年改设计学校，1944年改设计学院，1949年并入伊利诺伊理工。",
       "src": "WD28@p56",
       "conf": "high",
-      "degree": 6,
+      "degree": 7,
       "knowledge_unit_id": "KU-NEW-BAUHAUS"
     },
     {
@@ -2536,6 +2743,58 @@
       "conf": "low",
       "degree": 1,
       "knowledge_unit_id": "KU-HAUSMANN-TATLIN"
+    },
+    {
+      "id": "moma_bauhaus_1938",
+      "label": "《包豪斯 1919—1928》",
+      "en": "Bauhaus 1919-1928",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1938",
+      "desc": "MoMA 1938 年包豪斯展览图录，Bayer 与 Walter、Ise Gropius 编，224 页 / 550 图；书末 p222—223 为 Beaumont Newhall 编《包豪斯出版物书目》。是包豪斯「机构化追认」与神话层累的一手证据。",
+      "src": "P08@cat",
+      "conf": "high",
+      "degree": 3,
+      "knowledge_unit_id": "KU-MOMA-BAUHAUS-1938"
+    },
+    {
+      "id": "vision_in_motion",
+      "label": "《运动中的视觉》",
+      "en": "Vision in Motion",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1947",
+      "desc": "莫霍利·纳吉著，Chicago: Paul Theobald。作者前言明言本书集中讨论芝加哥设计学院（原新包豪斯）的教学，是基础课语义偏移的一手自述。",
+      "src": "P09@intro",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-VISION-IN-MOTION"
+    },
+    {
+      "id": "lilly_reich_study",
+      "label": "《莉莉·赖希：设计师和建筑师》",
+      "en": "Lilly Reich: Designer and Architect",
+      "aliases": [],
+      "type": "文献",
+      "dates": "1996",
+      "desc": "Matilda McQuaid 编，MoMA 1996，含 Magdalena Droste 论文。教材第 21 章章末特别指出该研究令魏玛时期德国女性建筑师的有限史料变得丰富。",
+      "src": "S06@cat",
+      "conf": "high",
+      "degree": 1,
+      "knowledge_unit_id": "KU-LILLY-REICH-STUDY"
+    },
+    {
+      "id": "bauhaus_archiv_db",
+      "label": "包豪斯档案馆藏品数据库",
+      "en": "Bauhaus-Archiv Collection Online",
+      "aliases": [],
+      "type": "学术数据库",
+      "dates": "—",
+      "desc": "Bauhaus-Archiv Berlin / Museum für Gestaltung 藏品库：约 500 件作品、Gropius Open Archive 约 14,000 封书信与 6,000 张照片；馆藏聚焦 1937 年芝加哥 New Bauhaus / Institute of Design。为作品与人物提供独立于教材图版的机构图像著录。",
+      "src": "D01@collection",
+      "conf": "high",
+      "degree": 2,
+      "knowledge_unit_id": "KU-BAUHAUS-ARCHIV-DB"
     }
   ],
   "relations": [
@@ -4230,13 +4489,85 @@
       "note": "前包豪斯学生赴美任教",
       "conf": "medium",
       "relation_id": "REL-188"
+    },
+    {
+      "subj": "moma_bauhaus_1938",
+      "pred": "著录/引证",
+      "obj": "bauhaus",
+      "src": "P08@cat",
+      "note": "1938 年 MoMA 展览图录对包豪斯的机构化追认，构成「包豪斯神话」层累的一手节点",
+      "conf": "high",
+      "relation_id": "REL-189"
+    },
+    {
+      "subj": "moma_bauhaus_1938",
+      "pred": "著录/引证",
+      "obj": "bauhausbücher",
+      "src": "P08@p222",
+      "note": "图录书末 Newhall 编《包豪斯出版物书目》回溯著录丛书 14 册",
+      "conf": "high",
+      "relation_id": "REL-190"
+    },
+    {
+      "subj": "moma_bauhaus_1938",
+      "pred": "著录/引证",
+      "obj": "gropius",
+      "src": "P08@cat",
+      "note": "格罗皮乌斯为图录编者之一，体现流散期自我著录的延续",
+      "conf": "high",
+      "relation_id": "REL-191"
+    },
+    {
+      "subj": "vision_in_motion",
+      "pred": "著录/引证",
+      "obj": "new_bauhaus",
+      "src": "P09@intro",
+      "note": "莫霍利前言自述芝加哥设计学院教学，为「基础课语义偏移」提供一手旁证",
+      "conf": "high",
+      "relation_id": "REL-192"
+    },
+    {
+      "subj": "vision_in_motion",
+      "pred": "著录/引证",
+      "obj": "moholy",
+      "src": "P09@intro",
+      "note": "原著者自述，补强 WD28@p56 的教材单源记载",
+      "conf": "medium",
+      "relation_id": "REL-193"
+    },
+    {
+      "subj": "lilly_reich_study",
+      "pred": "著录/引证",
+      "obj": "lilly_reich",
+      "src": "S06@cat",
+      "note": "McQuaid 图录为女性设计者研究盲区提供独立二手著录",
+      "conf": "high",
+      "relation_id": "REL-194"
+    },
+    {
+      "subj": "bauhaus_archiv_db",
+      "pred": "著录/引证",
+      "obj": "bauhaus",
+      "src": "D01@collection",
+      "note": "机构藏品数据库为包豪斯作品与人物提供独立于教材图版的图像著录",
+      "conf": "high",
+      "relation_id": "REL-195"
+    },
+    {
+      "subj": "bauhaus_archiv_db",
+      "pred": "著录/引证",
+      "obj": "gropius",
+      "src": "D01@openarchive",
+      "note": "Gropius Open Archive 约 14,000 封书信与 6,000 张照片构成人物研究的一手档案源",
+      "conf": "high",
+      "relation_id": "REL-196"
     }
   ],
   "statistics": {
     "专题": "包豪斯(1919—1933)及其国际传播",
-    "知识元总数": 169,
-    "知识关系总数": 188,
-    "文献来源总数": 23,
+    "知识元总数": 173,
+    "知识关系总数": 196,
+    "文献来源总数": 39,
     "实体类型分布": {
       "人物": 65,
       "作品/器物": 23,
@@ -4244,8 +4575,9 @@
       "流派/运动": 13,
       "机构": 20,
       "事件": 12,
-      "文献": 14,
-      "地点": 3
+      "文献": 17,
+      "地点": 3,
+      "学术数据库": 1
     },
     "关系类型分布": {
       "师承/影响": 25,
@@ -4255,26 +4587,49 @@
       "成员/归属": 25,
       "演变/转化": 12,
       "批评/回应": 10,
-      "著录/引证": 12,
+      "著录/引证": 20,
       "合作": 7,
       "流散/传播": 10
     },
     "知识元置信度分布": {
-      "high": 77,
+      "high": 81,
       "medium": 68,
       "low": 24
     },
-    "图谱节点数": 169,
-    "图谱边数": 178,
+    "图谱节点数": 173,
+    "图谱边数": 186,
     "图谱连通分量数": 47,
-    "最大连通分量节点数": 118,
-    "平均度": 2.22,
-    "出处使用分布": {
+    "最大连通分量节点数": 122,
+    "平均度": 2.27,
+    "实体出处分布": {
       "WD21": 151,
       "WD20": 1,
       "WD28": 12,
       "WD22": 4,
-      "WD10": 1
+      "WD10": 1,
+      "P08": 1,
+      "P09": 1,
+      "S06": 1,
+      "D01": 1
+    },
+    "关系出处分布": {
+      "WD21": 164,
+      "WD28": 22,
+      "WD22": 2,
+      "P08": 3,
+      "P09": 2,
+      "S06": 1,
+      "D01": 2
+    },
+    "文献来源分层": {
+      "W": 11,
+      "P": 14,
+      "S": 10,
+      "D": 4
+    },
+    "文献核验级别分布": {
+      "A": 30,
+      "B": 9
     },
     "核验": {
       "悬空引用": 0,

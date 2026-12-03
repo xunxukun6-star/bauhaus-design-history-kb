@@ -216,6 +216,16 @@ R = [
 ("bauhaus","流散/传播","usa","WD28@p57","包豪斯成员流散深刻影响美国设计教育","high"),
 ("kepes","流散/传播","usa","WD28@p57","随莫霍利赴美传播视觉语言教学","medium"),
 ("ehrmann","流散/传播","usa","WD28@p56","前包豪斯学生赴美任教","medium"),
+
+# ---- 第二轮迭代：扩展著录层的「著录/引证」关系（追加于末尾，不影响既有 REL 编号） ----
+("moma_bauhaus_1938","著录/引证","bauhaus","P08@cat","1938 年 MoMA 展览图录对包豪斯的机构化追认，构成「包豪斯神话」层累的一手节点","high"),
+("moma_bauhaus_1938","著录/引证","bauhausbücher","P08@p222","图录书末 Newhall 编《包豪斯出版物书目》回溯著录丛书 14 册","high"),
+("moma_bauhaus_1938","著录/引证","gropius","P08@cat","格罗皮乌斯为图录编者之一，体现流散期自我著录的延续","high"),
+("vision_in_motion","著录/引证","new_bauhaus","P09@intro","莫霍利前言自述芝加哥设计学院教学，为「基础课语义偏移」提供一手旁证","high"),
+("vision_in_motion","著录/引证","moholy","P09@intro","原著者自述，补强 WD28@p56 的教材单源记载","medium"),
+("lilly_reich_study","著录/引证","lilly_reich","S06@cat","McQuaid 图录为女性设计者研究盲区提供独立二手著录","high"),
+("bauhaus_archiv_db","著录/引证","bauhaus","D01@collection","机构藏品数据库为包豪斯作品与人物提供独立于教材图版的图像著录","high"),
+("bauhaus_archiv_db","著录/引证","gropius","D01@openarchive","Gropius Open Archive 约 14,000 封书信与 6,000 张照片构成人物研究的一手档案源","high"),
 ]
 
 FIELDS = ["subj","pred","obj","src","note","conf"]

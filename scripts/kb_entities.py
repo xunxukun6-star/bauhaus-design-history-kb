@@ -374,6 +374,16 @@ E = [
  "奇肖尔德1933年后移居地，新版式在此及荷兰、捷克斯洛伐克持续发展。","WD21@p35","medium"),
 ("hausmann_tatlin","《塔特林在家中》","Tatlin at Home",[],"作品/器物","1920",
  "豪斯曼的蒙太奇作品，名称指向苏俄艺术家塔特林，满足无意识探索兴趣。","WD21@p6","low"),
+
+# ---- 第二轮迭代：扩展著录层（经合法渠道核验书目与获取地址） ----
+("moma_bauhaus_1938","《包豪斯 1919—1928》","Bauhaus 1919-1928",[],"文献","1938",
+ "MoMA 1938 年包豪斯展览图录，Bayer 与 Walter、Ise Gropius 编，224 页 / 550 图；书末 p222—223 为 Beaumont Newhall 编《包豪斯出版物书目》。是包豪斯「机构化追认」与神话层累的一手证据。","P08@cat","high"),
+("vision_in_motion","《运动中的视觉》","Vision in Motion",[],"文献","1947",
+ "莫霍利·纳吉著，Chicago: Paul Theobald。作者前言明言本书集中讨论芝加哥设计学院（原新包豪斯）的教学，是基础课语义偏移的一手自述。","P09@intro","high"),
+("lilly_reich_study","《莉莉·赖希：设计师和建筑师》","Lilly Reich: Designer and Architect",[],"文献","1996",
+ "Matilda McQuaid 编，MoMA 1996，含 Magdalena Droste 论文。教材第 21 章章末特别指出该研究令魏玛时期德国女性建筑师的有限史料变得丰富。","S06@cat","high"),
+("bauhaus_archiv_db","包豪斯档案馆藏品数据库","Bauhaus-Archiv Collection Online",[],"学术数据库","—",
+ "Bauhaus-Archiv Berlin / Museum für Gestaltung 藏品库：约 500 件作品、Gropius Open Archive 约 14,000 封书信与 6,000 张照片；馆藏聚焦 1937 年芝加哥 New Bauhaus / Institute of Design。为作品与人物提供独立于教材图版的机构图像著录。","D01@collection","high"),
 ]
 
 FIELDS = ["id","label","en","aliases","type","dates","desc","src","conf"]

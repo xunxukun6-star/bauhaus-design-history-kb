@@ -1,5 +1,5 @@
 ﻿knowledge_unit_id,id,label,en,aliases,type,dates,desc,src,conf,degree
-KU-GROPIUS,gropius,沃尔特·格罗皮乌斯,Walter Gropius,"['格罗皮乌斯', 'Walter Gropius']",人物,1883—1969,包豪斯首任校长(1919—1928)。曾任职彼得·贝伦斯工作室、与阿道夫·迈耶设计法格斯鞋楦厂；1919年任校长并将工作者协会理念熔铸为包豪斯宣言。1928年辞职，后赴美。,WD21@p3,high,22
+KU-GROPIUS,gropius,沃尔特·格罗皮乌斯,Walter Gropius,"['格罗皮乌斯', 'Walter Gropius']",人物,1883—1969,包豪斯首任校长(1919—1928)。曾任职彼得·贝伦斯工作室、与阿道夫·迈耶设计法格斯鞋楦厂；1919年任校长并将工作者协会理念熔铸为包豪斯宣言。1928年辞职，后赴美。,WD21@p3,high,24
 KU-VAN-DE-VELDE,van_de_velde,亨利·凡·德·维尔德,Henry van de Velde,['凡·德·维尔德'],人物,1863—1957,1914年科隆博览会上与穆特修斯就标准化展开争论，主张工业生产中保持艺术个性；其魏玛工艺美术学校校舍与部分教员为包豪斯沿用。,WD21@p3,high,3
 KU-MUTHESIUS,muthesius,赫尔曼·穆特修斯,Herman Muthesius,['穆特修斯'],人物,1861—1927,德意志制造联盟核心人物，1914年主张标准化；其1914年争论理论被勒·柯布西耶引为家具设计理想形式的呼应。,WD21@p3,medium,3
 KU-BEHRENS,behrens,彼得·贝伦斯,Peter Behrens,['贝伦斯'],人物,1868—1940,通用电气公司(AEG)设计指导，格罗皮乌斯曾在其工作室任职；魏森霍夫展参展建筑师之一。,WD21@p3,high,2
@@ -13,7 +13,7 @@ KU-MARCKS,marcks,格哈德·马克斯,Gerhard Marcks,['马克斯'],人物,1889�
 KU-MUCHE,muche,乔格·穆赫,Georg Muche,['穆赫'],人物,1895—1987,包豪斯编织工作室形式导师，曾协助伊顿教授基础课，设计霍恩街住宅；后随伊顿到伊顿学校。,WD21@p11,high,4
 KU-KLEE,klee,保罗·克利,Paul Klee,['克利'],人物,1879—1940,瑞士画家，教授基础设计课程以补充伊顿课程；包豪斯丛书《写生教学》作者。,WD21@p11,high,4
 KU-KANDINSKY,kandinsky,瓦西里·康定斯基,Wassily Kandinsky,['康定斯基'],人物,1866—1944,俄罗斯艺术家，包豪斯教员；包豪斯丛书《点线面》作者；布劳耶为其设计瓦西里椅并以此命名。,WD21@p11,high,3
-KU-MOHOLY,moholy,拉兹洛·莫霍利·纳吉,László Moholy-Nagy,"['莫霍利·纳吉', '莫霍利']",人物,1895—1946,匈牙利艺术家，1923年加入包豪斯接替伊顿并任金属工作室形式导师，首位对工业设计感兴趣的教员；著《新版式》，1937年赴芝加哥创办『新包豪斯』。,WD21@p11,high,18
+KU-MOHOLY,moholy,拉兹洛·莫霍利·纳吉,László Moholy-Nagy,"['莫霍利·纳吉', '莫霍利']",人物,1895—1946,匈牙利艺术家，1923年加入包豪斯接替伊顿并任金属工作室形式导师，首位对工业设计感兴趣的教员；著《新版式》，1937年赴芝加哥创办『新包豪斯』。,WD21@p11,high,19
 KU-BRANDT,brandt,玛丽安·布兰德,Marianne Brandt,['布兰德'],人物,1893—1983,包豪斯金属工作室唯一女性学生，以圆环、半球等几何形体设计茶壶、水罐与康登床头灯。,WD21@p12,high,4
 KU-JUCKER,jucker,卡尔·雅各布·尤克尔,Karl Jacob Jucker,['尤克尔'],人物,1902—1997,莫霍利金属工作室学生，与华根菲尔德合作设计环形底座、管状灯柱、半球灯罩的台灯。,WD21@p12,medium,2
 KU-WAGENFELD,wagenfeld,威廉·华根菲尔德,Wilhelm Wagenfeld,['华根菲尔德'],人物,1900—1990,包豪斯金属工作室学生，参与台灯设计，为耶钠玻璃厂、肖特公司设计玻璃器皿，与马克斯设计辛特拉咖啡壶。,WD21@p12,high,3
@@ -28,7 +28,7 @@ KU-HANNES-MEYER,hannes_meyer,汉斯·迈耶,Hannes Meyer,['迈耶(校长)'],人�
 KU-SCHEPER,scheper,汉尼克·舍佩尔,Hinnerk Scheper,['舍佩尔'],人物,1897—1957,负责壁画工作室，为德绍校舍设计墙面色彩体系；迈耶时期率队为墙纸生产商拉施设计墙纸，首年销售450万卷。,WD21@p19,high,1
 KU-STOTZL,stotzl,根塔·斯托尔兹,Gunta Stötzl,"['斯托尔兹', 'Gunta Stözl']",人物,1897—1983,1927年取代穆赫管理纺织工作室，引入机器化新材料， designs被纺织厂商购买投产。,WD21@p20,medium,2
 KU-MIES,mies,米斯·凡·德·罗,Mies van der Rohe,"['密斯·凡·德·罗', '凡·德·罗']",人物,1886—1969,1930年接任校长，重心转向建筑；主持魏森霍夫国际建筑展；设计MR10悬臂椅、巴塞罗那德国馆；1933年关闭柏林包豪斯。,WD21@p23,high,8
-KU-LILLY-REICH,lilly_reich,丽丽·莱许,Lilly Reich,['赖希'],人物,1885—1947,室内建筑师，1932年起掌管包豪斯室内设计学院并主管纺织工作室。,WD21@p23,medium,3
+KU-LILLY-REICH,lilly_reich,丽丽·莱许,Lilly Reich,['赖希'],人物,1885—1947,室内建筑师，1932年起掌管包豪斯室内设计学院并主管纺织工作室。,WD21@p23,medium,4
 KU-FRITZ-HESSE,fritz_hesse,弗里茨·赫西,Fritz Hesse,['赫西'],人物,—,德绍市长，意识到包豪斯对现代化工业城市的作用，促成1925年包豪斯在德绍复校。,WD21@p14,medium,1
 KU-DOESBURG,doesburg,特奥·凡·杜斯伯格,Theo van Doesburg,"['凡·杜斯伯格', '杜斯伯格']",人物,1883—1931,荷兰风格派创始人、德国构成派核心，办《机械》杂志；1924年参与斯特拉斯堡黎明宫项目；影响柯布西耶几何元素与轴测视图。,WD21@p7,high,7
 KU-LISSITZKY,lissitzky,埃尔·李西茨基,El Lissitzky,['李西茨基'],人物,1890—1941,俄罗斯构成主义者，与爱伦堡编《物象》杂志，提出『我们并非生活的修饰者，而是其组织者』；著《版式形貌》。,WD21@p7,high,7
@@ -68,7 +68,7 @@ KU-JUCKER-LAMP,jucker_lamp,尤克尔-华根菲尔德台灯,MT8 Lamp,[],作品/�
 KU-SINTRAX,sintrax,辛特拉咖啡渗滤壶,Sintrax Coffee Percolator,[],作品/器物,1925—1930,马克斯与华根菲尔德在哈雷艺校为耶钠玻璃制品公司设计。,WD21@p23,low,2
 KU-UNIVERSAL-ALPHABET,universal_alphabet,通用字母表,Universal Alphabet,[],作品/器物,1925,拜耳以纯粹小写字母设计的字母表，排斥传统罗马字母，用圆环与弧线等基本元素组合，倡导文字交流效率。,WD21@p20,medium,2
 KU-BAUHAUS-POSTER-1923,bauhaus_poster_1923,1923年包豪斯展览海报,Bauhaus Exhibition Poster 1923,[],作品/器物,1923,约斯特·施密特设计，体现伊顿对比关系理论，『施密特式结构』紧密有序整合各元素。,WD21@p13,medium,1
-KU-BAUHAUSBÜCHER,bauhausbücher,包豪斯丛书,Bauhausbücher,['包豪斯丛书'],作品/器物,1925—1929,莫霍利与格罗皮乌斯合作编辑，原计划50本实际出版14本，含克利、康定斯基、马列维奇、莫霍利著作。,WD21@p21,high,6
+KU-BAUHAUSBÜCHER,bauhausbücher,包豪斯丛书,Bauhausbücher,['包豪斯丛书'],作品/器物,1925—1929,莫霍利与格罗皮乌斯合作编辑，原计划50本实际出版14本，含克利、康定斯基、马列维奇、莫霍利著作。,WD21@p21,high,7
 KU-TATLIN-TOWER,tatlin_tower,第三国际纪念塔,Monument to the Third International,[],作品/器物,1919—1920,塔特林设计，拟高于埃菲尔铁塔，因结构过于复杂未能建成。,WD21@p6,low,1
 KU-BARCELONA-PAVILION,barcelona_pavilion,巴塞罗那德国馆,Barcelona Pavilion,[],作品/器物,1929,米斯设计，附镀铬金属条框架、皮革坐垫椅与十字支架玻璃咖啡桌。,WD21@p28,low,1
 KU-WEISSENHOF,weissenhof,魏森霍夫住宅区,Weissenhof Estate,[],作品/器物,1927,米斯主持的国际建筑展，格罗皮乌斯、贝伦斯、柯布西耶、夏隆等参与，钢管椅广泛展示。,WD21@p26,high,1
@@ -91,7 +91,7 @@ KU-MACHINE-AESTHETIC,machine_aesthetic,机器美学,Machine Aesthetic,[],概念,
 KU-INTERNATIONAL-STYLE,international_style,国际风格,International Style,[],概念,—,包豪斯与其成员流散后形成的跨国现代主义建筑与设计风格。,WD21@p19,low,2
 KU-DESIGN-FOR-ALL,design_for_all,为大众设计,Design for All,[],概念,—,廉价高效住宅与标准化家具的理想，贯穿于德绍时期、迈耶时期与『人民公寓』展览。,WD21@p22,medium,1
 KU-NEW-ARCHITECTURE,new_architecture,新建筑,New Architecture,[],概念,—,魏森霍夫展与各城市建筑项目推动的理性设计新建筑风格，柏林、法兰克福、斯图加特为窗口。,WD21@p24,medium,0
-KU-BAUHAUS,bauhaus,包豪斯运动,Bauhaus,[],流派/运动,1919—1933,格罗皮乌斯创立的设计学校与运动，历经魏玛、德绍、柏林三时期，整合艺术与手工艺并转向工业生产。,WD21@p10,high,28
+KU-BAUHAUS,bauhaus,包豪斯运动,Bauhaus,[],流派/运动,1919—1933,格罗皮乌斯创立的设计学校与运动，历经魏玛、德绍、柏林三时期，整合艺术与手工艺并转向工业生产。,WD21@p10,high,30
 KU-WERKBUND,werkbund,德意志制造联盟,Deutscher Werkbund,[],流派/运动,1907—,1914年科隆博览会标准化争论舞台，战后关注优质设计与建筑，1926年转向建筑问题并主办魏森霍夫展。,WD21@p3,high,3
 KU-ARBEITSRAT,arbeitsrat,艺术工作者协会,Arts Workers Council,['工作者协会'],流派/运动,—,格罗皮乌斯与陶特所属组织，主张前工业社会手工业模式，理念被融入包豪斯宣言。,WD21@p3,medium,2
 KU-KUNSTKOMMISSION,kunstkommission,艺术委员会,Art Commission,[],流派/运动,—,战后左翼艺术与建筑家团体，反感工业设计，试图营造前工业社会理想世界。,WD21@p3,low,0
@@ -111,7 +111,7 @@ KU-BURG-GIEBICHENSTEIN,burg_giebichenstein,哈雷艺术和设计学院,Burg Gieb
 KU-ITTEN-SCHOOL,itten_school,伊顿学校,Itten School,[],机构,1926—,伊顿1926年在柏林开办，课程根植于包豪斯基础课，穆赫、帕普、莫霍利妻子露西娅任教。,WD21@p24,medium,0
 KU-RIEMANN-SCHOOL,riemann_school,黎曼学校,Reimann-Schule,[],机构,1902—,黎曼夫妇创办于柏林，实用美术课程，与制造联盟联系紧密。,WD21@p24,low,0
 KU-BLACK-MOUNTAIN,black_mountain,黑山学院,Black Mountain College,[],机构,1933—,1933年成立于美国，约瑟夫与安妮·亚伯斯在此保留包豪斯精神。,WD28@p57,medium,6
-KU-NEW-BAUHAUS,new_bauhaus,新包豪斯(芝加哥),New Bauhaus Chicago,[],机构,1937—,莫霍利1937年受『艺术与工业联合会』邀请创办，1942年改设计学校，1944年改设计学院，1949年并入伊利诺伊理工。,WD28@p56,high,6
+KU-NEW-BAUHAUS,new_bauhaus,新包豪斯(芝加哥),New Bauhaus Chicago,[],机构,1937—,莫霍利1937年受『艺术与工业联合会』邀请创办，1942年改设计学校，1944年改设计学院，1949年并入伊利诺伊理工。,WD28@p56,high,7
 KU-CRANBROOK,cranbrook,克兰布鲁克学院,Cranbrook Academy,[],机构,1932—,沙里宁创办于密歇根，根植艺术与工艺美术运动及斯堪的纳维亚浪漫主义，培养埃姆斯等。,WD28@p55,medium,2
 KU-MALIK-VERLAG,malik_verlag,马利克出版社,Malik-Verlag,[],机构,1916—1947,维兰特·赫兹菲尔德创办，哈特菲尔德任艺术总监，出版左翼出版物。,WD21@p4,medium,2
 KU-BAUHAUS-GMBH,bauhaus_gmbh,包豪斯公司,Bauhaus GmbH,[],机构,—,在木材商萨默菲尔德资助下成立，推广包豪斯工业设计产品。,WD21@p19,medium,0
@@ -168,3 +168,7 @@ KU-USA,usa,美国,United States,[],地点,—,包豪斯成员1933年后流散目
 KU-USSR,ussr,苏联,USSR,[],地点,—,1930年迈耶率『包豪斯旅』赴苏参与第一个五年计划建筑项目。,WD21@p22,high,1
 KU-SWITZERLAND,switzerland,瑞士,Switzerland,[],地点,—,奇肖尔德1933年后移居地，新版式在此及荷兰、捷克斯洛伐克持续发展。,WD21@p35,medium,2
 KU-HAUSMANN-TATLIN,hausmann_tatlin,《塔特林在家中》,Tatlin at Home,[],作品/器物,1920,豪斯曼的蒙太奇作品，名称指向苏俄艺术家塔特林，满足无意识探索兴趣。,WD21@p6,low,1
+KU-MOMA-BAUHAUS-1938,moma_bauhaus_1938,《包豪斯 1919—1928》,Bauhaus 1919-1928,[],文献,1938,MoMA 1938 年包豪斯展览图录，Bayer 与 Walter、Ise Gropius 编，224 页 / 550 图；书末 p222—223 为 Beaumont Newhall 编《包豪斯出版物书目》。是包豪斯「机构化追认」与神话层累的一手证据。,P08@cat,high,3
+KU-VISION-IN-MOTION,vision_in_motion,《运动中的视觉》,Vision in Motion,[],文献,1947,莫霍利·纳吉著，Chicago: Paul Theobald。作者前言明言本书集中讨论芝加哥设计学院（原新包豪斯）的教学，是基础课语义偏移的一手自述。,P09@intro,high,2
+KU-LILLY-REICH-STUDY,lilly_reich_study,《莉莉·赖希：设计师和建筑师》,Lilly Reich: Designer and Architect,[],文献,1996,Matilda McQuaid 编，MoMA 1996，含 Magdalena Droste 论文。教材第 21 章章末特别指出该研究令魏玛时期德国女性建筑师的有限史料变得丰富。,S06@cat,high,1
+KU-BAUHAUS-ARCHIV-DB,bauhaus_archiv_db,包豪斯档案馆藏品数据库,Bauhaus-Archiv Collection Online,[],学术数据库,—,"Bauhaus-Archiv Berlin / Museum für Gestaltung 藏品库：约 500 件作品、Gropius Open Archive 约 14,000 封书信与 6,000 张照片；馆藏聚焦 1937 年芝加哥 New Bauhaus / Institute of Design。为作品与人物提供独立于教材图版的机构图像著录。",D01@collection,high,2
