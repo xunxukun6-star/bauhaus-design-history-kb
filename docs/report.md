@@ -175,6 +175,8 @@
 
 **仓库链接：** https://github.com/xunxukun6-star/bauhaus-design-history-kb （含完整数据、脚本、语料、图谱与本报告）
 
+**动态知识元链接（交互式图谱）：** 仓库根目录 `index.html`（同步副本 `docs/knowledge_graph.html`）。该文件为单文件、零外部依赖的交互式知识图谱，双击即可离线打开；推送至 GitHub 并开启 Pages 后，在线地址为 https://xunxukun6-star.github.io/bauhaus-design-history-kb/ 。页面内嵌全部 173 个知识元、196 条关系与 39 项来源登记，支持：① 点击任一节点查看该知识元的完整著录（锚点 `KU-` 编号、别名、年代、史实描述、`来源ID@页码` 级出处、置信度、关联度）；② 点击出处打开来源登记卡，含书目信息与合法获取地址（教材章节 / 纸本著录则标注页码）；③ 沿「关联关系」列表中的对端名称跳转到相邻知识元，逐条核对 `REL-` 编号、关系类型、说明与出处；④ 按 9 类实体、10 类关系、三级置信度筛选，按名称 / 别名 / 锚点 ID 搜索定位，开启「一阶邻居」聚焦局部子图，并可将当前视图导出为 SVG。静态 PNG 用于纸面报告插图，交互页用于在线查验与人工复核，两者数据同源，均由 `scripts/build_interactive.py` 从 `data/knowledge_base.json` 自动生成，因此知识元与关系的编号在静态图、交互页、CSV 与论文附录之间完全一致。
+
 报告插入以下 3 张**局部高清晰度**代表性截图（全貌网络图 `fig1_core_network.png` 另存于仓库）：
 
 **图 1　著录/引证层：核心文献与扩展著录来源（含学术数据库）**
@@ -246,7 +248,9 @@
 | `scripts/kb_relations.py` | 关系定义 |
 | `scripts/kb_sources.py` | 来源定义 |
 | `scripts/build_kb.py` | 主构建脚本（含校验） |
-| `scripts/visualize.py` | 图谱生成脚本 |
+| `scripts/visualize.py` | 静态图谱生成脚本（4 张 PNG） |
+| `scripts/build_interactive.py` | 交互式图谱生成脚本 |
+| `index.html` / `docs/knowledge_graph.html` | 动态知识元交互图谱（单文件、零依赖，GitHub Pages 入口） |
 | `corpus/` | 11 章解析语料 |
 | `figures/` | 4 张知识图谱（含著录层局部子图） |
 | `docs/report.md` | 本报告 Markdown 源稿 |

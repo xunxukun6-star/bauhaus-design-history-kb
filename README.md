@@ -22,15 +22,18 @@
 │   ├── kb_relations.py       # 关系定义（10 类关系）
 │   ├── kb_sources.py         # 来源定义（WD/P/S/D 四层 + A/B 核验级别）
 │   ├── build_kb.py           # 主构建脚本（含完整性校验）
-│   ├── visualize.py          # 知识图谱生成（4 张）
+│   ├── visualize.py          # 静态知识图谱生成（4 张 PNG）
+│   ├── build_interactive.py  # 交互式动态知识元图谱生成（单文件 HTML）
 │   └── build_report.py       # Markdown→Word 转换（支持传入输入/输出路径）
 ├── corpus/                   # 11 章解析语料（txt）
-├── figures/                  # 4 张知识图谱（PNG，含著录层局部子图）
+├── figures/                  # 4 张静态知识图谱（PNG，含著录层局部子图）
 ├── docs/
 │   ├── report.md             # 任务一《设计史论知识库建设报告》Markdown 源稿
 │   ├── 设计史论知识库建设报告.docx  # 任务一提交的 Word 报告
 │   ├── paper.md              # 任务二《专题史论论文》Markdown 源稿
-│   └── 专题史论论文.docx     # 任务二提交的 Word 论文
+│   ├── 专题史论论文.docx     # 任务二提交的 Word 论文
+│   └── knowledge_graph.html  # 交互式动态知识元图谱（与根目录 index.html 同源副本）
+├── index.html                # 动态图谱入口（GitHub Pages 根 URL 直接访问）
 ├── PUSH_INSTRUCTIONS.md      # GitHub 推送说明
 └── .gitignore                # 排除敏感文件
 ```
@@ -52,7 +55,20 @@ python scripts/build_report.py
 
 # 5. 生成任务二 Word 论文（传入 Markdown 与输出路径）
 python scripts/build_report.py docs/paper.md docs/专题史论论文.docx
+
+# 6. 生成交互式动态知识元图谱（同时写 docs/ 与根目录 index.html）
+python scripts/build_interactive.py
 ```
+
+## 动态知识元链接
+
+| 用途 | 位置 |
+|---|---|
+| 本地离线打开 | `index.html`（双击）或 `docs/knowledge_graph.html` |
+| 推送后在线访问 | `https://xunxukun6-star.github.io/bauhaus-design-history-kb/`（仓库 Settings → Pages → Deploy from branch `main` / root） |
+| 仓库内查验 | `https://github.com/xunxukun6-star/bauhaus-design-history-kb` |
+
+单文件、零外部依赖，内嵌 173 知识元 / 196 关系 / 39 来源，数据由 `data/knowledge_base.json` 生成。点击节点可查看锚点 `KU-` 编号、别名、年代、史实描述、`来源ID@页码` 出处与置信度；点击出处可打开来源登记卡（含书目与合法获取地址）；关系列表可跳转对端知识元，逐条核对 `REL-` 编号。另支持按 9 类实体 / 10 类关系 / 三级置信度筛选、搜索定位、一阶邻居聚焦与导出当前视图 SVG。静态 PNG 用于纸面报告插图，交互页用于在线复核，二者编号完全一致。
 
 ## 知识标准
 

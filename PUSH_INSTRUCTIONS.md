@@ -27,8 +27,8 @@ Lilly Reich designer and architect.json
 ## 二、本地状态
 
 - 路径 `D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb`，`origin` 已配置，分支 `main`，工作区干净。
-- 本地 **5 次提交**（HEAD `d697679`），34 个文件，完整结构：`data/`（5）、`scripts/`（7）、`corpus/`（11）、`figures/`（4）、`docs/`（4）+ README、.gitignore、本说明。
-- 数据规模：173 知识元 / 196 关系 / 39 项分层来源 / 4 张图谱 / 2 份 Word。
+- 本地多次提交，完整结构：`data/`（5）、`scripts/`（8）、`corpus/`（11）、`figures/`（4）、`docs/`（5）+ 根目录 `index.html`、README、.gitignore、本说明。
+- 数据规模：173 知识元 / 196 关系 / 39 项分层来源 / 4 张静态图谱 / **1 个交互式动态图谱** / 2 份 Word。
 - 本地与远程是**两条无关历史**（unrelated histories），`git push` 直接执行会被 `non-fast-forward` 拒绝。
 
 ## 三、正确的推送命令（三行，保留你已上传的 3 个 JSON）
@@ -50,7 +50,17 @@ git push -u origin main
   ```bash
   git push -u origin main --force-with-lease
   ```
-- 本环境禁止 git 网络出站（已两次被安全策略拦截），且 GitHub 连接器当前为关闭状态，所以这一步需要你在自己终端完成。若在对话左下角「+」菜单启用 GitHub 连接器，我可以在你推完后代为逐项核对线上文件。
+- 本环境禁止 git 网络出站（已多次被安全策略拦截），GitHub 连接器虽已连接但当前会话未开放仓库写入工具，所以这一步需要你在自己终端完成。推完后我可以代为逐项核对线上文件。
+
+## 三·补 让「动态知识元链接」变成在线地址
+
+推送完成后，在仓库 **Settings → Pages → Build and deployment** 选择 `Deploy from a branch` → 分支 `main` → 目录 `/ (root)` → Save。稍等 1—2 分钟即可访问：
+
+```
+https://xunxukun6-star.github.io/bauhaus-design-history-kb/
+```
+
+根目录的 `index.html` 即交互式动态知识元图谱（单文件、零依赖，内嵌全部数据，不依赖仓库其他文件）。**在推送完成之前**，双击本地 `bauhaus_kb/index.html` 即可离线使用，功能完全一致。
 
 ## 四、推送后验证清单
 
@@ -62,6 +72,8 @@ git push -u origin main
 - [ ] `docs/设计史论知识库建设报告.docx`、`docs/专题史论论文.docx` 可下载
 - [ ] `figures/` 下 4 张 PNG 可见
 - [ ] 根目录 `report.md` 已更新为 173 / 196 / 39
+- [ ] 根目录 `index.html` 与 `docs/knowledge_graph.html` 存在且可打开
+- [ ] 开启 Pages 后 `https://xunxukun6-star.github.io/bauhaus-design-history-kb/` 可加载交互图谱
 - [ ] 任务一报告中的仓库链接可访问且内容完整
 
 推完告诉我一声，我会逐项核对线上与本地是否一致。
