@@ -1,63 +1,39 @@
-# GitHub 推送说明（本地仓库已备好）
+# GitHub 推送说明（本地仓库已备好，远程仓库已创建）
 
-本地仓库已初始化并完成两次提交，工作区干净。**本文件与仓库内容均不含任何 API Key 或敏感信息。**
+**本文件与仓库内容均不含任何 API Key 或敏感信息。**
 
-- 仓库路径：`D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb`
-- 提交记录：`b81bee9`（报告链接）、`4aee337`（知识库主体，30 个文件）
-- 目标地址：`https://github.com/xunxukun6-star/bauhaus-design-history-kb`
+## 当前状态（2026-12-03 核对）
 
----
+| 项目 | 状态 |
+|---|---|
+| 远程仓库 | `https://github.com/xunxukun6-star/bauhaus-design-history-kb` 已创建，Public，空仓库，默认分支 `main` |
+| 本地仓库 | 路径 `D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb`，`origin` 已配置，分支已改名为 `main`，工作区干净 |
+| 本地提交 | 4 次：知识库主体 → 报告链接 → 推送说明 → 任务二论文及仓库说明 |
+| 未完成 | `git push`（本环境禁止 git 网络出站，被安全策略拦截，需在本机终端执行） |
 
-## 方式一：使用 GitHub CLI（推荐，需已安装 gh 并登录）
+## 只需执行一条命令
 
-打开终端（PowerShell 或 Git Bash），依次执行：
-
-```bash
-cd "D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb"
-
-# 若尚未登录 GitHub CLI，先登录（仅需一次）
-gh auth login
-
-# 创建公开仓库并推送
-gh repo create bauhaus-design-history-kb --public --source=. --remote=origin --push
-```
-
-若提示仓库已存在，跳过 `gh repo create`，直接：
-
-```bash
-git remote add origin https://github.com/xunxukun6-star/bauhaus-design-history-kb.git
-git push -u origin HEAD
-```
-
----
-
-## 方式二：在 GitHub 网页创建空仓库后推送
-
-1. 打开 https://github.com/new
-2. Repository name 填写：`bauhaus-design-history-kb`
-3. 选择 **Public**（公开，便于课程提交展示）
-4. **不要**勾选 "Add a README file"、".gitignore"、"license"（保持空仓库，避免合并冲突）
-5. 点击 Create repository
-6. 创建后，在仓库页面的 "...or push an existing repository from the command line" 区域复制命令，或在终端执行：
+在**你自己的终端**（PowerShell / Git Bash，非本对话环境）执行：
 
 ```bash
 cd "D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb"
-git remote add origin https://github.com/xunxukun6-star/bauhaus-design-history-kb.git
-git branch -M main
 git push -u origin main
 ```
 
-若推送时弹出登录窗口，使用浏览器登录或 Personal Access Token 认证即可。
+说明：
 
----
+- `git remote add origin ...` 与 `git branch -M main` 已在本地生效，无需重复执行；若重复执行提示 `remote origin already exists`，忽略即可，直接 push。
+- 若提示认证失败，先运行 `gh auth login`，或在弹出的登录窗口用 GitHub 账号 / Personal Access Token 认证。
+- 远程仓库当前**没有任何提交**，因此本地推送不会产生合并冲突；请勿先在网页上添加 README 等文件。
 
 ## 推送后验证
 
 打开 https://github.com/xunxukun6-star/bauhaus-design-history-kb ，确认：
 
 - [ ] 根目录有 README.md、data/、scripts/、figures/、docs/、corpus/
-- [ ] `data/knowledge_base.json` 可打开
-- [ ] `docs/设计史论知识库建设报告.docx` 可下载
-- [ ] 报告中链接 `https://github.com/xunxukun6-star/bauhaus-design-history-kb` 可访问
+- [ ] `data/knowledge_base.json` 可打开（169 知识元 / 188 关系）
+- [ ] `docs/设计史论知识库建设报告.docx` 与 `docs/专题史论论文.docx` 可下载
+- [ ] `figures/` 下 3 张知识图谱 PNG 可见
+- [ ] 任务一报告中的仓库链接可访问
 
-若仓库名与上述不同，请同步修改 `docs/report.md` 与 README.md 中的链接，重新生成 Word 并提交。
+若仓库名与上述不同，请同步修改 `docs/report.md` 与 `README.md` 中的链接，重新生成 Word 并提交。

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""将 docs/report.md 转为格式规范的 Word 文档，并插入知识图谱。"""
-import os, re
+"""将 Markdown 转为格式规范的 Word 文档，并插入知识图谱。
+用法: python scripts/build_report.py [输入.md] [输出.docx]
+不传参数时默认生成任务一《设计史论知识库建设报告》。"""
+import os, re, sys
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -10,8 +12,12 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MD = os.path.join(BASE, "docs", "report.md")
-OUT = os.path.join(BASE, "docs", "设计史论知识库建设报告.docx")
+MD = sys.argv[1] if len(sys.argv) > 1 else os.path.join(BASE, "docs", "report.md")
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BASE, "docs", "设计史论知识库建设报告.docx")
+if not os.path.isabs(MD):
+    MD = os.path.join(BASE, MD)
+if not os.path.isabs(OUT):
+    OUT = os.path.join(BASE, OUT)
 
 doc = Document()
 

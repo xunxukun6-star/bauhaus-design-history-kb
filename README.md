@@ -1,6 +1,6 @@
 # 包豪斯（1919—1933）及其国际传播 · 设计史论专题知识库
 
-本课程作业配套的知识库仓库。以《世界设计史》（I、II）为原始语料，构建聚焦包豪斯的设计史论知识库。
+本课程作业配套的知识库仓库。以《世界设计史》（I、II）为原始语料，构建聚焦包豪斯的设计史论知识库，并承载任务一《设计史论知识库建设报告》与任务二《专题史论论文》的全部数据与文档。
 
 > **数据规模**：169 条知识元 · 188 条知识关系 · 23 项文献来源
 > **核验结果**：悬空引用 0 · 无效出处 0
@@ -22,12 +22,14 @@
 │   ├── kb_sources.py         # 来源定义
 │   ├── build_kb.py           # 主构建脚本（含完整性校验）
 │   ├── visualize.py          # 知识图谱生成
-│   └── build_report.py       # Word 报告生成
+│   └── build_report.py       # Markdown→Word 转换（支持传入输入/输出路径）
 ├── corpus/                   # 11 章解析语料（txt）
 ├── figures/                  # 3 张知识图谱（PNG）
 ├── docs/
-│   ├── report.md             # 建设报告 Markdown 源稿
-│   └── 设计史论知识库建设报告.docx  # 提交的 Word 报告
+│   ├── report.md             # 任务一《设计史论知识库建设报告》Markdown 源稿
+│   ├── 设计史论知识库建设报告.docx  # 任务一提交的 Word 报告
+│   ├── paper.md              # 任务二《专题史论论文》Markdown 源稿
+│   └── 专题史论论文.docx     # 任务二提交的 Word 论文
 └── .gitignore                # 排除敏感文件
 ```
 
@@ -43,8 +45,11 @@ python scripts/build_kb.py
 # 3. 生成知识图谱
 python scripts/visualize.py
 
-# 4. 生成 Word 报告
+# 4. 生成任务一 Word 报告（默认参数）
 python scripts/build_report.py
+
+# 5. 生成任务二 Word 论文（传入 Markdown 与输出路径）
+python scripts/build_report.py docs/paper.md docs/专题史论论文.docx
 ```
 
 ## 知识标准
