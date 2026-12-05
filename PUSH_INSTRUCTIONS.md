@@ -74,7 +74,7 @@ https://xunxukun6-star.github.io/bauhaus-design-history-kb/
 - [ ] `docs/设计史论知识库建设报告.docx`、`docs/专题史论论文.docx` 可下载
 - [ ] `figures/` 下 5 张 PNG 可见
 - [ ] 根目录 `report.md` 已更新为 225 / 362 / 39
-- [ ] 根目录 `index.html` 与 `docs/knowledge_graph.html` 存在且可打开
+- [ ] 根目录 `index.html` 存在且可打开
 - [ ] 开启 Pages 后在线地址可加载交互图谱，四种布局可切换
 - [ ] 任务一报告中的仓库链接可访问且内容完整
 

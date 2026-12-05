@@ -34,7 +34,7 @@
 │   ├── 设计史论知识库建设报告.docx  # 任务一提交的 Word 报告
 │   ├── paper.md              # 任务二《专题史论论文》Markdown 源稿
 │   ├── 专题史论论文.docx     # 任务二提交的 Word 论文
-│   └── knowledge_graph.html  # 交互式动态知识元图谱（与根目录 index.html 同源副本）
+│   └── （交互图谱见根目录 index.html）
 ├── index.html                # 动态图谱入口（GitHub Pages 根 URL 直接访问）
 ├── PUSH_INSTRUCTIONS.md      # GitHub 推送说明
 └── .gitignore                # 排除敏感文件
@@ -66,7 +66,7 @@ python scripts/build_report.py docs/paper.md docs/专题史论论文.docx
 
 | 用途 | 位置 |
 |---|---|
-| 本地离线打开 | `index.html`（双击）或 `docs/knowledge_graph.html` |
+| 本地离线打开 | `index.html`（双击即可） |
 | 推送后在线访问 | `https://xunxukun6-star.github.io/bauhaus-design-history-kb/`（仓库 Settings → Pages → Deploy from branch `main` / root） |
 | 仓库内查验 | `https://github.com/xunxukun6-star/bauhaus-design-history-kb` |
 
