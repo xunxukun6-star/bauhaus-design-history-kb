@@ -55,9 +55,11 @@ python scripts/audit_kb.py    # 悬空引用/无效出处/槽位违规/重复关
 
 以下 3 个文件是用户通过网页上传的 MinerU OCR 原始解析产物，作为原始资料保留，未参与 225/362/39 的统计口径：
 
-- `# 中文论文题目：从包豪斯到黑山安妮·阿尔伯斯的纤维艺 术研究.json` —— 李军毓博士论文解析件，`docs/文献补缺清单.md` 列为待补文献 W13（P0），核验后可补著录；
-- `Bauhaus, 1919-1928.json` —— MoMA 1938 年展览图录解析件（对应来源 P08）；
-- `Lilly Reich  designer and architect.json` —— McQuaid 专著解析件（对应来源 S06）。
+- `Li_Junyu_Bauhaus_to_Black_Mountain_OCR.json` —— 李军毓《从包豪斯到黑山：安妮·阿尔伯斯的纤维艺术研究》博士论文解析件，`docs/文献补缺清单.md` 列为待补文献 W13（P0），核验后可补著录；
+- `Bauhaus_1919-1928_MoMA1938_OCR.json` —— MoMA 1938 年展览图录《Bauhaus 1919—1928》解析件（对应来源 P08）；
+- `Lilly_Reich_Designer_and_Architect_OCR.json` —— McQuaid 专著《Lilly Reich: Designer and Architect》解析件（对应来源 S06）。
+
+*文件名已由网页上传时的中文长名（含 `#`、全角冒号、多余空格与逗号）统一改为规范英文名，便于跨平台引用；内容为原始 OCR 产物，未作改动。*
 
 ## 六、线上核对清单
 

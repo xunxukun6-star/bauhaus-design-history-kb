@@ -38,9 +38,13 @@
 │   ├── paper.md              # 任务二《专题史论论文》Markdown 源稿
 │   ├── Task2_Paper.docx       # 任务二提交的 Word 论文（专题史论论文）
 │   ├── 文献补缺清单.md       # 待补文献的 DOI / ISBN 核验清单（按优先级排序）
+│   ├── figures/              # 4 张预览图副本（供 md 在线预览，与 figures/ 内容一致）
 │   └── （交互图谱见根目录 index.html）
 ├── index.html                # 动态图谱入口（GitHub Pages 根 URL 直接访问）
-├── PUSH_INSTRUCTIONS.md      # GitHub 推送说明
+├── Li_Junyu_Bauhaus_to_Black_Mountain_OCR.json    # 用户上传的 OCR 原始解析件（W13 待补来源）
+├── Bauhaus_1919-1928_MoMA1938_OCR.json            # MoMA 1938 图录 OCR 原始解析件（P08）
+├── Lilly_Reich_Designer_and_Architect_OCR.json    # McQuaid 专著 OCR 原始解析件（S06）
+├── PUSH_INSTRUCTIONS.md      # 仓库状态与交付说明
 └── .gitignore                # 排除敏感文件
 ```
 
@@ -101,7 +105,7 @@ python scripts/build_report.py docs/paper.md docs/Task2_Paper.docx
 
 ## 待补文献（不计入当前统计）
 
-`docs/文献补缺清单.md` 与 `data/sources_wishlist.csv` 记录 13 项经核实的待获取文献（5 项有正规 DOI、8 项专著用 ISBN / 图书馆索引号，另列 4 条书评 DOI 仅作线索）。这批文献的**全文尚未入库**，因此不参与上方 39 项来源 / 225 知识元 / 362 关系的统计，也不生成史实断言；拿到全文并核验后再按清单内的入库步骤并入主来源表，并同步更新报告与论文的数字。清单按「可操作性 + 对评分的提升」分四档排序：P0 为可立即获取的两项（仓库已有的李军毓论文解析 JSON、T'ai Smith 全文开放文章 `10.47761/494a02f6.0be1e3b1`）；P1 五项直指论文自陈的两处薄弱环节——性别盲区证据不足（Rössler & Blümm 量化论文 `10.5040/9781501344817.ch-001`）与国际传播证据密度低（Kentgens-Craig 美国接受史、Powers 英国线）；P2 / P3 为理论与拓展性补充。排序变化时 `W01—W13` 稳定编号不变。
+`docs/文献补缺清单.md` 与 `data/sources_wishlist.csv` 记录 13 项经核实的待获取文献（5 项有正规 DOI、8 项专著用 ISBN / 图书馆索引号，另列 4 条书评 DOI 仅作线索）。这批文献的**全文尚未入库**，因此不参与上方 39 项来源 / 225 知识元 / 362 关系的统计，也不生成史实断言；拿到全文并核验后再按清单内的入库步骤并入主来源表，并同步更新报告与论文的数字。清单按「可操作性 + 对评分的提升」分四档排序：P0 为可立即获取的两项（仓库已有的李军毓论文解析 JSON `Li_Junyu_Bauhaus_to_Black_Mountain_OCR.json`、T'ai Smith 全文开放文章 `10.47761/494a02f6.0be1e3b1`）；P1 五项直指论文自陈的两处薄弱环节——性别盲区证据不足（Rössler & Blümm 量化论文 `10.5040/9781501344817.ch-001`）与国际传播证据密度低（Kentgens-Craig 美国接受史、Powers 英国线）；P2 / P3 为理论与拓展性补充。排序变化时 `W01—W13` 稳定编号不变。
 
 ## 伦理与隐私
 

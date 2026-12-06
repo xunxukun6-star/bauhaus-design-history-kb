@@ -1,5 +1,5 @@
 ﻿id,priority,type,title,author,bibliography,doi,isbn,access,use,target_section,status
-W13,P0,二手-学位论文,从包豪斯到黑山：安妮·阿尔伯斯的纤维艺术研究,李军毓,"中国美术学院博士论文, 2022",,,知网按题名检索; 本仓库根目录已有其解析 JSON,已有解析文件，仅需核验后补著录，无需另找全文,论文 §4.3(4) 与 §5.4,to_acquire
+W13,P0,二手-学位论文,从包豪斯到黑山：安妮·阿尔伯斯的纤维艺术研究,李军毓,"中国美术学院博士论文, 2022",,,知网按题名检索; 本仓库根目录已有其解析 JSON: Li_Junyu_Bauhaus_to_Black_Mountain_OCR.json,已有解析文件，仅需核验后补著录，无需另找全文,论文 §4.3(4) 与 §5.4,to_acquire
 W03,P0,二手-开放期刊论文,Pictures Made of Wool: The Gender of Labor at the Bauhaus Weaving Workshop (1919-23),T'ai Smith,"InVisible Culture, Issue 4, 2002",10.47761/494a02f6.0be1e3b1,,https://www.rochester.edu/in_visible_culture/Issue4-IVC/IVS_iss4_Smith.pdf (全文开放),补编织作为媒介的理论转向；可立即获取全文,论文 §4.3 工作室体系,to_acquire
 W01,P1,二手-专题研究,"Bauhaus Bodies: Gender, Sexuality, and Body Culture in Modernism's Legendary Art School",Elizabeth Otto; Patrick Rössler (eds.),"Bloomsbury Academic, 2019; ISBN 9781501344770 (hardback)",10.5040/9781501344817,9781501344817,Bloomsbury Collections (机构权限),补女性/性别研究整体理论框架,论文 §4.3(4) 研究盲区,to_acquire
 W02,P1,二手-专题研究论文,Soft Skills and Hard Facts: A Systematic Assessment of the Inclusion of Women at the Bauhaus,Patrick Rössler; Anke Blümm,"in: Bauhaus Bodies, Bloomsbury, 2019, chapter 1",10.5040/9781501344817.ch-001,,Bloomsbury Collections (机构权限),唯一量化女性入学比例与工坊分布的论文，直接支撑性别盲区论断,论文 §4.3(4),to_acquire
