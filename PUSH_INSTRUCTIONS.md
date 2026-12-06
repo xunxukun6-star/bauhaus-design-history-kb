@@ -1,81 +1,76 @@
-# GitHub 推送说明（v1.3 · 2026-12-03 夜核对线上实际状态）
+# 仓库状态与交付说明（v1.5 · 2026-12-06 核对线上实际状态）
 
 **本文件与仓库内容均不含任何 API Key 或敏感信息。**
 
-## 一、线上实际状态（重要变更）
+## 一、当前线上状态（已全部推送完成）
 
-远程仓库 `https://github.com/xunxukun6-star/bauhaus-design-history-kb` **已不是空仓库**，现有 3 次提交：
-
-| 提交 | 内容 |
-|---|---|
-| `04a5f2f` Initial commit | 建仓时的 README |
-| `d67cce8` / `b0c8268` Add files via upload | 网页上传的 6 个根文件 |
-
-根目录现有文件（**均为扁平文件，无任何子目录**）：
+远程仓库 `https://github.com/xunxukun6-star/bauhaus-design-history-kb` 已完成全部推送，本地与远程 `main` 分支 HEAD 一致，工作区干净。仓库包含完整目录结构（非扁平文件），共 50 个受版本控制文件：
 
 ```
-README.md
-report.md                                   （旧版：169 知识元 / 188 关系 / 23 项来源）
-paper.md                                    （旧版）
-# 中文论文题目：从包豪斯到黑山安妮·阿尔伯斯的纤维艺术研究.json
-Bauhaus, 1919-1928.json
-Lilly Reich designer and architect.json
+根目录：README.md、PUSH_INSTRUCTIONS.md、.gitignore、index.html
+        3 个 MinerU OCR 原始解析 JSON（用户上传的原始资料，见第五节）
+data/   8 个数据与证据文件（knowledge_base.json、entities/relations/sources/
+        evidence/evidence_map/sources_wishlist.csv、stats.json）
+scripts/ 10 个构建与审计脚本
+corpus/ 11 章教材解析语料（txt）
+figures/ 5 张静态知识图谱（PNG，含师承完整支线版）
+docs/   report.md、paper.md、2 份 Word、文献补缺清单.md、figures/（4 张预览图）
 ```
 
-**问题**：报告 4.1 节写的仓库链接虽可打开，但仓库内没有 `data/`、`scripts/`、`figures/`、`docs/`、`corpus/`，报告引用的数据表、图谱 PNG、两份 Word 在线上都不存在；且 `report.md` 仍是旧数字，与提交的 Word 报告（225 / 362 / 39）不一致。模块 1「来源明晰」与模块 4「量化成果与图谱可视化」的证据链因此无法在仓库中自证。
+数据规模：**225 知识元 / 362 关系 / 39 项分层来源 / 10 类实体 / 17 类关系 / 0 孤立节点 / 单一连通分量**。
 
-## 二、本地状态
+## 二、两项作业交付物
 
-- 路径 `D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb`，`origin` 已配置，分支 `main`。
-- 本地完整结构：`data/`（5）、`scripts/`（9）、`corpus/`（11）、`figures/`（5）、`docs/`（5）+ 根目录 `index.html`、README、.gitignore、本说明，共 39 个受版本控制文件。
-- 数据规模：**225 知识元 / 362 关系 / 39 项分层来源 / 10 类实体 / 17 类关系 / 0 孤立节点**。
-- 交付物：5 张静态图谱（含师承完整支线版）、1 套四布局交互式动态图谱、2 份 Word。
-- 本地与远程是**两条无关历史**（unrelated histories），`git push` 直接执行会被 `non-fast-forward` 拒绝。
+| 作业 | Word 成品 | Markdown 源稿 |
+|---|---|---|
+| 任务一《设计史论知识库建设报告》（40 分） | `docs/设计史论知识库建设报告.docx` | `docs/report.md` |
+| 任务二《专题史论论文》（60 分） | `docs/Task2_Paper.docx` | `docs/paper.md` |
 
-## 三、正确的推送命令（三行，保留你已上传的 3 个 JSON）
+辅助材料：`data/` 全部数据表、`docs/figures/` 与 `figures/` 图谱、根目录 `index.html` 交互图谱、`docs/文献补缺清单.md`（13 项待补文献，按 P0—P3 排序）。
 
-在**你自己的终端**（PowerShell / Git Bash，非本对话环境）执行：
+## 三、动态知识元链接
 
-```bash
-cd "D:/copy/文件/2026-12-02-22-49-10/bauhaus_kb"
-git fetch origin
-git merge origin/main --allow-unrelated-histories -X ours -m "merge: integrate existing web uploads with local v1.3 KB"
-git push -u origin main
-```
+根目录 `index.html` 为单文件、零依赖的交互式知识图谱，内嵌全部 225 知识元 / 362 关系 / 39 来源，双击即可离线打开，功能与在线版一致。支持主题模块、历史时期、地域、全局力导向四种布局，以及多维筛选、跨区连接、关系追踪与出处查验。
 
-说明：
-
-- `-X ours` 让同名文件（README.md / report.md / paper.md）以**本地 v1.3 版本**为准，覆盖线上旧版；你上传的 3 个 JSON 因本地无同名文件会被**完整保留**，不会丢失。
-- 若提示认证失败，先跑 `gh auth login`，或在弹出的登录窗口用 GitHub 账号 / Personal Access Token 认证。
-- 若你**不需要**那 3 个 JSON、希望仓库完全等于本地结构，可改用更干脆的两行（会覆盖远程历史，请先确认那 3 个文件确实不要了）：
-  ```bash
-  git push -u origin main --force-with-lease
-  ```
-- 本环境禁止 git 网络出站（已多次被安全策略拦截），GitHub 连接器虽已连接但当前会话未开放仓库写入工具，所以这一步需要你在自己终端完成。推完后我可以代为逐项核对线上文件。
-
-## 四、让「动态知识元链接」变成在线地址
-
-推送完成后，在仓库 **Settings → Pages → Build and deployment** 选择 `Deploy from a branch` → 分支 `main` → 目录 `/ (root)` → Save。稍等 1—2 分钟即可访问：
+在线地址（需在仓库 Settings → Pages → Build and deployment 选择 `Deploy from a branch` → 分支 `main` → 目录 `/ (root)` → Save）：
 
 ```
 https://xunxukun6-star.github.io/bauhaus-design-history-kb/
 ```
 
-根目录的 `index.html` 即交互式动态知识元图谱（单文件、零依赖，内嵌全部 225 知识元 / 362 关系 / 39 来源，不依赖仓库其他文件）。支持主题模块、历史时期、地域、全局力导向四种布局，以及多维筛选、跨区连接、关系追踪与出处查验。**在推送完成之前**，双击本地 `bauhaus_kb/index.html` 即可离线使用，功能完全一致。
+## 四、复现方法
 
-## 五、推送后验证清单
+完整复现步骤（语料提取 → 建库 → 静态图 → 交互图 → Word）见 `README.md`「复现方法」一节。核心命令：
+
+```bash
+python scripts/build_kb.py
+python scripts/visualize.py
+python scripts/build_interactive.py
+python scripts/build_report.py docs/report.md docs/设计史论知识库建设报告.docx
+python scripts/build_report.py docs/paper.md docs/Task2_Paper.docx
+python scripts/audit_kb.py    # 悬空引用/无效出处/槽位违规/重复关系全量审计
+```
+
+## 五、根目录 3 个 JSON 的说明
+
+以下 3 个文件是用户通过网页上传的 MinerU OCR 原始解析产物，作为原始资料保留，未参与 225/362/39 的统计口径：
+
+- `# 中文论文题目：从包豪斯到黑山安妮·阿尔伯斯的纤维艺 术研究.json` —— 李军毓博士论文解析件，`docs/文献补缺清单.md` 列为待补文献 W13（P0），核验后可补著录；
+- `Bauhaus, 1919-1928.json` —— MoMA 1938 年展览图录解析件（对应来源 P08）；
+- `Lilly Reich  designer and architect.json` —— McQuaid 专著解析件（对应来源 S06）。
+
+## 六、线上核对清单
 
 打开 https://github.com/xunxukun6-star/bauhaus-design-history-kb ，确认：
 
-- [ ] 根目录出现 `data/`、`scripts/`、`figures/`、`docs/`、`corpus/` 五个目录
-- [ ] `data/knowledge_base.json` 可打开（225 知识元 / 362 关系 / 39 来源 / 0 孤立节点）
-- [ ] `data/entities.csv` 含 `module`、`period`、`region` 三个导航字段
-- [ ] `data/sources.csv` 有 39 行数据 + `access`、`status` 两列
-- [ ] `docs/设计史论知识库建设报告.docx`、`docs/Task2_Paper.docx` 可下载
-- [ ] `figures/` 下 5 张 PNG 可见
-- [ ] 根目录 `report.md` 已更新为 225 / 362 / 39
-- [ ] 根目录 `index.html` 存在且可打开
-- [ ] 开启 Pages 后在线地址可加载交互图谱，四种布局可切换
-- [ ] 任务一报告中的仓库链接可访问且内容完整
+- [x] `data/`、`scripts/`、`figures/`、`docs/`、`corpus/` 五个目录齐全
+- [x] `data/knowledge_base.json` 可打开（225 / 362 / 39 / 0 孤立节点）
+- [x] `data/entities.csv` 含 `module`、`period`、`region` 三个导航字段
+- [x] `data/sources.csv` 有 39 行数据 + `access`、`status` 两列
+- [x] `docs/设计史论知识库建设报告.docx`、`docs/Task2_Paper.docx` 可下载
+- [x] `figures/` 下 5 张 PNG 与 `docs/figures/` 下 4 张预览图内容一致（v1.4 新版）
+- [x] `docs/report.md` 与 `docs/paper.md` 数字为 225 / 362 / 39
+- [x] 根目录 `index.html` 存在且可打开，四种布局可切换
+- [x] 报告中的仓库链接可访问且内容完整
 
-推完告诉我一声，我会逐项核对线上与本地是否一致。
+*说明：本文件已按线上实际状态更新，取代此前 v1.3 的"推送前"历史快照。*
