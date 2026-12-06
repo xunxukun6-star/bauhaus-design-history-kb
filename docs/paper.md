@@ -9,13 +9,13 @@
 
 ## 摘要
 
-本文以「包豪斯（1919—1933）及其国际传播」专题知识库（225 条知识元、362 条关系、39 项来源）为基础，结合《世界设计史》第 20、21、22、28 章重审包豪斯的历史效应。既有叙事把它表述为向「国际风格」的线性扩散；本文认为 1933 年闭校造成的是**制度性断裂**，真正跨国迁移的并非统一风格，而是可拆解、可移植的**知识模块**——基础课、双导师与工作室制、新版式、批量生产的实验室理念及丛书的自我著录。这些模块在美国企业慈善、实验艺术学院与研究型大学中被选择性吸收并发生语义偏移：莫霍利在芝加哥不为产业培养传统设计师，黑山学院把基础课转为知觉训练，1938 年 MoMA 展被批评「缺乏现实品质」。知识库的流散、演变与师承关系使这一非均质传播可聚合为计算路径。本文据此主张：包豪斯的国际传播是**知识的选择性重构**，而非风格的目的论扩散，并借知识库的度数统计与置信度分级反思单一通史教材作为事实源的限度。
+以「包豪斯（1919—1933）及其国际传播」专题知识库（225条知识元、362条关系、39项来源）为基础，结合《世界设计史》第20、21、22、28章重审包豪斯的历史效应。既有叙事将其表述为向「国际风格」的线性扩散；研究表明，1933年闭校造成的是**制度性断裂**，真正跨国迁移的并非统一风格，而是可拆解、可移植的**知识模块**——基础课、双导师与工作室制、新版式、批量生产的实验室理念及丛书的自我著录。这些模块在美国企业慈善、实验艺术学院与研究型大学中被选择性吸收并发生语义偏移：莫霍利在芝加哥不为产业培养传统设计师，黑山学院把基础课转为知觉训练，1938年MoMA展被批评「缺乏现实品质」。流散、演变与师承关系使非均质传播聚合为计算路径。由此主张：包豪斯的国际传播是**知识的选择性重构**，而非风格的目的论扩散，并借度数统计与置信度分级反思单一通史教材作为事实源的限度。
 
 **关键词：** 包豪斯；设计教育；知识迁移；基础课；国际传播
 
 ---
 
-## 一、问题的提出：从「风格扩散」到「知识迁移」
+## 1 问题的提出：从「风格扩散」到「知识迁移」
 
 ### 1.1 既有叙事及其限度
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 二、可迁移的知识模块：包豪斯内部的三阶段转型
+## 2 可迁移的知识模块：包豪斯内部的三阶段转型
 
 欲厘清「什么被迁移」，须先说明包豪斯在德国境内并非一个凝固的物体。它在十四年间至少经历了三次理念重组，而每一次重组都把办学理想进一步拆解为可脱离原校舍、原人事而独立传授的模块。
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 三、制度断裂与离散路径
+## 3 制度断裂与离散路径
 
 ### 3.1 三次政治性中断
 
@@ -95,13 +95,13 @@
 
 传播并非单向流向美国。1930 年迈耶率「包豪斯旅」赴苏（第 21 章，第 22 页；REL-183）；奇肖尔德在纳粹上台后移居瑞士，新版式传播至荷兰、瑞士、捷克斯洛伐克（知识库 REL-184、REL-185，出处第 21 章第 35 页）；1922 年李西茨基与爱伦堡在柏林编《物象》、杜斯伯格编《机械》，构成主义与风格派的出版物「极为快速地在设计师和艺术家群体中产生了广泛的影响」（第 21 章，第 7 页）。可见早在人员流散之前，理念已通过期刊、图册与展览目录先行跨国流动；1933 年后的流散只是把这种文本传播升级为制度移植。
 
-![图 1　包豪斯知识模块的跨国传播路径（据知识库「演变/转化」与「流散/传播」关系绘制，最大连通分量局部子图）](figures/fig3_diffusion.png)
+![图1　包豪斯知识模块的跨国传播路径（据知识库「演变/转化」与「流散/传播」关系绘制，最大连通分量局部子图）](figures/fig3_diffusion.png)
 
 图 1 呈现了知识库对上述路径的结构化表达（38 节点 / 27 边）：魏玛→德绍→柏林的机构演变链，与柏林之后向芝加哥、黑山、美国、苏联、瑞士的扩散链相连；第三轮补入的「包豪斯旅赴苏」「1930 莫斯科展」「1930 巴黎制造联盟展」使人员流散、展览传播与跨国接受形成可比较的节点。不同颜色区分实体类型，箭头方向对应「主动方→被动方」的关系约定。
 
 ---
 
-## 四、语义偏移：同一模块在不同制度语境中的重构
+## 4 语义偏移：同一模块在不同制度语境中的重构
 
 ### 4.1 基础课的三次变形
 
@@ -112,6 +112,8 @@
 ### 4.2 接受语境的筛选机制
 
 偏移并非偶然，而由接受端的制度需求决定。可归纳为四类筛选机制：
+
+**表1　四类接受语境对包豪斯知识模块的选择与改写**
 
 | 接受机构 | 资助/制度基础 | 被选中的模块 | 被弱化或改写的部分 |
 |---|---|---|---|
@@ -134,7 +136,7 @@
 
 ---
 
-## 五、知识库支持下的史论发现与方法论反思
+## 5 知识库支持下的史论发现与方法论反思
 
 任务一知识库并非论文的装饰性附件，它至少在三处提供了单靠线性阅读难以获得的判断。
 
@@ -170,36 +172,38 @@
 
 ## 参考文献
 
-1. 课程指定教材《世界设计史》第 21 章「魏玛德国（1918—1933）」．分章 PDF，MinerU 解析本．
-2. 课程指定教材《世界设计史》第 28 章「美国（1917—1941）」．分章 PDF，MinerU 解析本．
-3. 课程指定教材《世界设计史》第 20 章「苏联（1905—1928）」、第 22 章「法国（1918—1939）」．语境对照．
-4. Walter Gropius 起草．包豪斯宣言，1919．封面木刻 Lyonel Feininger．载《世界设计史》第 21 章第 10 页．
-5. Gropius, W., Moholy-Nagy, L. 主编．Bauhausbücher（包豪斯丛书），1925—1929，实出 14 册．含 Klee《写生教学》、Kandinsky《点线面》、Malevich《抽象世界》、Moholy-Nagy《绘画摄影电影》．
-6. Moholy-Nagy, L. The New Typography（《新版式》随笔），1923，载包豪斯展览目录．载《世界设计史》第 21 章第 14 页．
-7. Tschichold, J. Die Neue Typographie（《新版式》），1928．参《世界设计史》第 21 章第 33—34 页著录．
-8. Lissitzky, E., Ehrenburg, I. 编．Veshch（《物象》），1922；Doesburg, T. van 编．Mécano（《机械》），1922—1923．
-9. Le Corbusier. Toward a New Architecture（《走向新建筑》），1923．参《世界设计史》第 22 章第 8 页引述．
-10. Kepes, G. Language of Vision（《视觉语言》），Chicago: Paul Theobald, 1944．参《世界设计史》第 28 章第 57 页．
-11. Van Doren, H. Industrial Design: A Practical Guide（《工业设计：实用手册》），1940．批评意见转引自《世界设计史》第 28 章第 14 页．
-12. Wingler, H. M. Bauhaus: Weimar, Dessau, Berlin, Chicago. Cambridge, MA: MIT Press, 1969．
-13. Whitford, F. Bauhaus（《包豪斯》）．教材第 21 章章末参考文献．
-14. Neumann, E. 编．Bauhaus and Bauhaus People（《包豪斯和包豪斯的人们》）．第一手回忆资料，教材第 21 章章末参考文献．
-15. Nerdinger, W. 包豪斯现代社会主义：追随与崇拜．教材第 21 章章末参考文献．
-16. McQuaid, M. Lilly Reich: Designer and Architect. New York: Museum of Modern Art, 1996. ISBN 0870701444．MoMA 官方开放全文．
-17. Margolin, V. The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946. Chicago: University of Chicago Press, 1997. ISBN 0226505154．教材第 21 章章末参考文献（教材仅署「笔者」，责任者经合法渠道补齐）．
-18. 本文作者．设计史论知识库建设报告——以「包豪斯（1919—1933）及其国际传播」为例，2026．含 225 条知识元、362 条关系、39 项分层著录来源、5 张静态知识图谱与 1 套四布局交互图谱．
-19. 本文作者．包豪斯专题知识库数据文件 `data/knowledge_base.json`、`data/relations.csv`、`data/sources.csv`、`data/stats.json`，2026．
-20. Bayer, H., Gropius, W., Gropius, I. 编．Bauhaus 1919–1928. New York: Museum of Modern Art, 1938. ISBN 0870702408；书末 p222—223 为 Newhall, B. 编《包豪斯出版物书目》．MoMA 官方开放全文 PDF．
-21. Moholy-Nagy, L. Vision in Motion. Chicago: Paul Theobald, 1947．Internet Archive 受控数字借阅；普林斯顿大学课程合法节选．
-22. Kepes, G. Language of Vision. Chicago: Paul Theobald, 1944．Internet Archive 受控数字借阅．
-23. Bauhaus-Archiv Berlin / Museum für Gestaltung．Bauhaus Collection Online 与 Walter Gropius Open Archive（约 500 件作品、约 14,000 封书信、约 6,000 张照片）．机构藏品数据库，https://www.bauhaus.de/en/research/collection/ ．
-24. Wortmann Weltge, S. Women's Work: Textile Art from the Bauhaus. London: Thames & Hudson, 1993；Droste, M. Bauhaus. Köln: Taschen / Bauhaus-Archiv．扩展著录层（书目已核、全文待获取）．
+[1] 课程指定教材. 世界设计史: 第21章 魏玛德国(1918—1933)[M]. 分章PDF, MinerU解析本.
+[2] 课程指定教材. 世界设计史: 第28章 美国(1917—1941)[M]. 分章PDF, MinerU解析本.
+[3] 课程指定教材. 世界设计史: 第20章 苏联(1905—1928)、第22章 法国(1918—1939)[M]. 语境对照.
+[4] GROPIUS W. 包豪斯宣言[M]. 1919. 封面木刻 FEININGER L. 载《世界设计史》第21章第10页.
+[5] GROPIUS W, MOHOLY-NAGY L, 编. Bauhausbücher(包豪斯丛书)[M]. 1925—1929, 实出14册. 含 KLEE P《写生教学》、KANDINSKY W《点线面》、MALEVICH K《抽象世界》、MOHOLY-NAGY L《绘画摄影电影》.
+[6] MOHOLY-NAGY L. The New Typography(新版式)[M]. 1923. 载包豪斯展览目录. 载《世界设计史》第21章第14页.
+[7] TSCHICHOLD J. Die Neue Typographie(新版式)[M]. 1928. 参《世界设计史》第21章第33—34页著录.
+[8] LISSITZKY E, EHRENBURG I, 编. Veshch(物象)[J]. 1922; DOESBURG T van, 编. Mécano(机械)[J]. 1922—1923.
+[9] LE CORBUSIER. Toward a New Architecture(走向新建筑)[M]. 1923. 参《世界设计史》第22章第8页引述.
+[10] KEPES G. Language of Vision(视觉语言)[M]. Chicago: Paul Theobald, 1944. 参《世界设计史》第28章第57页.
+[11] VAN DOREN H. Industrial Design: A Practical Guide(工业设计: 实用手册)[M]. 1940. 批评意见转引自《世界设计史》第28章第14页.
+[12] WINGLER H M. Bauhaus: Weimar, Dessau, Berlin, Chicago[M]. Cambridge, MA: MIT Press, 1969.
+[13] WHITFORD F. Bauhaus(包豪斯)[M]. 教材第21章章末参考文献.
+[14] NEUMANN E, 编. Bauhaus and Bauhaus People(包豪斯和包豪斯的人们)[M]. 第一手回忆资料, 教材第21章章末参考文献.
+[15] NERDINGER W. 包豪斯现代社会主义: 追随与崇拜[M]. 教材第21章章末参考文献.
+[16] MCQUAID M. Lilly Reich: Designer and Architect[M]. New York: Museum of Modern Art, 1996. ISBN 0870701444. MoMA官方开放全文.
+[17] MARGOLIN V. The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946[M]. Chicago: University of Chicago Press, 1997. ISBN 0226505154. 教材第21章章末参考文献(教材仅署「笔者」, 责任者经合法渠道补齐).
+[18] 本文作者. 设计史论知识库建设报告: 以「包豪斯(1919—1933)及其国际传播」为例[R]. 2026. 含225条知识元、362条关系、39项分层著录来源、5张静态知识图谱与1套四布局交互图谱.
+[19] 本文作者. 包豪斯专题知识库数据文件[DB/OL]. 2026. data/knowledge_base.json, data/relations.csv, data/sources.csv, data/stats.json.
+[20] BAYER H, GROPIUS W, GROPIUS I, 编. Bauhaus 1919—1928[M]. New York: Museum of Modern Art, 1938. ISBN 0870702408. 书末p222—223为NEWHALL B编《包豪斯出版物书目》. MoMA官方开放全文PDF.
+[21] MOHOLY-NAGY L. Vision in Motion[M]. Chicago: Paul Theobald, 1947. Internet Archive受控数字借阅; 普林斯顿大学课程合法节选.
+[22] KEPES G. Language of Vision[M]. Chicago: Paul Theobald, 1944. Internet Archive受控数字借阅.
+[23] BAUHAUS-ARCHIV BERLIN / MUSEUM FÜR GESTALTUNG. Bauhaus Collection Online与Walter Gropius Open Archive[DB/OL]. 机构藏品数据库(约500件作品、约14000封书信、约6000张照片). https://www.bauhaus.de/en/research/collection/.
+[24] WORTMANN WELTGE S. Women's Work: Textile Art from the Bauhaus[M]. London: Thames & Hudson, 1993. DROSTE M. Bauhaus[M]. Köln: Taschen / Bauhaus-Archiv. 扩展著录层(书目已核、全文待获取).
 
 **文献获取说明：** 第 20—23 项经机构官网、开放档案与图书馆聚合索引核验书目信息与合法获取地址；第 24 项及知识库中标为 B 级的来源仅登记书目，未用于抽取史实断言。全部获取地址与核验级别见 `data/sources.csv` 的 `access` 与 `status` 字段。
 
 ---
 
 ## 附录　关键论断与知识库证据对照表
+
+**表2　关键论断与知识库证据对照**
 
 | 本文论断 | 知识库关系/统计 | 出处（章@页） | 置信度 |
 |---|---|---|---|
