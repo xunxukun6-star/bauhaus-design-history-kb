@@ -17,6 +17,8 @@
 │   ├── relations.csv         # 知识关系表（362 条，17 类）
 │   ├── sources.csv           # 分层来源表（39 项，含 access 获取地址与 status 核验级别）
 │   ├── stats.json            # 统计指标（出处、模块、时期、地域、连通性分列）
+│   ├── evidence.csv          # 精简证据表（69 条核心关系，9 列逐字引文/claim_scope/独立性分组）
+│   ├── evidence_map.csv      # 关系↔证据映射（由 REL 编号回溯原文）
 │   └── sources_wishlist.csv  # 待补文献清单（13 项，含 DOI/ISBN，不计入当前统计）
 ├── scripts/
 │   ├── extract_corpus.py     # 从 MinerU 解析结果提取语料
@@ -90,6 +92,12 @@ python scripts/build_report.py docs/paper.md docs/专题史论论文.docx
 4. **研究盲区**：75 位人物中女性 12 位（16.0%），且多为学生、助手或协作者，印证性别视角下的叙事边缘化。
 5. **来源偏倚可定位**：WD21 占 278/362 条关系出处（76.8%）；Bauhaus-Archiv 数据库与 MoMA 1938 图录对应证据较薄弱的「国际传播」环节。
 6. **工作室体系与空间导航**：8 个工作室把人物、课程、作品与产业公司连接成教学—实践网络；魏玛—德绍—柏林—芝加哥—黑山通过「所在地」「发生于」「流散/传播」成为可筛选路径。
+
+## 证据层与方法论
+
+`data/evidence.csv` 是参照知识蒸馏系统「有值必有证据」原则建立的精简证据层：为 69 条核心关系逐条登记 9 列（evidence_id / ku_id / field / source_id / source_span / original_quote / claim_scope / independence_group / accessed_date），其中 `original_quote` 为**逐字引文**，已由脚本回查对应语料页校验（校验失败 0 条）。`claim_scope` 分 `basic_fact` / `bibliographic_fact` / `source_claim` 三级，`independence_group` 按来源分组（同书不同章不算独立第二来源）。`data/evidence_map.csv` 记录 `relation_id ↔ evidence_id` 映射。这是覆盖核心关系的精简实现，其余关系仍以关系表 `src` 字段标注出处。
+
+方法论上遵循两条契约：① **Agent 做语义，脚本做机械**——类型判定、关系方向、证据是否支持陈述、置信度高低由 Agent／人判断，悬空引用、出处合法性、槽位域值、统计口径、图谱渲染由脚本校验，机器通过不等于语义正确；② **置信度派生而非填报**——按证据可回访性与独立性从陈述→字段→知识元逐级推导，取最低值，不以来源数量机械换算。报告 §2.2、§3.1、§4.3 分别对上述契约、证据层与五层知识发现（KU→Topic→Theme→Dimension→Domain）作了说明。
 
 ## 待补文献（不计入当前统计）
 

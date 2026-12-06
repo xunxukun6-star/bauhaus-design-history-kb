@@ -1,0 +1,70 @@
+﻿evidence_id,ku_id,field,source_id,source_span,original_quote,claim_scope,independence_group,accessed_date
+evd-taut-001,taut,师承/影响→scheerbart,WD21,p4,陶特为这个社会构想了一座以保罗·史克尔巴特（Paul Scheerbart）诗歌小说为原型的神秘主义玻璃圣殿。,source_claim,book_WD21,—
+evd-breuer-001,breuer,师承/影响→rietveld,WD21,p12,布劳耶当时还是家具工作室中的一位匈牙利籍学生，在他早期的家具作品中呈现出十分明显的非洲风格和匈牙利民间艺术传统，不过，他的兴趣点很快就转移到了荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）所倡导的简约型风格上，这一点很明显地表现在了他1922年设计的一把樱桃木座椅上，,source_claim,book_WD21,—
+evd-moholy-001,moholy,师承/影响→doesburg,WD21,p14,莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式，他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔，文中写到“一切版式都应无碍于交流”，在讲到“讲述文明的新故事”时，他还宣称“摄影是新海报艺术的核心”，这是对德国商业艺术行业的直接挑战，在这之前，,source_claim,book_WD21,—
+evd-moholy-002,moholy,师承/影响→lissitzky,WD21,p14,莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式，他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔，文中写到“一切版式都应无碍于交流”，在讲到“讲述文明的新故事”时，他还宣称“摄影是新海报艺术的核心”，这是对德国商业艺术行业的直接挑战，在这之前，,source_claim,book_WD21,—
+evd-tschichold-001,tschichold,师承/影响→moholy,WD21,p33,1923年，奇肖尔德在魏玛参观了正在进行中的包豪斯展，并受现代设计影响转变自己的设计风格，其中最强烈的影响当来自莫霍利·纳吉在新版式上所做的尝试，莫霍利在这里清楚地说明了版式设计的主要目的，指定摄影是插图最为精确的表现手段，并且放宽了版式排线的限定。,source_claim,book_WD21,—
+evd-tschichold-002,tschichold,师承/影响→lissitzky,WD21,p33,俄罗斯艺术家艾尔·李西茨基出版于柏林的革新性专著《关于两个正方形》（About Two Squares）和《为了声音》（For the Voice）也对奇肖尔德产生了影响。,source_claim,book_WD21,—
+evd-bayer-001,bayer,师承/影响→moholy,WD21,p20,拜耳设计的页面形式简洁，他在空白处使用的无衬线字体源自莫霍利·纳吉在1923年的包豪斯目录中做过阐述的新版式的原则，以及由扬·奇肖尔德在德国专业杂志《印刷信息》（Typographische Mitteilungen）1925年10月特刊上调整过的“新版式”，拜耳还采纳了工程师沃图21.19：,source_claim,book_WD21,—
+evd-brandt-001,brandt,师承/影响→moholy,WD21,p12,"很快，工作室内唯一的女性，玛瑞安·布兰德（Marianne Brandt, 1893—1983）与其他学生一起，运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体来设计茶壶、水罐和果盘。",source_claim,book_WD21,—
+evd-schwitters-001,schwitters,师承/影响→doesburg,WD21,p8,"库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家，他最为人所知的也许就是那些用废纸制成的结构细密的拼贴画、包裹标签、街头汽车票，以及其他的短时性设计。",source_claim,book_WD21,—
+evd-lihotzky-001,lihotzky,师承/影响→frederick,WD21,p25,许特·利霍茨基的设计以为住户提供有效率的生活方式为基础，这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发，她的著作《新家政：,source_claim,book_WD21,—
+evd-kepes-001,kepes,师承/影响→moholy,WD28,p57,玛丽·埃尔曼和黑·布雷登迪克（Hin Bredendieck）是前包豪斯学生，杰奥杰·凯普斯（Gyorgy Kepes）曾和莫霍利一起在柏林和伦敦工作过。,source_claim,book_WD28,—
+evd-black_mountain-001,black_mountain,师承/影响→bauhaus,WD28,p57,"另一位前包豪斯的教师约瑟夫·亚伯斯(Josef Albers, 1888—1976)也在黑山学院保留了包豪斯精神，这是一所实验性的学校，包含视觉、文化、戏剧和音乐艺术等专业。",source_claim,book_WD28,—
+evd-gropius-001,gropius,提出/阐释→gesamtkunstwerk,WD21,p10,在格罗皮乌斯看来，这座遵循着共同目的而建的大教堂，是由不同的手工业门类汇聚到一起后所呈现出来的伟大建筑奇迹。,source_claim,book_WD21,—
+evd-gropius-002,gropius,提出/阐释→art_tech_unity,WD21,p13,在展览中，格罗皮乌斯发表了一场演讲以阐述他在结合艺术与技术时所追求的新理念，这一观点事实上更为突出地表现在了廉价型大批量产品设计范本“霍恩街住宅”中。,source_claim,book_WD21,—
+evd-itten-001,itten,提出/阐释→contrast_theory,WD21,p10,贯穿有无数练习的基础课程是伊顿对比理论的中心，学生们根据不同的纹理雕刻木板，探讨,source_claim,book_WD21,—
+evd-moholy-003,moholy,提出/阐释→neue_typographie,WD21,p14,莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式，他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔，文中写到“一切版式都应无碍于交流”，在讲到“讲述文明的新故事”时，他还宣称“摄影是新海报艺术的核心”，这是对德国商业艺术行业的直接挑战，在这之前，,source_claim,book_WD21,—
+evd-moholy-004,moholy,提出/阐释→vorkurs,WD21,p12,莫霍利·纳吉接管了伊顿的基础课程，并成为金属工作室的形式导师，他是第一位对工业设计产生浓厚兴趣的教员，在他的努力下，包豪斯开始成为工业产品蓝本设计的引领者。,source_claim,book_WD21,—
+evd-kandinsky-001,kandinsky,提出/阐释→point_line_plane,WD21,p21,第一套丛书完成于1925年至1929年间，在最初的计划中，本丛书共有50本，不过最后只有14本得以出版，其中包括保罗·克利的《写生教学》（Pedagogical Sketchbook）、瓦西里·康定斯基的《点线面》（Point and Line to Plane）、卡西米尔·马列维奇（Kazimir,source_claim,book_WD21,—
+evd-klee-001,klee,提出/阐释→pedagogical_sketchbook,WD21,p21,第一套丛书完成于1925年至1929年间，在最初的计划中，本丛书共有50本，不过最后只有14本得以出版，其中包括保罗·克利的《写生教学》（Pedagogical Sketchbook）、瓦西里·康定斯基的《点线面》（Point and Line to Plane）、卡西米尔·马列维奇（Kazimir,source_claim,book_WD21,—
+evd-malevich-001,malevich,提出/阐释→non_objective_world,WD21,p21,第一套丛书完成于1925年至1929年间，在最初的计划中，本丛书共有50本，不过最后只有14本得以出版，其中包括保罗·克利的《写生教学》（Pedagogical Sketchbook）、瓦西里·康定斯基的《点线面》（Point and Line to Plane）、卡西米尔·马列维奇（Kazimir,source_claim,book_WD21,—
+evd-renner-001,renner,提出/阐释→futura,WD21,p32,在伦纳的设计中，费迪南的无衬线字体被当作引导标识，在他的无衬线“未来体”（Futura）旁构成了有趣的平行线（图21.24）。,source_claim,book_WD21,—
+evd-lihotzky-002,lihotzky,提出/阐释→frankfurt_kitchen,WD21,p25,"法兰克福厨房是这些公寓中的代表，其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky, 1897—2000，译者注：大部分文献记载的法兰克福厨房设计师名字为 Margarete，此处可能为作者笔误，因此，译名仍然保持使用“玛格丽特”）来自波兰，在受到梅的社会愿景的启发后，",source_claim,book_WD21,—
+evd-gropius-003,gropius,任职/参与→weimar_bauhaus,WD21,p10,· 魏玛时期的包豪斯1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。,basic_fact,book_WD21,—
+evd-gropius-004,gropius,任职/参与→werkbund,WD21,p3,"沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟的成员，有关于他的设计思想研究是一项十分有趣的课题。",basic_fact,book_WD21,—
+evd-mies-001,mies,参与→weissenhof_1927,WD21,p26,在建筑师米斯·凡·德·罗的主持下，魏森霍夫国际建筑展成为建筑设计中最先进思想的展示平台。,basic_fact,book_WD21,—
+evd-lilly_reich-001,lilly_reich,任职/参与→dessau_bauhaus,WD21,p23,"米斯时代建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具、金属和壁画工作室被整合为独立的室内设计学院，自1932年起，",basic_fact,book_WD21,—
+evd-itten-002,itten,任职/参与→weimar_bauhaus,WD21,p10,"基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础，瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作，他对于孩子们如何表现艺术能力有着强烈的兴趣。",basic_fact,book_WD21,—
+evd-fritz_hesse-001,fritz_hesse,参与→dessau_move_1925,WD21,p14,仅仅一年之后，包豪斯在德绍复校，因为弗里茨·赫西（Fritz Hesse）市长清楚地意识到，包豪斯的出现能够为他实现创建现代化工业城市的梦想起到重要的辅助作用。,basic_fact,book_WD21,—
+evd-feininger-001,feininger,设计/创作→bauhaus_manifesto_cover,WD21,p10,"绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画（图21.07）。",basic_fact,book_WD21,—
+evd-schlemmer-001,schlemmer,设计/创作→bauhaus_emblem,WD21,p10,1922年，由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面头像成为包豪斯的校徽，并沿用至最终闭校（图21.08）。,basic_fact,book_WD21,—
+evd-muche-001,muche,设计/创作→haus_am_horn,WD21,p13,"在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨默菲尔德别墅相比，这里使用了更多来自工作室中的家具产品，",basic_fact,book_WD21,—
+evd-breuer-002,breuer,设计/创作→wassily_chair,WD21,p19,早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅，在他最初的设计中，这把椅子有着镀镍钢管制成的框架和织物质地的椅面与靠背，然而后来，这些织物被更换为皮革（图21.17）。,basic_fact,book_WD21,—
+evd-breuer-003,breuer,设计/创作→cesca_chair,WD21,p27,1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构，也就是“西斯卡椅”（the Cesca chair），它与斯坦或米斯的设计都不相同，仅在结构部分使用钢管制成，同时以黑色木材制成靠背及椅面，藤条则是紧绷于框架上的。,basic_fact,book_WD21,—
+evd-mies-002,mies,设计/创作→mr10,WD21,p27,斯坦的设计以带有弯头的煤气管构成，虽然这把仅以钢管制成的座椅具有优雅的潜力，但斯坦的初始迭代却是尴尬的，随后他对最后的设计模板进行了改良，不过这个模板却是米斯·凡·德·罗在魏森霍夫国际展的策划会议上由斯坦那里得到的灵感，他提出了悬臂的构想并生产出了极为精美的镀铬钢管椅版本，这就是线条简单，,basic_fact,book_WD21,—
+evd-jucker-001,jucker,设计/创作→jucker_lamp,WD21,p12,"卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）试图设计出一种可移动式的灯具，他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949，译者注：后文标记他的生卒年为1900—1990应为正确的，此处原文可能是作者的笔误）合作设计出的台灯，",basic_fact,book_WD21,—
+evd-itten-003,itten,成员/归属→bauhaus,WD21,p10,"基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础，瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作，他对于孩子们如何表现艺术能力有着强烈的兴趣。",basic_fact,book_WD21,—
+evd-moholy-005,moholy,成员/归属→bauhaus,WD21,p11,直到1923年拉兹洛·莫霍利·纳吉加入到教员团队之前，这些艺术家们几乎都是来自表现主义阵营的，因此，包豪斯的教学经验中并未受到如达达或结构主义之类其他先锋派艺术的过多影响。,basic_fact,book_WD21,—
+evd-doesburg-001,doesburg,成员/归属→constructivism_movement,WD21,p7,"构成主义先锋中并无德国人，例如，《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人，埃尔·李西茨基（El Lissitzky）是俄罗斯人，拉兹洛·莫霍利·纳吉（László Moholy-Nagy）则是匈牙利人，",basic_fact,book_WD21,—
+evd-lissitzky-001,lissitzky,成员/归属→constructivism_movement,WD21,p7,"构成主义先锋中并无德国人，例如，《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人，埃尔·李西茨基（El Lissitzky）是俄罗斯人，拉兹洛·莫霍利·纳吉（László Moholy-Nagy）则是匈牙利人，",basic_fact,book_WD21,—
+evd-gropius-005,gropius,成员/归属→werkbund,WD21,p3,"沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟的成员，有关于他的设计思想研究是一项十分有趣的课题。",basic_fact,book_WD21,—
+evd-moholy-006,moholy,批评/回应→itten,WD21,p11,莫霍利·纳吉取代了伊顿，后者并未在教学中展现出对格罗皮乌斯办学理念的支持，伊顿更倾向于培养纯正的艺术家而非从手工艺或应用艺术的角度去训练学生。,source_claim,book_WD21,—
+evd-nazi-001,nazi,批评/回应→neue_typographie,WD21,p35,当纳粹党人执掌政权以后，他们将新版式与广告设计视为左翼国际主义，奇肖尔德被打上了文化布尔什维克的烙印并不得不想方设法移居瑞士，在那里，他继续以自由职业设计师的身份教学和工作。,source_claim,book_WD21,—
+evd-wright-001,wright,批评/回应→bauhaus,WD28,p58,弗兰克·劳埃德·赖特反对包豪斯的教育方式，因为它并不源自美国，但是他并不反对沃尔特·格罗皮乌斯在魏玛包豪斯加入教学设计中的学徒制度，并且这种制度被埃罗·沙里宁带到了克兰布鲁克，赖特偶尔在克兰布鲁克学院讲学。,source_claim,book_WD28,—
+evd-merz_journal-001,merz_journal,著录/引证→lissitzky,WD21,p8,在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言，这篇文章针对俄罗斯人所争论的有关于印刷经济的表达和版式与内容表达之间的紧密联系这两个问题展开阐述。,bibliographic_fact,book_WD21,—
+evd-wingler-001,wingler,著录/引证→bauhaus,WD21,p40,"汉斯·温勒（Hans Wingler）所作《包豪斯：魏玛、德绍、柏林、芝加哥》（Bauhaus: Weimar, Dessau, Berlin, Chicago）中囊括了极为丰富的图像和档案资料，而弗兰克·怀特佛德(Frank Whitford)的《包豪斯》（Bauhaus）一书，",bibliographic_fact,book_WD21,—
+evd-whitford-001,whitford,著录/引证→bauhaus,WD21,p40,"汉斯·温勒（Hans Wingler）所作《包豪斯：魏玛、德绍、柏林、芝加哥》（Bauhaus: Weimar, Dessau, Berlin, Chicago）中囊括了极为丰富的图像和档案资料，而弗兰克·怀特佛德(Frank Whitford)的《包豪斯》（Bauhaus）一书，",bibliographic_fact,book_WD21,—
+evd-nerdinger-001,nerdinger,著录/引证→bauhaus,WD21,p40,此外还有温弗里德·奈丁格（Winfried Nerdinger）的《包豪斯现代社会主义：追随与崇拜》(Bauhaus-Moderne im Nationalsozialismus: Zwischen Anbiederung und Verfolgung)一书。,bibliographic_fact,book_WD21,—
+evd-struggle_utopia-001,struggle_utopia,著录/引证→constructivism,WD21,p41,"笔者在《乌托邦的奋斗：罗德琴科、李西茨基、莫霍利·纳吉，1917—1946》（The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946）中讨论了德国构成主义，",bibliographic_fact,book_WD21,—
+evd-neumann-001,neumann,著录/引证→bauhaus,WD21,p40,埃克哈德·纽曼（Eckhard Neumann）编辑的《包豪斯和包豪斯的人们》（Bauhaus and Bauhaus People）中使用了包豪斯的教授们及其他重要相关人员的第一手资料。,bibliographic_fact,book_WD21,—
+evd-mcquaid-001,mcquaid,著录/引证→lilly_reich,WD21,p40,玛蒂尔达·麦奎德（Matilda McQuaid）的展览目录《莉莉·赖希：设计师和建筑师》（Lilly Reich: Designer and Architect）令原本有限的有关于魏玛时期德国女性建筑师的文字史料变得丰富起来。,bibliographic_fact,book_WD21,—
+evd-simmons-001,simmons,著录/引证→heartfield,WD21,p41,有关于柏林达达和设计的研究成果可参见 Stephen Foster 和 Rudolf Kuenzli 等人合著的《达达余象：反抗的辩证法》（Dada Spectrum: The Dialectics of Revolt），以及 Sherwin Simmons 的优秀论文《广告掌控生命：,bibliographic_fact,book_WD21,—
+evd-albers-001,albers,流散/传播→black_mountain,WD28,p57,"另一位前包豪斯的教师约瑟夫·亚伯斯(Josef Albers, 1888—1976)也在黑山学院保留了包豪斯精神，这是一所实验性的学校，包含视觉、文化、戏剧和音乐艺术等专业。",source_claim,book_WD28,—
+evd-gropius-006,gropius,流散/传播→usa,WD28,p14,1919年到1928年担任包豪斯校长的沃尔特·格罗皮乌斯，1937年移民到美国担任了哈佛大学建筑系系主任后，现代艺术博物馆决定举办一次包豪斯展览。,source_claim,book_WD28,—
+evd-tschichold-003,tschichold,流散/传播→switzerland,WD21,p35,当纳粹党人执掌政权以后，他们将新版式与广告设计视为左翼国际主义，奇肖尔德被打上了文化布尔什维克的烙印并不得不想方设法移居瑞士，在那里，他继续以自由职业设计师的身份教学和工作。,source_claim,book_WD21,—
+evd-neue_typographie-001,neue_typographie,流散/传播→switzerland,WD21,p35,新版式传播到了其他的国家，特别是荷兰、瑞士和捷克斯洛伐克，整个20世纪30年代，它都在这些国家中得到了持续的发展。,source_claim,book_WD21,—
+evd-ehrmann-001,ehrmann,流散/传播→usa,WD28,p56,"“有机家居设计展”的纺织品竞赛一等奖的获奖者是玛丽·埃尔曼（Marli Ehrmann, 1904—1982），她曾在包豪斯学习纺织品设计，那时她在芝加哥设计学校负责纺织品设计专业。",source_claim,book_WD28,—
+evd-weimar_bauhaus-001,weimar_bauhaus,组成部分→furniture_workshop,WD21,p13,家具工作室拥有大量成功的设计作品，这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn）。,source_claim,book_WD21,—
+evd-rodchenko-001,rodchenko,成员/归属→constructivist_first_group,WD20,p10,"第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940），",basic_fact,book_WD20,—
+evd-varvara_stepanova-001,varvara_stepanova,成员/归属→constructivist_first_group,WD20,p10,"第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940），",basic_fact,book_WD20,—
+evd-inkhuk-001,inkhuk,组成部分→constructivist_first_group,WD20,p10,1921年3月，艺术文化学院内组建了构成主义第一小组。,source_claim,book_WD20,—
+evd-workers_club-001,workers_club,流散/传播→paris,WD20,p14,1925年巴黎艺术装饰和现代工业国际博览会上，从罗德琴科为苏联展馆设计的工人俱乐部模型（图20.09）中可以明显看出他在家具设计方面使用了类似的方法。,source_claim,book_WD20,—
+evd-christian_dell-001,christian_dell,流散/传播→frankfurt,WD21,p23,"在法兰克福，曾在包豪斯金属工作室担任技术教员的克里斯汀·戴尔（Christian Dell, 1893—1974）开展了一个类似项目。",source_claim,book_WD21,—
+evd-werkbund_debate_1914-001,werkbund_debate_1914,发生于→cologne,WD21,p3,在1914年的科隆博览会上，德意志制造联盟成员赫尔曼·穆特休斯（Herman Muthesius）与声称在工业生产中依然应当保持艺术个性的亨利·凡·德·威尔德（Henry Van de Velde）就标准化问题展开了一场激烈的争论。,basic_fact,book_WD21,—
+evd-werkbund-001,werkbund,参与→werkbund_debate_1914,WD21,p3,在1914年的科隆博览会上，德意志制造联盟成员赫尔曼·穆特休斯（Herman Muthesius）与声称在工业生产中依然应当保持艺术个性的亨利·凡·德·威尔德（Henry Van de Velde）就标准化问题展开了一场激烈的争论。,basic_fact,book_WD21,—
+evd-gropius-007,gropius,参与→bauhaus_founding_1919,WD21,p10,· 魏玛时期的包豪斯1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。,basic_fact,book_WD21,—
+evd-moholy-007,moholy,参与→bauhaus_books_pub,WD21,p21,在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现代艺术和建筑的主流风格做出总结。,basic_fact,book_WD21,—
+evd-werkbund-002,werkbund,参与→form_without_ornament_exhibition,WD21,p14,在这一年，德意志制造联盟组织了一场名为“无装饰的形式”（Form ohne Ornament）展，所有的展品无论是机器生产还是手工制作，都没有任何装饰、纵使并非所有的物品都由机械制造，但因在生产中强调简约的形式，故而，这次展览已经明确地显示出制造联盟正在逐渐摆脱战后的即时表现主义理想，,basic_fact,book_WD21,—
+evd-uam-001,uam,批评/回应→sad,WD22,p13,1929年当SAD展的评委拒绝举办一场大规模的现代家具展时，许多成员离开这个组织，组建了“现代艺术家联盟”（Union of Modern Artists）。,source_claim,book_WD22,—
+evd-le_corbusier-001,le_corbusier,批评/回应→sad,WD22,p8,艺术家-装饰家协会的许多成员所做的装饰艺术，在勒·柯布西耶看来，是“一种死去的精神的不可饶恕的见证者”。,source_claim,book_WD22,—
