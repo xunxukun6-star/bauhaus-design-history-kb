@@ -36,7 +36,7 @@
 │   ├── report.md             # 任务一《设计史论知识库建设报告》Markdown 源稿
 │   ├── 设计史论知识库建设报告.docx  # 任务一提交的 Word 报告
 │   ├── paper.md              # 任务二《专题史论论文》Markdown 源稿
-│   ├── 专题史论论文.docx     # 任务二提交的 Word 论文
+│   ├── Task2_Paper.docx       # 任务二提交的 Word 论文（专题史论论文）
 │   ├── 文献补缺清单.md       # 待补文献的 DOI / ISBN 核验清单（按优先级排序）
 │   └── （交互图谱见根目录 index.html）
 ├── index.html                # 动态图谱入口（GitHub Pages 根 URL 直接访问）
@@ -63,7 +63,7 @@ python scripts/build_interactive.py
 python scripts/build_report.py docs/report.md docs/设计史论知识库建设报告.docx
 
 # 6. 生成任务二 Word 论文
-python scripts/build_report.py docs/paper.md docs/专题史论论文.docx
+python scripts/build_report.py docs/paper.md docs/Task2_Paper.docx
 ```
 
 ## 动态知识元链接

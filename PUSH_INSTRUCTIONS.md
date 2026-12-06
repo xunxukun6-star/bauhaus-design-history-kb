@@ -71,7 +71,7 @@ https://xunxukun6-star.github.io/bauhaus-design-history-kb/
 - [ ] `data/knowledge_base.json` 可打开（225 知识元 / 362 关系 / 39 来源 / 0 孤立节点）
 - [ ] `data/entities.csv` 含 `module`、`period`、`region` 三个导航字段
 - [ ] `data/sources.csv` 有 39 行数据 + `access`、`status` 两列
-- [ ] `docs/设计史论知识库建设报告.docx`、`docs/专题史论论文.docx` 可下载
+- [ ] `docs/设计史论知识库建设报告.docx`、`docs/Task2_Paper.docx` 可下载
 - [ ] `figures/` 下 5 张 PNG 可见
 - [ ] 根目录 `report.md` 已更新为 225 / 362 / 39
 - [ ] 根目录 `index.html` 存在且可打开
