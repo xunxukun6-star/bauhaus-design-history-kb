@@ -283,3 +283,5 @@
 | `figures/` | 5 张知识图谱（含著录层局部子图） |
 | `docs/report.md` | 本报告 Markdown 源稿 |
 | `docs/paper.md` | 任务二《专题史论论文》Markdown 源稿 |
+
+**知识蒸馏系统仓库链接：** https://github.com/xunxukun6-star/knowledge-distillation-system
