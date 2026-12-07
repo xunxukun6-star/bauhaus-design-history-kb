@@ -30,17 +30,18 @@
 │   ├── kb_expansion.py       # 第三轮新增实体、关系与导航元数据
 │   ├── build_kb.py           # 主构建脚本（合并扩充数据并校验）
 │   ├── visualize.py          # 静态知识图谱生成（5 张 PNG）
+│   ├── build_stat_charts.py  # 统计图表生成（图4：实体/关系/置信度/来源分布）
 │   ├── build_interactive.py  # 四布局交互式动态知识元图谱生成（单文件 HTML）
 │   └── build_report.py       # Markdown→Word 转换（支持传入输入/输出路径）
 ├── corpus/                   # 11 章解析语料（txt）
-├── figures/                  # 5 张静态知识图谱（PNG，含师承完整支线版）
+├── figures/                  # 5 张静态知识图谱 + 1 张结构统计图表（PNG）
 ├── docs/
 │   ├── report.md             # 任务一《设计史论知识库建设报告》Markdown 源稿
 │   ├── 设计史论知识库建设报告.docx  # 任务一提交的 Word 报告
 │   ├── paper.md              # 任务二《专题史论论文》Markdown 源稿
 │   ├── Task2_Paper.docx       # 任务二提交的 Word 论文（专题史论论文）
 │   ├── 文献补缺清单.md       # 待补文献的 DOI / ISBN 核验清单（按优先级排序）
-│   ├── figures/              # 4 张预览图副本（供 md 在线预览，与 figures/ 内容一致）
+│   ├── figures/              # 5 张预览图副本（供 md 在线预览，与 figures/ 内容一致）
 │   └── （交互图谱见根目录 index.html）
 ├── index.html                # 动态图谱入口（GitHub Pages 根 URL 直接访问）
 ├── Li_Junyu_Bauhaus_to_Black_Mountain_OCR.json    # 用户上传的 OCR 原始解析件（W13 待补来源）
@@ -62,10 +63,13 @@ python scripts/build_kb.py
 # 3. 生成静态知识图谱
 python scripts/visualize.py
 
-# 4. 生成交互式动态知识元图谱（同时写 docs/ 与根目录 index.html）
+# 4. 生成结构统计图表（图4，数据取自 stats.json）
+python scripts/build_stat_charts.py
+
+# 5. 生成交互式动态知识元图谱（同时写 docs/ 与根目录 index.html）
 python scripts/build_interactive.py
 
-# 5. 生成任务一 Word 报告
+# 6. 生成任务一 Word 报告
 python scripts/build_report.py docs/report.md docs/设计史论知识库建设报告.docx
 
 # 6. 生成任务二 Word 论文
