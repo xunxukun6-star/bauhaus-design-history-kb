@@ -169,38 +169,32 @@
 
 ## 参考文献
 
-[1] WINGLER H M. Bauhaus: Weimar, Dessau, Berlin, Chicago[M]. Cambridge, MA: MIT Press, 1969.
+[1] WINGLER H M. Bauhaus: Weimar, Dessau, Berlin, Chicago[M]. Cambridge, MA: MIT Press, 1969. ISBN 026223033X.
 
-[2] WHITFORD F. Bauhaus[M]. London: Thames & Hudson, 1990.
+[2] WHITFORD F. Bauhaus[M]. London: Thames & Hudson, 1984. ISBN 0500201935.
 
-[3] NEUMANN E, ed. Bauhaus and Bauhaus People: Personal Recollections of Former Bauhaus Members and Their Contemporaries[M]. New York: Van Nostrand Reinhold, 1993.
+[3] NEUMANN E, ed. Bauhaus and Bauhaus People: Personal Opinions and Recollections of Former Bauhaus Members and Their Contemporaries[M]. New York: Van Nostrand Reinhold, 1993. ISBN 0442012799.
 
-[4] NERDINGER W, ed. Bauhaus: Weimar, Dessau, Berlin, Chicago[M]. Munich: Prestel, 2007.
+[4] NERDINGER W. Das Bauhaus: Werkstatt der Moderne[M]. München: C. H. Beck, 2018.
 
-[5] GROPIUS W. The Bauhaus: Weimar, Dessau, Berlin, Chicago[M]. Cambridge, MA: MIT Press, 1969.
+[5] BAYER H, GROPIUS W, GROPIUS I, eds. Bauhaus 1919—1928[M]. New York: Museum of Modern Art, 1938. ISBN 0870702408.
 
-[6] BAYER H, GROPIUS W, GROPIUS I, eds. Bauhaus 1919—1928[M]. New York: Museum of Modern Art, 1938.
+[6] MOHOLY-NAGY L. Vision in Motion[M]. Chicago: Paul Theobald, 1947.
 
-[7] MOHOLY-NAGY L. The New Typography[M]. Berkeley: University of California Press, 1995.
+[7] KEPES G. Language of Vision[M]. Chicago: Paul Theobald, 1944.
 
-[8] MOHOLY-NAGY L. Vision in Motion[M]. Chicago: Paul Theobald, 1947.
+[8] TSCHICHOLD J. Die Neue Typographie: Ein Handbuch für zeitgemäß Schaffende[M]. Berlin: Verlag des Bildungsverbandes der Deutschen Buchdrucker, 1928.
 
-[9] KEPES G. Language of Vision[M]. Chicago: Paul Theobald, 1944.
+[9] LISSITZKY E, EHRENBURG I, eds. Veshch/Gegenstand/Objekt[J]. Berlin: Verlag Skythen, 1922(1—3).
 
-[10] TSCHICHOLD J. Die Neue Typographie[M]. Berlin: Office-Druck, 1928.
+[10] DOESBURG T van, ed. Mécano[J]. Leiden: De Stijl, 1922—1924.
 
-[11] LISSITZKY E, EHRENBURG I, eds. Veshch/Gegenstand/Objekt[J]. Berlin, 1922(1—2).
+[11] VAN DOREN H. Industrial Design: A Practical Guide[M]. New York: McGraw-Hill, 1940.
 
-[12] DOESBURG T van, ed. Mécano[J]. Leiden, 1922—1923.
+[12] MCQUAID M. Lilly Reich: Designer and Architect[M]. New York: Museum of Modern Art, 1996. ISBN 0870701444.
 
-[13] VAN DOREN H. Industrial Design: A Practical Guide[M]. New York: Van Nostrand, 1940.
+[13] MARGOLIN V. The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946[M]. Chicago: University of Chicago Press, 1997. ISBN 0226505154.
 
-[14] MCQUAID M. Lilly Reich: Designer and Architect[M]. New York: Museum of Modern Art, 1996.
+[14] WELTGE-WORTMANN S. Bauhaus Textiles: Women Artists and the Weaving Workshop[M]. London: Thames & Hudson, 1993. ISBN 0500236585.
 
-[15] MARGOLIN V. The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946[M]. Chicago: University of Chicago Press, 1997.
-
-[16] WORTMANN WELTGE S. Women's Work: Textile Art from the Bauhaus[M]. London: Thames & Hudson, 1993.
-
-[17] BAUHAUS-ARCHIV BERLIN, MUSEUM FÜR GESTALTUNG. Bauhaus Collection Online[DB/OL]. https://www.bauhaus.de/en/research/collection/.
-
-[18] MUSEUM OF MODERN ART. Bauhaus 1919—1928: Exhibition Catalogue[M]. New York: Museum of Modern Art, 1938.
+[15] BAUHAUS-ARCHIV BERLIN, MUSEUM FÜR GESTALTUNG. Collection[DB/OL]. https://www.bauhaus.de/en/research/collection/.
