@@ -189,7 +189,7 @@
 
 [9] LISSITZKY E, EHRENBURG I, eds. Veshch/Gegenstand/Objekt[J]. Berlin: Verlag Skythen, 1922(1—3).
 
-[10] DOESBURG T van, ed. Mécano[J]. Leiden: De Stijl, 1922—1924.
+[10] VAN DOESBURG T, ed. Mécano[J]. Leiden: De Stijl, 1922—1924.
 
 [11] VAN DOREN H. Industrial Design: A Practical Guide[M]. New York: McGraw-Hill, 1940.
 
@@ -197,6 +197,6 @@
 
 [13] MARGOLIN V. The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917—1946[M]. Chicago: University of Chicago Press, 1997. ISBN 0226505154.
 
-[14] WELTGE-WORTMANN S. Bauhaus Textiles: Women Artists and the Weaving Workshop[M]. London: Thames & Hudson, 1993. ISBN 0500236585.
+[14] WELTGE S W. Bauhaus Textiles: Women Artists and the Weaving Workshop[M]. London: Thames & Hudson, 1993. ISBN 0500236585.
 
-[15] BAUHAUS-ARCHIV BERLIN, MUSEUM FÜR GESTALTUNG. Collection[DB/OL]. https://www.bauhaus.de/en/research/collection/.
+[15] BAUHAUS-ARCHIV BERLIN, MUSEUM FÜR GESTALTUNG. Collection[DB/OL]. [2026-12-14]. https://www.bauhaus.de/en/research/collection/.
